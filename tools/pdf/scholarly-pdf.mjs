@@ -23,6 +23,9 @@ import {
   View,
   Text,
   Link,
+  Svg,
+  Path,
+  Circle,
   StyleSheet,
   renderToFile,
 } from "@react-pdf/renderer"
@@ -367,6 +370,24 @@ function buildModel(fm, body, cfg) {
   }
 }
 
+
+// Official ORCID iD icon: green (#A6CE39) disc with white "iD". Unmodified
+// official vector paths (same as quartz/components/authorIdentity.tsx). Drawn as
+// vectors so it stays sharp in print. The link target carries the identifier.
+const ORCID_CELL_MARK = "{{ORCID}}"
+const ORCID_URL = "https://orcid.org/0000-0002-2348-7259"
+function OrcidIcon({ size = 11 }) {
+  return h(
+    Link,
+    { src: ORCID_URL, style: { marginLeft: 2, marginRight: 1, textDecoration: "none" } },
+    h(Svg, { width: size, height: size, viewBox: "0 0 256 256" }, [
+      h(Circle, { key: "bg", cx: 128, cy: 128, r: 128, fill: "#A6CE39" }),
+      h(Path, { key: "id", fill: "#fff", d: "M86.3 186.2H70.9V79.1h15.4v107.1zm22.6-107.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z" }),
+      h(Circle, { key: "dot", cx: 78.6, cy: 56.8, r: 10.1, fill: "#fff" }),
+    ]),
+  )
+}
+
 // ── styles ──────────────────────────────────────────────────────────────────
 const s = StyleSheet.create({
   page: {
@@ -489,7 +510,12 @@ function TableBlock(b, key) {
     h(
       View,
       { key: ci, style: { width: widths[ci], paddingVertical: 5, paddingHorizontal: 6 } },
-      h(Text, { style: isHeader ? s.th : s.td }, content),
+      typeof content === "string" && content.includes(ORCID_CELL_MARK)
+        ? h(View, { style: { flexDirection: "row", alignItems: "center" } }, [
+            h(Text, { key: "n", style: isHeader ? s.th : s.td }, content.replace(ORCID_CELL_MARK, "").trim()),
+            h(OrcidIcon, { key: "o", size: 11 }),
+          ])
+        : h(Text, { style: isHeader ? s.th : s.td }, content),
     )
   return h(View, { key, style: s.table }, [
     h(View, { key: "h", style: s.thRow, wrap: false }, b.header.map((c, i) => cell(c, i, true))),
@@ -596,10 +622,10 @@ function ScholarlyDocument(m) {
     // A separate badge or a flex row left an empty slot (two separators, or the
     // affiliation dropped to the next line). The digits are the link target.
     m.authorLine.editor
-      ? h(Text, { key: "a", style: s.authorLine }, [
-          `${m.authorLine.name} · Editor: ${m.authorLine.editor} (`,
-          h(Link, { key: "orcid", src: `https://orcid.org/${m.authorLine.orcid}`, style: s.authorText }, "ORCID iD"),
-          `) · ${m.authorLine.affil}`,
+      ? h(View, { key: "a", style: s.authorRow }, [
+          h(Text, { key: "t", style: s.authorText }, `${m.authorLine.name} · Editor: ${m.authorLine.editor}`),
+          h(OrcidIcon, { key: "orcid", size: 11 }),
+          h(Text, { key: "f", style: s.authorText }, ` · ${m.authorLine.affil}`),
         ])
       : h(Text, { key: "a", style: s.authorLine }, [
       `${m.authorLine.name} · `,

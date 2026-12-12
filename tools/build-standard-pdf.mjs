@@ -58,7 +58,7 @@ function editionSections(ed, cells) {
   lines.push(`Standard ID: ${ed.standard_id}. DOI: ${ed.doi}. Edition: ${ed.edition_label}.`)
   lines.push("")
   lines.push("| Field | Value |", "| --- | --- |")
-  lines.push(`| Issued (first edition) | ${d.issued} |`, `| Updated | ${d.updated} |`, `| Valid from (effective) | ${d.valid_from} |`, `| Next scheduled edition | published ${d.next_review}, effective ${d.next_edition_effective} |`, `| Creator | ${ed.creator.name} |`, `| Editor | ${ed.editor.name} (ORCID linked) |`, `| HMI companion | doi:${ed.hmi.doi} |`)
+  lines.push(`| Issued (first edition) | ${d.issued} |`, `| Updated | ${d.updated} |`, `| Valid from (effective) | ${d.valid_from} |`, `| Next scheduled edition | published ${d.next_review}, effective ${d.next_edition_effective} |`, `| Creator | ${ed.creator.name} |`, `| Editor | ${ed.editor.name} {{ORCID}} |`, `| HMI companion | doi:${ed.hmi.doi} |`)
   lines.push("")
   lines.push(`Dates are ISO 8601, ${ed.timezone}. The Heavy Metal Index companion record (https://doi.org/${ed.hmi.doi}) decides which analytes are worth testing; this standard states the limits. HMTc limit values are never derived from HMI occurrence statistics.`)
   lines.push("")

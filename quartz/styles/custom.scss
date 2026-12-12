@@ -2143,3 +2143,6 @@ article tbody td > code:only-child {
     break-inside: avoid;
   }
 }
+
+// ORCID iD icon link on standard pages: the official green icon is the link, so the external-link arrow is not appended visually.
+a.hmtc-orcid-icon .external-icon { display: none; }
