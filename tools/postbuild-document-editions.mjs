@@ -32,10 +32,12 @@ const selected = process.env.HMTC_PDF_SLUGS?.split(",")
 const jobs = selected ? documents.filter(d => selected.includes(d.slug)) : documents
 const gitDates = new Map()
 let date = ""
-for (const line of execFileSync("git", ["log", "--format=%cI", "--name-only", "--", "content"], {encoding:"utf8"}).split("\n")) {
-  if (/^\d{4}-\d{2}-\d{2}T/.test(line)) date = line
-  else if (line.startsWith("content/") && !gitDates.has(line)) gitDates.set(line, date)
-}
+try {
+  for (const line of execFileSync("git", ["log", "--format=%cI", "--name-only", "--", "content"], {encoding:"utf8"}).split("\n")) {
+    if (/^\d{4}-\d{2}-\d{2}T/.test(line)) date = line
+    else if (line.startsWith("content/") && !gitDates.has(line)) gitDates.set(line, date)
+  }
+} catch {}
 const printCss = `
 @page { size: A4; margin: 18mm 15mm 19mm; }
 * { box-sizing:border-box; } body { margin:0; color:#292222; font:10pt/1.55 Arial,sans-serif; }
