@@ -62,7 +62,13 @@ if (isMain) {
   const next = { ...cfg, headers: [...keep, ...buildRules()] }
   const out = JSON.stringify(next, null, 2) + "\n"
   if (process.argv.includes("--check")) {
-    if (fs.readFileSync(VERCEL, "utf8") !== out) {
+    // Semantic compare: the build host may reformat or augment vercel.json, so only the
+    // generated PDF rules are compared, in order.
+    const current = (cfg.headers || []).filter((r) => String(r.source).startsWith(SOURCE_PREFIX))
+    if (JSON.stringify(current) !== JSON.stringify(next.headers.slice(keep.length))) {
+      const want = next.headers.slice(keep.length)
+      const firstBad = want.findIndex((r, i) => JSON.stringify(r) !== JSON.stringify(current[i]))
+      console.error("build-pdf-headers: first drift at rule " + firstBad + ": want " + JSON.stringify(want[firstBad]) + " have " + JSON.stringify(current[firstBad]) + " (have " + current.length + ", want " + want.length + ")")
       console.error("build-pdf-headers: vercel.json PDF headers are stale. Run node tools/build-pdf-headers.mjs and commit.")
       process.exit(1)
     }
