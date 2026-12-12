@@ -21,20 +21,23 @@ test("olive-oil limit rows keep the locked numbers and name the real instruments
     Cr: limit("Cr", "Total chromium (Cr)"),
     "Cr-VI": limit("Cr-VI", "Hexavalent chromium (Cr-VI)"),
     Sn: limit("Sn", "Tin (Sn)"),
-    Al: limit("Al", "Aluminium (Al)"),
+    Al: limit("Al", "Aluminum (Al)"),
   }
   assert.match(rows.Pb, /\| 80 \|/)
   assert.match(rows.Pb, /GSO/)
   assert.match(rows.Cd, /\| 30 \|/)
   assert.match(rows.Cd, /Israel/)
+  assert.match(rows.Cd, /HMTc house benchmark/)
   assert.match(rows.tAs, /\| 100 \|/)
-  assert.match(rows.tAs, /Codex/)
+  assert.match(rows.tAs, /Codex CXS 193-1995/)
+  assert.doesNotMatch(rows.tAs, /CXS 210|CXS 19-1981/)
   assert.match(rows.tHg, /\| 20 \|/)
   assert.match(rows.tHg, /Israel/)
+  assert.match(rows.tHg, /HMTc house benchmark/)
   assert.match(rows.Ni, /\| 100 \|/)
   assert.match(rows.Ni, /EU 2024\/1987/)
   assert.match(rows.Cr, /\| 300 \|/)
-  assert.match(rows.Cr, /GB 2762/)
+  assert.match(rows.Cr, /GB 2762-2025/)
   assert.match(rows["Cr-VI"], /\| 10 \|/)
   assert.match(rows["Cr-VI"], /CA SWRCB/)
   assert.match(rows.Sn, /\| 200,000 \|/)
@@ -57,8 +60,9 @@ test("olive-oil species print as parent inequalities, not the parent ceiling cop
 
 test("olive-oil references are the eight real sources, gov and read-across alike", () => {
   const names = references(cells).map((r) => r.head)
-  assert.deepEqual(names, ["GSO", "Israel", "Codex", "EU 2024/1987", "GB 2762", "CA SWRCB", "EU 2023/915", "EU 10/2011"])
-  const israel = references(cells).find((r) => r.head === "Israel")
+  assert.deepEqual(names, ["GSO 193:2021", "Israel MOH 2016 guideline, not in force", "Codex CXS 193-1995", "EU 2024/1987", "GB 2762-2025", "CA SWRCB", "EU 2023/915", "EU 10/2011"])
+  const israel = references(cells).find((r) => r.head.startsWith("Israel"))
+  assert.equal(israel.tag, "House benchmark")
   assert.match(israel.meta, /Cd/)
   assert.match(israel.meta, /tHg/)
 })

@@ -1,0 +1,274 @@
+{
+  "profile": "data-package",
+  "name": "hmtc-std-olive-oil",
+  "id": "https://doi.org/10.83138/hmtc.std.30.olive-oil",
+  "title": "Olive oil (virgin, refined, pomace): HMTc standard",
+  "description": "The Heavy Metal Tested & Certified standard for olive oil (virgin, refined, pomace), Category 30 Culinary Oils and Fats, stated as sold. Standard ID HMTC-STD-30. Each analyte carries the strictest government maximum level that applies, a disclosed read-across where no government regulates olive oil, or a labeled HMTc house benchmark (cadmium and total mercury). Limits are stated here; the Heavy Metal Index companion record decides which analytes are tested.",
+  "version": "2026.1",
+  "created": "2026-12-12T00:00:00+02:00",
+  "homepage": "https://heavymetalcertified.com/standards/olive-oil",
+  "keywords": [
+    "heavy metals",
+    "maximum levels",
+    "certification standard",
+    "olive oil"
+  ],
+  "contributors": [
+    {
+      "title": "Institute of Contaminant Standards",
+      "path": "https://ror.org/01cprbe67",
+      "role": "author",
+      "organization": "Institute of Contaminant Standards"
+    },
+    {
+      "title": "Karen Pendergrass",
+      "path": "https://orcid.org/0000-0002-2348-7259",
+      "role": "contributor",
+      "organization": "Institute of Contaminant Standards"
+    },
+    {
+      "title": "Institute of Contaminant Standards",
+      "role": "publisher"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "rights": "Structured limit tables and the data package are published for citation and verification; database rights in the compiled structured data are reserved by the Institute of Contaminant Standards. The HMTc and ICS marks and seals are trademarks and are not licensed by CC BY 4.0.",
+  "sources": [
+    {
+      "title": "GSO 193:2021: Gulf Technical Regulation GSO 193:2021, Contaminants and toxins in food and feed",
+      "path": "https://www.gso.org.sa/store/standards/GSO%3A781074?lang=en"
+    },
+    {
+      "title": "Codex CXS 193-1995: Codex General Standard for Contaminants and Toxins in Food and Feed, CXS 193-1995 (as amended 2025)",
+      "path": "https://openknowledge.fao.org/server/api/core/bitstreams/4d0e7245-8166-49ca-b822-ca80a1ff5cfe/content"
+    },
+    {
+      "title": "Israel MOH 2016 guideline, not in force: Israel Ministry of Health, National Food Service, Update of guidelines for maximum quantity of heavy metals and tin in food (1 May 2016)",
+      "path": "https://www.gov.il/BlobFolder/policy/fcs-reg-01022007/he/files_databases_fcs_regulations_Reg_01022007.pdf"
+    },
+    {
+      "title": "EU 2024/1987: Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs",
+      "path": "http://data.europa.eu/eli/reg/2024/1987/oj"
+    },
+    {
+      "title": "GB 2762-2025: National Food Safety Standard GB 2762-2025, Maximum levels of contaminants in food (China)",
+      "path": "https://www.gov.cn/zhengce/zhengceku/202509/content_7042295.htm"
+    },
+    {
+      "title": "CA SWRCB: California State Water Resources Control Board, hexavalent chromium maximum contaminant level for drinking water",
+      "path": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Chromium6.html"
+    },
+    {
+      "title": "EU 2023/915: Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food",
+      "path": "http://data.europa.eu/eli/reg/2023/915/oj"
+    },
+    {
+      "title": "EU 10/2011: Commission Regulation (EU) No 10/2011 on plastic materials and articles intended to come into contact with food",
+      "path": "http://data.europa.eu/eli/reg/2011/10/oj"
+    }
+  ],
+  "hmtc": {
+    "standard_id": "HMTC-STD-30",
+    "doi": "10.83138/hmtc.std.30.olive-oil",
+    "citation": "Institute of Contaminant Standards. (2026). Olive oil (virgin, refined, pomace): HMTc standard (Edition 2026.1). Heavy Metal Tested & Certified. https://doi.org/10.83138/hmtc.std.30.olive-oil",
+    "program": "Heavy Metal Tested & Certified",
+    "edition": "2026.1",
+    "edition_label": "Edition 2026, Interim Revision Amendment 2026.1 (documented error corrections; no limit value changed)",
+    "dates": {
+      "issued": "2026-08-14",
+      "available": "2026-08-14",
+      "updated": "2026-12-12",
+      "valid_from": "2026-12-12",
+      "valid_to": null,
+      "next_review": "2027-03-01",
+      "next_edition_effective": "2027-06-01",
+      "comment_window": "2026-12-01 to 2027-03-01"
+    },
+    "timezone": "Asia/Nicosia",
+    "product_scope": {
+      "category": "Category 30, Culinary Oils and Fats",
+      "forms": [
+        "virgin olive oil",
+        "refined olive oil",
+        "olive pomace oil"
+      ],
+      "basis": "as sold (as placed on the market), mass per mass, µg/kg",
+      "exclusions": "Blends in which olive oil is not the sole oil are covered by the cooking oils standard."
+    },
+    "hmi_companion": {
+      "doi": "10.83376/hmi.ingredient.olive-oil",
+      "url": "https://heavymetalindex.com/ingredients/olive-oil",
+      "revision_used": "2026-12-12",
+      "relation": "Cites"
+    },
+    "conformity_reference": "ISO/IEC 17067:2026, Conformity assessment: Fundamentals of product certification and guidelines for product certification schemes (published October 2026; replaces the withdrawn 2013 edition). HMTc scheme documents are organized with reference to it. No claim of conformity or accreditation is made.",
+    "transition": "Lots certified before 2026-12-12 remain valid under the same limit values; no limit value changed in 2026.1. For future editions, a lot certified under a prior edition stays valid until its certificate expiry or its date of minimum durability, whichever is earlier; the brand bears the burden of proving the certification date.",
+    "corpus_counts": {
+      "iAs": "8 findings across 4 sources in the Heavy Metal Index (10 table rows, including 2 spread figures folded into a mean). 1 study is sample level: Bodur 2023 (doi:10.1016/j.jfca.2023.105531), 2 Istanbul market oils, both not detected at a limit of detection of 2.86 µg/kg.",
+      "tHg": "6 findings across 3 sources. 1 study is sample level: Sallam 2025, 6 samples, all not detected at below 10 µg/kg. Reporting limits of 10 and 50 µg/kg in this evidence do not rule out values near the 20 µg/kg benchmark.",
+      "Ni": "Llorent-Martinez 2014 (doi:10.1007/s11746-014-2511-5): the 130 µg/kg value is a spiked olive paste experiment and is excluded as occurrence data; unspiked virgin olive oil method detection limit 15 µg/kg, pending primary table verification. Kabaran 2020 reports nickel in ng/ml (mass per volume), so its mean of about 30 and maximum of about 54 are not directly comparable with µg/kg without a density conversion."
+    },
+    "change_log": [
+      {
+        "version": "2026.1",
+        "date": "2026-12-12",
+        "type": "Interim Revision Amendment, trigger 3, documented error",
+        "effective": "2026-12-12",
+        "fixed": [
+          "Total arsenic 100 µg/kg now cites Codex CXS 193-1995 (it was attributed to CXS 210-1999 and CXS 19-1981, which set no metal values). Value unchanged.",
+          "Lead 80 µg/kg now cites GSO 193:2021 by instrument number; the Codex CXS 193-1995 lead value of 80 µg/kg (not 100) is added to the derivation. Value unchanged.",
+          "Cadmium 30 µg/kg and total mercury 20 µg/kg are relabeled as HMTc house benchmarks referencing the historical Israel MOH 2016 guideline, which is not a statutory limit. Values unchanged.",
+          "Chromium read-across now cites GB 2762-2025 (Table 7, section 4.7), which replaced GB 2762-2022. Value unchanged.",
+          "Nickel statement narrowed: GB 2762-2025 sets 1.0 mg/kg for hydrogenated vegetable oils; no government sets one for unhydrogenated or virgin edible oils. EU 2024/1987 entry 3.6 cited with its 1 July 2025 application date. Value unchanged.",
+          "Corpus counts reconciled with the Heavy Metal Index: inorganic arsenic 8 findings across 4 sources; total mercury 6 findings across 3 sources; Llorent-Martinez 2014 spiked value excluded; Kabaran 2020 mass per volume basis noted.",
+          "Creator set to the Institute of Contaminant Standards with Karen Pendergrass as ORCID linked editor; citation form, license line, ISO/IEC 17067:2026 reference and edition dates added; American English and dash-free text."
+        ]
+      },
+      {
+        "version": "2026",
+        "date": "2026-08-14",
+        "type": "Edition",
+        "effective": "2026-08-14",
+        "added": [
+          "First edition of the olive oil standard (published as version 1.0)."
+        ]
+      }
+    ],
+    "prior_edition_doi": null,
+    "next_edition_doi": null
+  },
+  "resources": [
+    {
+      "name": "limits",
+      "path": "limits.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "analyte",
+            "type": "string",
+            "description": "Analyte code"
+          },
+          {
+            "name": "analyte_name",
+            "type": "string",
+            "description": "Analyte name"
+          },
+          {
+            "name": "class",
+            "type": "string",
+            "description": "routine, baseline, reflex or conditional"
+          },
+          {
+            "name": "limit",
+            "type": "number",
+            "description": "HMTc limit; empty for a species bounded by its parent total",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of the limit"
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "Measurement basis"
+          },
+          {
+            "name": "species_parent",
+            "type": "string",
+            "description": "Parent total that bounds a species"
+          },
+          {
+            "name": "limit_note",
+            "type": "string",
+            "description": "Inequality for species cells"
+          },
+          {
+            "name": "basis_label",
+            "type": "string",
+            "description": "strictest government maximum level, disclosed read-across, or HMTc house benchmark"
+          },
+          {
+            "name": "binding_jurisdiction",
+            "type": "string",
+            "description": "Jurisdiction of the binding or analog instrument"
+          },
+          {
+            "name": "instrument_id",
+            "type": "string",
+            "description": "Instrument identifier"
+          },
+          {
+            "name": "instrument_title",
+            "type": "string",
+            "description": "Instrument title"
+          },
+          {
+            "name": "article_or_table",
+            "type": "string",
+            "description": "Annex point, table and row"
+          },
+          {
+            "name": "instrument_url",
+            "type": "string",
+            "description": "Official text or ELI"
+          },
+          {
+            "name": "instrument_effective_date",
+            "type": "date",
+            "description": "Instrument effective or application date"
+          },
+          {
+            "name": "instrument_checked_on",
+            "type": "date",
+            "description": "Date the primary text was checked"
+          },
+          {
+            "name": "read_across",
+            "type": "boolean",
+            "description": "True when the value is a disclosed read-across"
+          },
+          {
+            "name": "analog_product",
+            "type": "string",
+            "description": "Analog product for a read-across"
+          },
+          {
+            "name": "conditional_on",
+            "type": "string",
+            "description": "Condition that triggers testing for a conditional analyte"
+          },
+          {
+            "name": "all_jurisdictions",
+            "type": "string",
+            "description": "JSON object of every government value checked, in µg/kg"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Analyte note"
+          }
+        ],
+        "primaryKey": [
+          "analyte"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

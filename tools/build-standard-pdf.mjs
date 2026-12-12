@@ -33,9 +33,79 @@ const ANALYTES = [
   ["Pb", "Lead (Pb)"], ["Cd", "Cadmium (Cd)"], ["tAs", "Total arsenic (tAs)"],
   ["iAs", "Inorganic arsenic (iAs)"], ["tHg", "Mercury, total (tHg)"],
   ["MeHg", "Methylmercury (MeHg)"], ["Ni", "Nickel (Ni)"], ["Sn", "Tin (Sn)"],
-  ["Al", "Aluminium (Al)"], ["Cr", "Total chromium (Cr)"], ["Cr-VI", "Hexavalent chromium (Cr-VI)"],
+  ["Al", "Aluminum (Al)"], ["Cr", "Total chromium (Cr)"], ["Cr-VI", "Hexavalent chromium (Cr-VI)"],
 ]
 const EXTRA_LABELS = { Sb: "Antimony (Sb)" }
+
+// A verified edition record (data/standards/editions/<slug>.json, HMTC-STANDARDS-GOVERNANCE-AND-SCHEMA
+// section 4) carries identity, dates, instruments, corpus notes and the change log. When one exists it
+// drives the citation, creator, license, dates and governance sections of the PDF. Numbers still come
+// only from the compiled record.
+function readEdition(slug) {
+  const p = path.join(DATA, "editions", `${slug}.json`)
+  return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : null
+}
+const JUR_LABEL = { EU: "EU", CODEX: "Codex", GSO: "GSO", IN: "India", MERCOSUR: "Mercosur", FJ: "Fiji", IL: "Israel (2016 guideline)", PA: "Panama", PY: "Paraguay", SG: "Singapore", TH: "Thailand", VN: "Vietnam", HK: "Hong Kong" }
+// Dash-free house style for edition-driven PDFs: no em or en dashes on the page.
+export function dedash(t) {
+  return String(t).replace(/(\d)\s*[\u2013\u2014]\s*(\d)/g, "$1 to $2").replace(/\s*\u2014\s*/g, ", ").replace(/\u2013/g, " to ")
+}
+function editionSections(ed, cells) {
+  const inst = new Map(ed.instruments.map((i) => [i.key, i]))
+  const d = ed.dates
+  const lines = []
+  lines.push("## Edition and dates")
+  lines.push(`Standard ID: ${ed.standard_id}. DOI: ${ed.doi}. Edition: ${ed.edition_label}.`)
+  lines.push("")
+  lines.push("| Field | Value |", "| --- | --- |")
+  lines.push(`| Issued (first edition) | ${d.issued} |`, `| Updated | ${d.updated} |`, `| Valid from (effective) | ${d.valid_from} |`, `| Next scheduled edition | published ${d.next_review}, effective ${d.next_edition_effective} |`, `| Creator | ${ed.creator.name} |`, `| Editor | ${ed.editor.name} (ORCID linked) |`, `| HMI companion | doi:${ed.hmi.doi} |`)
+  lines.push("")
+  lines.push(`Dates are ISO 8601, ${ed.timezone}. The Heavy Metal Index companion record (https://doi.org/${ed.hmi.doi}) decides which analytes are worth testing; this standard states the limits. HMTc limit values are never derived from HMI occurrence statistics.`)
+  lines.push("")
+  lines.push("## Legal instruments checked")
+  lines.push(`Every instrument below was checked against primary text on ${ed.instruments[0].checked_on}.`)
+  lines.push("")
+  lines.push("| Instrument | Provision | Effective |", "| --- | --- | --- |")
+  for (const i of ed.instruments) lines.push(`| ${i.name} | ${i.article_or_table.replace(/\|/g, "/")} | ${i.effective_date} (${i.effective_note}) |`)
+  lines.push("")
+  lines.push("## Derivation matrix")
+  lines.push("Every government value checked for each limited analyte, in µg/kg on the as sold basis. The HMTc value is the strictest, or a disclosed read-across or house benchmark where no government regulates olive oil.")
+  lines.push("")
+  lines.push("| Analyte | Values by jurisdiction |", "| --- | --- |")
+  for (const [k, a] of Object.entries(ed.analytes)) {
+    const c = cells[k]
+    if (!c) continue
+    const pc = Object.entries(c.per_country || {}).map(([j, x]) => `${JUR_LABEL[j] || j} ${Number(x.value).toLocaleString("en-US")}`)
+    const i = inst.get(a.instrument)
+    const text = pc.length ? pc.join("; ") : (a.species_parent ? `bounded by ${a.species_parent}` : `no government value for olive oil; ${a.basis_label || "read-across"} from ${i ? i.name : "the named analog"}`)
+    lines.push(`| ${k} | ${text} |`)
+  }
+  lines.push("")
+  lines.push("## Analyte notes")
+  for (const [k, a] of Object.entries(ed.analytes)) if (a.note) lines.push(`- ${k}: ${a.note}`)
+  lines.push("")
+  lines.push("## Evidence counts from the Heavy Metal Index")
+  for (const [k, t] of Object.entries(ed.corpus_counts || {})) lines.push(`- ${k}: ${t}`)
+  lines.push("")
+  lines.push("## Governance, transition and conformity")
+  lines.push("Editions follow an annual calendar: a 90 day comment window opens 1 December, the edition is published 1 March and takes effect 1 June. A quarterly Regulatory Watch queue previews candidate changes. Out of cycle Interim Revision Amendments are issued for three triggers only: a stricter binding government limit, a repealed or withdrawn binding instrument, or a documented error. Loosening waits for the next annual edition. The full method is at https://heavymetalcertified.com/program/standards-methodology.")
+  lines.push("")
+  lines.push(ed.transition)
+  lines.push("")
+  lines.push(ed.conformity_reference)
+  lines.push("")
+  lines.push("## Machine-readable data")
+  lines.push(`Frictionless Data Package: https://heavymetalcertified.com/static/standards/${ed.slug}/datapackage.json (limits table: limits.csv).`)
+  lines.push("")
+  lines.push("## Change log")
+  for (const e of ed.change_log) {
+    const items = [...(e.fixed || []).map((x) => "Fixed: " + x), ...(e.changed || []).map((x) => "Changed: " + x), ...(e.added || []).map((x) => "Added: " + x)]
+    lines.push(`${e.version} (${e.date}, ${e.type}, effective ${e.effective}).`)
+    for (const x of items) lines.push(`- ${x}`)
+    lines.push("")
+  }
+  return lines.join("\n")
+}
 
 function readFm(md) {
   const m = md.match(/^---\n([\s\S]*?)\n---/)
@@ -81,6 +151,7 @@ async function build(slug) {
   const { variants, primary: rec, aggregated } = resolved
   const pagePath = path.join(CONTENT, `${slug}.md`)
   const pfm = fs.existsSync(pagePath) ? readFm(fs.readFileSync(pagePath, "utf8")) : {}
+  const ed = readEdition(slug)
   // The derivation table is rendered for the primary variant (matching the page renderer), but the
   // species<=parent physics cap is checked on EVERY joined variant so a rice child cannot smuggle a
   // species ceiling above its parent total onto the aggregate PDF.
@@ -136,13 +207,14 @@ async function build(slug) {
     `| --- | --- | --- |`,
     limitRows,
     ``,
-    `## Derivation — where each number comes from`,
+    `## Derivation: where each number comes from`,
     `Every cell traces to one named sovereign maximum level (the strictest for the nearest analog), or to an explicit control, not-material, or species-bounded determination. No occurrence statistic selects a certification value.`,
     ``,
     `| Analyte | HMTc | Sovereign analog / determination |`,
     `| --- | --- | --- |`,
     derivRows,
     ``,
+    ...(ed ? [editionSections(ed, cells), ``, `## Cite this standard`, ed.citation, ``, `Prose: ${ed.license.prose.title} (CC BY 4.0). ${ed.license.structured_data} ${ed.license.marks}`] : [
     `## Cite this standard`,
     // APA "Standard No." form, network-locked to All-rights-reserved (ORDER S-DOI-CITE-LICENSE-1):
     // Standard No. = cert_doi, URL = doi.org only, no version element, no licence on the cite line,
@@ -150,11 +222,30 @@ async function build(slug) {
     `Pendergrass, K. (${String(eff).slice(0, 4) || "2026"}). *${title}: HMTc standard*${certDoi ? ` (Standard No. ${certDoi})` : ""}. Institute of Contaminant Standards.${certDoi ? ` https://doi.org/${certDoi}` : ""}`,
     ``,
     `© ${String(eff).slice(0, 4) || "2026"} Institute of Contaminant Standards / Heavy Metal Certified. All rights reserved.`,
+  ]),
   ].join("\n")
 
-  const fm = { title: `${title}: HMTc Standard`, dek, updated: /^\d{4}-\d{2}/.test(eff) ? eff.slice(0, 7) : "2026-08", ...(certDoi ? { cert_doi: certDoi } : {}) }
+  const fm = ed
+    ? {
+        title: ed.title,
+        dek: dedash(ed.dek || dek),
+        established: ed.dates.issued,
+        updated: ed.dates.updated,
+        cert_doi: ed.doi,
+        cite_as: ed.citation,
+        license_line: "Prose CC BY 4.0; structured data rights reserved; marks not licensed.",
+        footer_license: "Prose CC BY 4.0",
+        doc_author: ed.creator.name,
+        author_line: { name: ed.creator.name, editor: ed.editor.name, orcid: ed.editor.orcid.replace(/^https?:\/\/orcid\.org\//, ""), affil: ed.program },
+        back_matter: {
+          "Status and license": `A normative certification standard, editorially reviewed and version controlled by the ${ed.creator.name}. Each value traces to a named government instrument, a disclosed read-across, or a labeled HMTc house benchmark, as shown in the derivation. Prose is licensed CC BY 4.0. ${ed.license.structured_data} ${ed.license.marks}`,
+          "Competing interests": `The Heavy Metal Index and Heavy Metal Tested & Certified are separate programs with separate editorial processes, both operated by the ${ed.creator.name}. HMI evidence decides which analytes are tested; HMTc limit values are not derived from HMI occurrence statistics.`,
+          "Publication history": `First published ${ed.dates.issued}. This revision ${ed.edition} (${ed.dates.updated}). The full dated record is maintained at https://heavymetalcertified.com/standards/${slug}.`,
+        },
+      }
+    : { title: `${title}: HMTc Standard`, dek, updated: /^\d{4}-\d{2}/.test(eff) ? eff.slice(0, 7) : "2026-08", ...(certDoi ? { cert_doi: certDoi } : {}) }
   fs.mkdirSync(OUT, { recursive: true })
-  await renderScholarlyPdf({ fm, body, outPath: path.join(OUT, `${slug}.pdf`), cfg: { masthead: "Heavy Metal Certified  ·  Certification Standard", slug, pathSeg: "standards", references: references(cells) } })
+  await renderScholarlyPdf({ fm, body: ed ? dedash(body) : body, outPath: path.join(OUT, `${slug}.pdf`), cfg: { masthead: "Heavy Metal Certified  ·  Certification Standard", slug, pathSeg: "standards", references: references(cells) } })
   console.log(`standard-pdf: wrote content/static/standards/${slug}.pdf`)
 }
 
