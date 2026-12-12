@@ -23,6 +23,7 @@ const footerSections = [
   {
     title: "Methodology",
     links: [
+      ["How HMTc standards are made", "/program/standards-methodology"],
       ["Method v1 to Method v2", "/program/method"],
       ["How limits are derived", "/program/structure"],
       ["Two remediation pathways", "/program/two-pathways"],

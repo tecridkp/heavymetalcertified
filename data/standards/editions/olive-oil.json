@@ -1,0 +1,280 @@
+{
+  "$comment": "Canonical edition record for one HMTc standard (HMTC-STANDARDS-GOVERNANCE-AND-SCHEMA section 4). Feeds the standard PDF (tools/build-standard-pdf.mjs), the Frictionless data package (tools/build-standard-datapackage.mjs) and the page. Limit values are read from the compiled record; this file carries identity, dates, instruments, labels and the change log only.",
+  "slug": "olive-oil",
+  "standard_id": "HMTC-STD-30",
+  "doi": "10.83138/hmtc.std.30.olive-oil",
+  "title": "Olive oil (virgin, refined, pomace): HMTc standard",
+  "creator": {
+    "name": "Institute of Contaminant Standards",
+    "ror": "https://ror.org/01cprbe67"
+  },
+  "editor": {
+    "name": "Karen Pendergrass",
+    "orcid": "https://orcid.org/0000-0002-2348-7259",
+    "contributor_type": "Editor"
+  },
+  "publisher": "Institute of Contaminant Standards",
+  "program": "Heavy Metal Tested & Certified",
+  "edition": "2026.1",
+  "edition_label": "Edition 2026, Interim Revision Amendment 2026.1 (documented error corrections; no limit value changed)",
+  "timezone": "Asia/Nicosia",
+  "dates": {
+    "issued": "2026-08-14",
+    "available": "2026-08-14",
+    "updated": "2026-12-12",
+    "valid_from": "2026-12-12",
+    "valid_to": null,
+    "next_review": "2027-03-01",
+    "next_edition_effective": "2027-06-01",
+    "comment_window": "2026-12-01 to 2027-03-01"
+  },
+  "product_scope": {
+    "category": "Category 30, Culinary Oils and Fats",
+    "forms": [
+      "virgin olive oil",
+      "refined olive oil",
+      "olive pomace oil"
+    ],
+    "basis": "as sold (as placed on the market), mass per mass, µg/kg",
+    "exclusions": "Blends in which olive oil is not the sole oil are covered by the cooking oils standard."
+  },
+  "hmi": {
+    "doi": "10.83376/hmi.ingredient.olive-oil",
+    "url": "https://heavymetalindex.com/ingredients/olive-oil",
+    "revision_used": "2026-12-12",
+    "relation": "Cites"
+  },
+  "license": {
+    "prose": {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "structured_data": "Structured limit tables and the data package are published for citation and verification; database rights in the compiled structured data are reserved by the Institute of Contaminant Standards.",
+    "marks": "The HMTc and ICS marks and seals are trademarks and are not licensed by CC BY 4.0."
+  },
+  "conformity_reference": "ISO/IEC 17067:2026, Conformity assessment: Fundamentals of product certification and guidelines for product certification schemes (published October 2026; replaces the withdrawn 2013 edition). HMTc scheme documents are organized with reference to it. No claim of conformity or accreditation is made.",
+  "instruments": [
+    {
+      "key": "gso193",
+      "name": "GSO 193:2021",
+      "title": "Gulf Technical Regulation GSO 193:2021, Contaminants and toxins in food and feed",
+      "jurisdiction": "GSO",
+      "article_or_table": "Lead, edible fats and oils, 0.08 mg/kg (whole commodity as prepared for wholesale or retail distribution); arsenic (total), edible fats and oils, 0.1 mg/kg",
+      "url": "https://www.gso.org.sa/store/standards/GSO%3A781074?lang=en",
+      "effective_date": "2021-07-01",
+      "effective_note": "approval date; national application dates are set by member states",
+      "checked_on": "2026-12-12",
+      "status": "in force; GSO 2783:2025 (heavy metals in food) is queued for primary text review"
+    },
+    {
+      "key": "cxs193",
+      "name": "Codex CXS 193-1995",
+      "title": "Codex General Standard for Contaminants and Toxins in Food and Feed, CXS 193-1995 (as amended 2025)",
+      "jurisdiction": "CODEX",
+      "article_or_table": "Lead, edible fats and oils, 0.08 mg/kg; arsenic (total), edible fats and oils, 0.1 mg/kg; no cadmium or mercury entry for oils. CXS 33-1981, CXS 210-1999 and CXS 19-1981 set no metal values and defer to CXS 193",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/4d0e7245-8166-49ca-b822-ca80a1ff5cfe/content",
+      "effective_date": "2025-11-01",
+      "effective_note": "text as last amended by the Codex Alimentarius Commission, November 2025 session",
+      "checked_on": "2026-12-12",
+      "status": "in force"
+    },
+    {
+      "key": "il2016",
+      "name": "Israel MOH 2016 guideline, not in force",
+      "title": "Israel Ministry of Health, National Food Service, Update of guidelines for maximum quantity of heavy metals and tin in food (1 May 2016)",
+      "jurisdiction": "IL",
+      "article_or_table": "Category 2, fats, oils and fat emulsions (water in oil type): Cd 0.03 mg/kg, Hg 0.02 mg/kg",
+      "url": "https://www.gov.il/BlobFolder/policy/fcs-reg-01022007/he/files_databases_fcs_regulations_Reg_01022007.pdf",
+      "effective_date": "2016-05-01",
+      "effective_note": "guideline, indexed as not in force; Israel now applies Regulation (EU) 2023/915 by statute (Public Health Protection (Food) Law 5776-2015, Second Addendum A, item 1), which sets no cadmium, mercury or arsenic row for edible oils",
+      "checked_on": "2026-12-12",
+      "status": "historical reference for HMTc house benchmarks; not a statutory limit"
+    },
+    {
+      "key": "eu2024_1987",
+      "name": "EU 2024/1987",
+      "title": "Commission Regulation (EU) 2024/1987 amending Regulation (EU) 2023/915 as regards maximum levels of nickel in certain foodstuffs",
+      "jurisdiction": "EU",
+      "article_or_table": "Annex I entry 3.6 (nickel), row 3.6.13.3 infant and young child formula placed on the market as liquid, 0.10 mg/kg; no row for vegetable oils or olive oil",
+      "url": "http://data.europa.eu/eli/reg/2024/1987/oj",
+      "effective_date": "2025-07-01",
+      "effective_note": "applies from 1 July 2025; cereal rows from 1 July 2026",
+      "checked_on": "2026-12-12",
+      "status": "in force"
+    },
+    {
+      "key": "gb2762",
+      "name": "GB 2762-2025",
+      "title": "National Food Safety Standard GB 2762-2025, Maximum levels of contaminants in food (China)",
+      "jurisdiction": "CN",
+      "article_or_table": "Table 7 (section 4.7), chromium, raw, pasteurized, sterilized, modified and fermented milk, 0.3 mg/kg; no chromium entry for any edible oil. Table 6 sets nickel 1.0 mg/kg for hydrogenated vegetable oils only",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202509/content_7042295.htm",
+      "effective_date": "2026-09-02",
+      "effective_note": "published 2 September 2025, effective 2 September 2026; replaces GB 2762-2022",
+      "checked_on": "2026-12-12",
+      "status": "in force"
+    },
+    {
+      "key": "swrcb",
+      "name": "CA SWRCB",
+      "title": "California State Water Resources Control Board, hexavalent chromium maximum contaminant level for drinking water",
+      "jurisdiction": "US-CA",
+      "article_or_table": "Cr(VI) MCL 10 µg/L",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/Chromium6.html",
+      "effective_date": "2024-10-01",
+      "effective_note": "MCL effective date",
+      "checked_on": "2026-12-12",
+      "status": "in force"
+    },
+    {
+      "key": "eu2023_915",
+      "name": "EU 2023/915",
+      "title": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food",
+      "jurisdiction": "EU",
+      "article_or_table": "Annex I entry 3.1.18 fats and oils, lead 0.10 mg/kg; inorganic tin, canned foods other than beverages, 200 mg/kg",
+      "url": "http://data.europa.eu/eli/reg/2023/915/oj",
+      "effective_date": "2023-05-25",
+      "effective_note": "applies from 25 May 2023",
+      "checked_on": "2026-12-12",
+      "status": "in force"
+    },
+    {
+      "key": "eu10_2011",
+      "name": "EU 10/2011",
+      "title": "Commission Regulation (EU) No 10/2011 on plastic materials and articles intended to come into contact with food",
+      "jurisdiction": "EU",
+      "article_or_table": "Annex II specific migration limit for aluminum, 1 mg/kg food",
+      "url": "http://data.europa.eu/eli/reg/2011/10/oj",
+      "effective_date": "2011-05-01",
+      "effective_note": "base regulation application date; Annex II as amended",
+      "checked_on": "2026-12-12",
+      "status": "in force"
+    }
+  ],
+  "analytes": {
+    "Pb": {
+      "class": "routine",
+      "basis_label": "strictest government maximum level",
+      "instrument": "gso193",
+      "also": [
+        "cxs193"
+      ],
+      "read_across": false,
+      "note": "GSO 193:2021 and Codex CXS 193-1995 both set 0.08 mg/kg (80 µg/kg) for edible fats and oils."
+    },
+    "Cd": {
+      "class": "routine",
+      "basis_label": "HMTc house benchmark",
+      "instrument": "il2016",
+      "read_across": false,
+      "note": "HMTc house benchmark of 30 µg/kg, carried from the historical Israel MOH 2016 guideline. That guideline is indexed as not in force; Israel now applies EU 2023/915 by statute, which sets no cadmium row for edible oils. No government currently sets a statutory cadmium maximum level for olive oil."
+    },
+    "tAs": {
+      "class": "baseline",
+      "basis_label": "strictest government maximum level",
+      "instrument": "cxs193",
+      "also": [
+        "gso193"
+      ],
+      "read_across": false,
+      "note": "Codex CXS 193-1995 sets total arsenic 0.1 mg/kg (100 µg/kg) for edible fats and oils; GSO 193:2021 sets the same value."
+    },
+    "iAs": {
+      "class": "reflex",
+      "species_parent": "tAs",
+      "note": "Bounded by total arsenic (iAs at or below tAs). No in force text sets an inorganic arsenic limit for olive oil; Codex, GSO and China set inorganic arsenic 0.1 mg/kg only for fish oils (and krill oil in China), and the superseded Israel 2016 guideline listed 0.1 mg/kg for its fats category."
+    },
+    "tHg": {
+      "class": "routine",
+      "basis_label": "HMTc house benchmark",
+      "instrument": "il2016",
+      "read_across": false,
+      "note": "HMTc house benchmark of 20 µg/kg, carried from the historical Israel MOH 2016 guideline (indexed as not in force). No government currently sets a statutory mercury maximum level for olive oil."
+    },
+    "MeHg": {
+      "class": "reflex",
+      "species_parent": "tHg",
+      "note": "Bounded by total mercury (MeHg at or below tHg)."
+    },
+    "Ni": {
+      "class": "routine",
+      "basis_label": "disclosed read-across",
+      "instrument": "eu2024_1987",
+      "read_across": true,
+      "analog_product": "infant and young child formula, liquid",
+      "note": "No government sets a nickel maximum level for unhydrogenated or virgin edible oils (GB 2762-2025 sets 1.0 mg/kg for hydrogenated vegetable oils)."
+    },
+    "Cr": {
+      "class": "routine",
+      "basis_label": "disclosed read-across",
+      "instrument": "gb2762",
+      "read_across": true,
+      "analog_product": "liquid milk",
+      "note": "No government sets a chromium maximum level for any edible oil; GB 2762-2025 Table 7 sets 0.3 mg/kg for milk."
+    },
+    "Cr-VI": {
+      "class": "reflex",
+      "basis_label": "disclosed read-across",
+      "instrument": "swrcb",
+      "read_across": true,
+      "analog_product": "drinking water",
+      "note": "Oral intake Cr(VI) read-across, at or below total chromium."
+    },
+    "Sn": {
+      "class": "conditional",
+      "basis_label": "disclosed read-across",
+      "instrument": "eu2023_915",
+      "read_across": true,
+      "analog_product": "canned foods other than beverages",
+      "conditional_on": "tin or tinplate packaging",
+      "note": "Tin pathway is packaging migration."
+    },
+    "Al": {
+      "class": "conditional",
+      "basis_label": "disclosed read-across",
+      "instrument": "eu10_2011",
+      "read_across": true,
+      "analog_product": "food in contact with plastic materials (specific migration limit)",
+      "conditional_on": "aluminum packaging",
+      "note": "Aluminum pathway is packaging migration."
+    }
+  },
+  "corpus_counts": {
+    "iAs": "8 findings across 4 sources in the Heavy Metal Index (10 table rows, including 2 spread figures folded into a mean). 1 study is sample level: Bodur 2023 (doi:10.1016/j.jfca.2023.105531), 2 Istanbul market oils, both not detected at a limit of detection of 2.86 µg/kg.",
+    "tHg": "6 findings across 3 sources. 1 study is sample level: Sallam 2025, 6 samples, all not detected at below 10 µg/kg. Reporting limits of 10 and 50 µg/kg in this evidence do not rule out values near the 20 µg/kg benchmark.",
+    "Ni": "Llorent-Martinez 2014 (doi:10.1007/s11746-014-2511-5): the 130 µg/kg value is a spiked olive paste experiment and is excluded as occurrence data; unspiked virgin olive oil method detection limit 15 µg/kg, pending primary table verification. Kabaran 2020 reports nickel in ng/ml (mass per volume), so its mean of about 30 and maximum of about 54 are not directly comparable with µg/kg without a density conversion."
+  },
+  "change_log": [
+    {
+      "version": "2026.1",
+      "date": "2026-12-12",
+      "type": "Interim Revision Amendment, trigger 3, documented error",
+      "effective": "2026-12-12",
+      "fixed": [
+        "Total arsenic 100 µg/kg now cites Codex CXS 193-1995 (it was attributed to CXS 210-1999 and CXS 19-1981, which set no metal values). Value unchanged.",
+        "Lead 80 µg/kg now cites GSO 193:2021 by instrument number; the Codex CXS 193-1995 lead value of 80 µg/kg (not 100) is added to the derivation. Value unchanged.",
+        "Cadmium 30 µg/kg and total mercury 20 µg/kg are relabeled as HMTc house benchmarks referencing the historical Israel MOH 2016 guideline, which is not a statutory limit. Values unchanged.",
+        "Chromium read-across now cites GB 2762-2025 (Table 7, section 4.7), which replaced GB 2762-2022. Value unchanged.",
+        "Nickel statement narrowed: GB 2762-2025 sets 1.0 mg/kg for hydrogenated vegetable oils; no government sets one for unhydrogenated or virgin edible oils. EU 2024/1987 entry 3.6 cited with its 1 July 2025 application date. Value unchanged.",
+        "Corpus counts reconciled with the Heavy Metal Index: inorganic arsenic 8 findings across 4 sources; total mercury 6 findings across 3 sources; Llorent-Martinez 2014 spiked value excluded; Kabaran 2020 mass per volume basis noted.",
+        "Creator set to the Institute of Contaminant Standards with Karen Pendergrass as ORCID linked editor; citation form, license line, ISO/IEC 17067:2026 reference and edition dates added; American English and dash-free text."
+      ]
+    },
+    {
+      "version": "2026",
+      "date": "2026-08-14",
+      "type": "Edition",
+      "effective": "2026-08-14",
+      "added": [
+        "First edition of the olive oil standard (published as version 1.0)."
+      ]
+    }
+  ],
+  "transition": "Lots certified before 2026-12-12 remain valid under the same limit values; no limit value changed in 2026.1. For future editions, a lot certified under a prior edition stays valid until its certificate expiry or its date of minimum durability, whichever is earlier; the brand bears the burden of proving the certification date.",
+  "prior_edition_doi": null,
+  "next_edition_doi": null,
+  "reviewers": "Editorial review by the Institute of Contaminant Standards. Competing interests: the Heavy Metal Index and HMTc are separate programs with separate editorial processes, operated by the same institute.",
+  "citation": "Institute of Contaminant Standards. (2026). Olive oil (virgin, refined, pomace): HMTc standard (Edition 2026.1). Heavy Metal Tested & Certified. https://doi.org/10.83138/hmtc.std.30.olive-oil",
+  "dek": "The Heavy Metal Tested & Certified standard for olive oil (virgin, refined, pomace), Category 30 Culinary Oils and Fats, stated as sold. Standard ID HMTC-STD-30. Each analyte carries the strictest government maximum level that applies, a disclosed read-across where no government regulates olive oil, or a labeled HMTc house benchmark (cadmium and total mercury). Limits are stated here; the Heavy Metal Index companion record decides which analytes are tested."
+}

@@ -64,6 +64,10 @@
           "FJ": {
             "value": 200,
             "id": "fj_fsr2009_pb_001_edible_fats_and_oils_200"
+          },
+          "CODEX": {
+            "value": 80,
+            "id": "codex_cxs193_pb_edible_fats_and_oils_80"
           }
         },
         "audit": {
@@ -82,7 +86,9 @@
               "scope": "fat spreads and blended spreads"
             }
           ]
-        }
+        },
+        "instrument_name": "GSO 193:2021",
+        "instrument_citation": "Gulf Technical Regulation GSO 193:2021, lead, edible fats and oils, 0.08 mg/kg. Codex CXS 193-1995 sets the same 0.08 mg/kg."
       },
       "Cd": {
         "type": "gov",
@@ -102,7 +108,11 @@
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_name": "Israel MOH 2016 guideline, not in force",
+        "basis_label": "HMTc house benchmark",
+        "instrument_citation": "Israel MOH National Food Service guideline of 1 May 2016, category 2 fats and oils, Cd 0.03 mg/kg and Hg 0.02 mg/kg. Indexed as not in force; Israel now applies EU 2023/915 by statute, which sets no cadmium or mercury row for edible oils.",
+        "reference_tag": "House benchmark"
       },
       "tAs": {
         "type": "gov",
@@ -111,7 +121,7 @@
         "value_exact": 100,
         "binding_jurisdiction": "CODEX",
         "binding_id": "codex_tas_named-vegetable-oils_100",
-        "binding_scope": "Named vegetable oils",
+        "binding_scope": "Edible fats and oils",
         "binding_instrument": "regulations/codex-fats-oils-contaminants",
         "per_country": {
           "CODEX": {
@@ -145,12 +155,18 @@
           "IL": {
             "value": 1000,
             "id": "il_fcs2016_tas_2_fats_oils_and_fat_emulsions_water_in_oil_type_1000"
+          },
+          "GSO": {
+            "value": 100,
+            "id": "gso193_2021_tas_edible_fats_and_oils_100"
           }
         },
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_name": "Codex CXS 193-1995",
+        "instrument_citation": "Codex CXS 193-1995 (as amended 2025), arsenic (total), edible fats and oils, 0.1 mg/kg. GSO 193:2021 sets the same 0.1 mg/kg."
       },
       "iAs": {
         "type": "subsumed",
@@ -159,7 +175,7 @@
         "subsumed_by": "tAs",
         "binding_total": 100,
         "binding_total_source": "CODEX",
-        "label": "Inorganic arsenic is a component of total arsenic (iAs <= tAs). The iAs value (100 ug/kg) is not below the binding total arsenic ceiling (100 ug/kg), so inorganic arsenic is governed by and bounded by the total arsenic ceiling; no separate iAs ceiling is published. It is enforced by reflex speciation whenever tAs is elevated.",
+        "label": "Inorganic arsenic is a component of total arsenic (iAs <= tAs), so it is governed by and bounded by the total arsenic ceiling of 100 ug/kg (Codex CXS 193-1995); no separate iAs ceiling is published. No in force text sets an inorganic arsenic limit for olive oil; Codex, GSO and China set iAs 0.1 mg/kg only for fish oils (and krill oil in China), and the superseded Israel 2016 guideline listed 0.1 mg/kg for its fats category. It is enforced by reflex speciation whenever tAs is elevated.",
         "candidate": {
           "type": "gov",
           "value": 100,
@@ -185,7 +201,11 @@
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_name": "Israel MOH 2016 guideline, not in force",
+        "basis_label": "HMTc house benchmark",
+        "reference_tag": "House benchmark",
+        "instrument_citation": "Israel MOH National Food Service guideline of 1 May 2016, category 2 fats and oils, Cd 0.03 mg/kg and Hg 0.02 mg/kg. Indexed as not in force; Israel now applies EU 2023/915 by statute, which sets no cadmium or mercury row for edible oils."
       },
       "MeHg": {
         "type": "subsumed",
@@ -211,12 +231,14 @@
         "source_jurisdiction": "EU",
         "source_scope": "infant/young-child formula, liquid",
         "binding_instrument": "regulations/eu-2024-1987-nickel-maximum-levels",
-        "label": "No government sets a nickel maximum level for an edible oil or fat in any jurisdiction. This reads across the nearest applicable sovereign nickel ML on olive oil's own product-as-placed-on-market (liquid) basis: EU Reg 2024/1987 nickel in infant and young-child formula (liquid form), 100 ug/kg. The more permissive EU fruiting-vegetable nickel ML (400 ug/kg) was the alternative food-type sibling; it was rejected because it would admit oil at concentrations the primary literature flags as contaminated (ground-harvest samples reported at 220-330 ug/kg). Disclosed as a read-across, not direct EU governance of oil; clean commercial olive oil clears 100 ug/kg with headroom (Kabaran 2020 Cyprus n=27 mean 30, max 54; Llorent-Martinez 2014 virgin olive oil below detection).",
+        "label": "No government sets a nickel maximum level for unhydrogenated or virgin edible oils (GB 2762-2025 sets 1.0 mg/kg for hydrogenated vegetable oils only, and EU 2024/1987 entry 3.6 has no row for vegetable oils or olive oil). This reads across the nearest applicable sovereign nickel ML on olive oil's own product-as-placed-on-market (liquid) basis: EU Reg 2024/1987 entry 3.6, infant and young-child formula placed on the market as liquid, 100 ug/kg (applies from 1 July 2025). The more permissive EU fruiting-vegetable nickel ML (400 ug/kg) was the alternative food-type sibling; it was rejected because it would admit oil at concentrations the primary literature flags as contaminated (ground-harvest samples reported at 220 to 330 ug/kg). Disclosed as a read-across, not direct EU governance of oil. Occurrence context: Kabaran 2020 (Cyprus, n=27) reports nickel as mean 30 and max 54 ng/ml, a mass per volume basis not directly comparable with ug/kg without a density conversion; Llorent-Martinez 2014 is cited only for its unspiked virgin olive oil method detection limit of 15 ug/kg (pending primary table verification), and its 130 ug/kg spiked-paste value is excluded as occurrence data.",
         "per_country": {},
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_name": "EU 2024/1987",
+        "instrument_citation": "Commission Regulation (EU) 2024/1987, Annex I entry 3.6 (nickel), row 3.6.13.3 liquid infant and young child formula, 0.10 mg/kg as placed on the market; applies from 1 July 2025; no row for vegetable oils or olive oil."
       },
       "Cr": {
         "type": "read_across",
@@ -225,14 +247,16 @@
         "value_exact": 300,
         "source_id": "china_gb2762_cr_liquid_milk_300",
         "source_jurisdiction": "CN",
-        "source_scope": "raw, pasteurized, sterilized, modified and fermented milk (GB 2762-2022 Table 7, section 4.7); total Cr, not Cr-VI",
+        "source_scope": "raw, pasteurized, sterilized, modified and fermented milk (GB 2762-2025 Table 7, section 4.7); total Cr, not Cr-VI",
         "binding_instrument": "regulations/china-gb-2762-2022-contaminants",
-        "label": "No government sets a total-chromium maximum level for an edible oil or fat in any jurisdiction. This reads across the strictest real food total-chromium ML on the matching liquid, product-as-placed-on-market basis: China GB 2762-2022 total chromium in liquid milk, 300 ug/kg (test method GB 5009.123). Clean commercial olive oil passes (Kabaran 2020 Cyprus n=27 mean 124, max 218; Llorent-Martinez 2014 virgin olive oil below detection); grossly contaminated oil fails. This total-chromium ceiling is the reflex-speciation screen for the hexavalent-chromium control below. GB 2762-2025 supersedes GB 2762-2022 on 2026-09-02; re-verify this value against the 2025 revision at that time.",
+        "label": "No government sets a total-chromium maximum level for an edible oil or fat in any jurisdiction. This reads across the strictest real food total-chromium ML on the matching liquid, product-as-placed-on-market basis: China GB 2762-2025 total chromium in liquid milk, 300 ug/kg (test method GB 5009.123). Clean commercial olive oil passes (Kabaran 2020 Cyprus n=27 reports mean 124 and max 218 ng/ml, a mass per volume basis; Llorent-Martinez 2014 unspiked virgin olive oil chromium is pending primary table verification); grossly contaminated oil fails. This total-chromium ceiling is the reflex-speciation screen for the hexavalent-chromium control below. GB 2762-2025 supersedes GB 2762-2025 on 2026-09-02; re-verify this value against the 2025 revision at that time.",
         "per_country": {},
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_name": "GB 2762-2025",
+        "instrument_citation": "China GB 2762-2025, Table 7 (section 4.7), chromium in milk 0.3 mg/kg; published 2 September 2025, effective 2 September 2026; no chromium entry for any edible oil."
       },
       "Cr-VI": {
         "type": "read_across",
@@ -248,7 +272,9 @@
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_name": "CA SWRCB",
+        "instrument_citation": "California State Water Resources Control Board, hexavalent chromium maximum contaminant level for drinking water. Cr(VI) MCL 10 µg/L."
       },
       "Sn": {
         "type": "read_across",
@@ -264,7 +290,8 @@
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_citation": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food. Annex I entry 3.1.18 fats and oils, lead 0.10 mg/kg; inorganic tin, canned foods other than beverages, 200 mg/kg."
       },
       "Al": {
         "type": "read_across",
@@ -275,12 +302,13 @@
         "source_jurisdiction": "EU",
         "source_scope": "plastic food-contact materials and articles",
         "binding_instrument": "regulations/eu-10-2011-food-contact-plastics-sml",
-        "label": "No government sets an aluminium maximum level for an edible oil or fat. The demonstrated aluminium pathway in a bottled oil is migration from packaging (Charfi 2026: 670 ug/kg from aluminium containers versus 120 ug/kg or below for glass and PET). This reads across the EU Reg 10/2011 aluminium specific-migration limit, 1000 ug/kg, the sovereign instrument that bounds aluminium migrating into food from a contact material (derived against the EFSA aluminium tolerable weekly intake). The specific-migration limit is applied at face value as a conservative total-content ceiling; the elevated case arose from aluminium metal containers, and the migration limit is disclosed as the nearest sovereign anchor, not direct total-content governance of oil.",
+        "label": "No government sets an aluminum maximum level for an edible oil or fat. The demonstrated aluminum pathway in a bottled oil is migration from packaging (Charfi 2026: 670 ug/kg from aluminum containers versus 120 ug/kg or below for glass and PET). This reads across the EU Reg 10/2011 aluminum specific-migration limit, 1000 ug/kg, the sovereign instrument that bounds aluminum migrating into food from a contact material (derived against the EFSA aluminum tolerable weekly intake). The specific-migration limit is applied at face value as a conservative total-content ceiling; the elevated case arose from aluminum metal containers, and the migration limit is disclosed as the nearest sovereign anchor, not direct total-content governance of oil.",
         "per_country": {},
         "audit": {
           "same_form": [],
           "other_form": []
-        }
+        },
+        "instrument_citation": "Commission Regulation (EU) No 10/2011 on plastic materials and articles intended to come into contact with food. Annex II specific migration limit for aluminum, 1 mg/kg food."
       }
     }
   },
@@ -299,8 +327,9 @@
   "verify": {
     "defects": [],
     "warnings": [
-      "olive-oil[default].Pb: informational — stricter rows exist for a different product form (TH 40 [fat spreads and blended spreads]; SG 40 [fat spreads and blended spreads])"
+      "olive-oil[default].Pb: informational: stricter rows exist for a different product form (TH 40 [fat spreads and blended spreads]; SG 40 [fat spreads and blended spreads])"
     ],
     "status": "PASS"
-  }
+  },
+  "edition_record": "data/standards/editions/olive-oil.json"
 }

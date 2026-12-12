@@ -427,6 +427,13 @@ function cellsBindingDerivation(primary, subName, leadOverride) {
 // --- drive --------------------------------------------------------------------
 let n = 0
 for (const page of DOC.pages) {
+  // A page with a verified edition record (data/standards/editions/<slug>.json) is maintained from that
+  // record, with its corrected citations, edition dates and change log. Regenerating it from the catalog
+  // template would silently revert those corrections, so it is kept as committed.
+  if (fs.existsSync(path.join(REPO, "data/standards/editions", page.slug + ".json")) && fs.existsSync(path.join(OUT, page.slug + ".md"))) {
+    console.log("  kept " + page.slug + ".md (edition record: data/standards/editions/" + page.slug + ".json)")
+    continue
+  }
   const variants = page.variants.map((v) => {
     const rec = JSON.parse(fs.readFileSync(path.join(COMPILED, `${v.record}.json`), "utf8"))
     const vmap = rec.variants || { both: normalizeCells(rec.cells) }

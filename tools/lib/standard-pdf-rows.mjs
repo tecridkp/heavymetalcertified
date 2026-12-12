@@ -42,6 +42,8 @@ function instrumentBlob(c) {
 // and a bare "European Union" does not hide EU 2024/1987 vs EU 2023/915 vs EU 10/2011.
 export function sourceName(c) {
   if (!c) return ""
+  // An explicit instrument name on the cell (set from a verified edition record) wins.
+  if (c.instrument_name) return String(c.instrument_name)
   const blob = instrumentBlob(c)
   for (const { re, name } of INSTRUMENT_PATTERNS) if (re.test(blob)) return name
   const jur = c.binding_jurisdiction || c.source_jurisdiction || ""
@@ -55,6 +57,7 @@ function basisPhrase(c) {
   const t = cellKindOf(c)
   const disclosed = disclosedBasis(c)
   if (disclosed && name === disclosed) return disclosed
+  if (c.basis_label) return name ? `${c.basis_label} (${name})` : String(c.basis_label)
   if (t === "read_across") return name ? `read-across (${name})` : `human-grade read-across (${jl(c.source_jurisdiction)})`
   if (t === "gov") return name ? `government maximum level (${name})` : "government maximum level"
   if (t === "form_split") return name ? `strictest government ML, set by product form (${name})` : "strictest government ML, set by product form"
@@ -122,7 +125,7 @@ export function references(cells) {
     if (!name) continue
     if (!seen.has(name)) {
       const scope = String(c.binding_scope || c.source_scope || "").replace(/\|/g, "/").trim()
-      seen.set(name, { name, ks: [], scope, readAcross: t === "read_across" })
+      seen.set(name, { name, ks: [], scope, citation: c.instrument_citation || "", tag: c.reference_tag || "", readAcross: t === "read_across" })
       order.push(name)
     }
     const g = seen.get(name)
@@ -131,12 +134,12 @@ export function references(cells) {
   }
   return order.map((name, i) => {
     const g = seen.get(name)
-    const scope = g.scope ? ` ${g.scope}.` : ""
+    const scope = g.citation ? ` ${g.citation}` : g.scope ? ` ${g.scope}.` : ""
     return {
       n: i + 1,
       head: name,
       meta: `Binds ${g.ks.join(", ")}.${scope}`,
-      tag: g.readAcross ? "Read-across" : "Maximum level",
+      tag: g.tag || (g.readAcross ? "Read-across" : "Maximum level"),
     }
   })
 }

@@ -326,11 +326,11 @@ function buildModel(fm, body, cfg) {
   const isManual = cfg.pathSeg === "manuals"
   const isStandard = cfg.pathSeg === "standards" || isManual
   const yr = year || "2026"
-  const citeAs = isStandard
+  const citeAs = fm.cite_as ? String(fm.cite_as) : isStandard
     ? houseApaCite({ title, year: yr, doi, kind: isManual ? "manual" : "standard" })
     : `Pendergrass, K.${year ? " (" + year + ")." : ""} ${title}. Heavy Metal Certified.${doi ? " https://doi.org/" + doi : (url ? " " + url : "")}`
-  const licenseLine = `© ${yr} Institute of Contaminant Standards / Heavy Metal Certified. All rights reserved.`
-  const footerLicense = "© All rights reserved"
+  const licenseLine = fm.license_line ? String(fm.license_line) : `© ${yr} Institute of Contaminant Standards / Heavy Metal Certified. All rights reserved.`
+  const footerLicense = fm.footer_license ? String(fm.footer_license) : "© All rights reserved"
   const footerCite = isManual
     ? houseFooterCite({ label: "Heavy Metal Certified", edition: title, doi, reserved: footerLicense, kind: "manual" })
     : `Heavy Metal Certified  ·  ${url}  ·  ${footerLicense}`
@@ -345,7 +345,7 @@ function buildModel(fm, body, cfg) {
     // The ORCID iD is printed as text between the name and the affiliation so
     // extracted PDF text never has an empty token (two separators in a row).
     // The identifier is also the link target.
-    authorLine: {
+    authorLine: fm.author_line && typeof fm.author_line === "object" ? fm.author_line : {
       name: "Karen Pendergrass",
       affil: "Heavy Metal Tested & Certified, Institute of Contaminant Standards",
       orcid: "0000-0002-2348-7259",
@@ -362,6 +362,8 @@ function buildModel(fm, body, cfg) {
     references,
     url,
     pathSeg: cfg.pathSeg,
+    backMatterOverrides: fm.back_matter || null,
+    docAuthor: fm.doc_author || "Karen Pendergrass",
   }
 }
 
@@ -593,7 +595,13 @@ function ScholarlyDocument(m) {
     // One text run, with the ORCID iD between the name and the affiliation.
     // A separate badge or a flex row left an empty slot (two separators, or the
     // affiliation dropped to the next line). The digits are the link target.
-    h(Text, { key: "a", style: s.authorLine }, [
+    m.authorLine.editor
+      ? h(Text, { key: "a", style: s.authorLine }, [
+          `${m.authorLine.name} · Editor: ${m.authorLine.editor} (`,
+          h(Link, { key: "orcid", src: `https://orcid.org/${m.authorLine.orcid}`, style: s.authorText }, "ORCID iD"),
+          `) · ${m.authorLine.affil}`,
+        ])
+      : h(Text, { key: "a", style: s.authorLine }, [
       `${m.authorLine.name} · `,
       h(
         Link,
@@ -635,7 +643,7 @@ function ScholarlyDocument(m) {
 
   return h(
     Document,
-    { title: m.title, author: "Karen Pendergrass", subject: "Heavy Metal Certified", creator: "Heavy Metal Certified" },
+    { title: m.title, author: m.docAuthor || "Karen Pendergrass", subject: "Heavy Metal Certified", creator: "Heavy Metal Certified" },
     h(Page, { size: "LETTER", style: s.page }, [
       ...children,
       // Static footer, repeated on every page. react-pdf's dynamic `render`
