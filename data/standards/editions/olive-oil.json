@@ -228,7 +228,7 @@
       "read_across": true,
       "analog_product": "canned foods other than beverages",
       "conditional_on": "tin or tinplate packaging",
-      "note": "Tin pathway is packaging migration."
+      "note": "Tested only for tin can packaging. Olive oil in glass or non-tin bottles is exempt from routine tin testing: the highest verified olive oil tin worldwide is 11,100 µg/kg (WHO GEMS/Food 2005), 5.6% of the limit. See heavymetalcertified.com/program/testing-rules."
     },
     "Al": {
       "class": "conditional",
@@ -258,7 +258,11 @@
         "Chromium read-across now cites GB 2762-2025 (Table 7, section 4.7), which replaced GB 2762-2022. Value unchanged.",
         "Nickel statement narrowed: GB 2762-2025 sets 1.0 mg/kg for hydrogenated vegetable oils; no government sets one for unhydrogenated or virgin edible oils. EU 2024/1987 entry 3.6 cited with its 1 July 2025 application date. Value unchanged.",
         "Corpus counts reconciled with the Heavy Metal Index: inorganic arsenic 8 findings across 4 sources; total mercury 6 findings across 3 sources; Llorent-Martinez 2014 spiked value excluded; Kabaran 2020 mass per volume basis noted.",
-        "Creator set to the Institute of Contaminant Standards with Karen Pendergrass as ORCID linked editor; citation form, license line, ISO/IEC 17067:2026 reference and edition dates added; American English and dash-free text."
+        "Creator set to the Institute of Contaminant Standards with Karen Pendergrass as ORCID linked editor; citation form, license line, ISO/IEC 17067:2026 reference and edition dates added; American English and dash-free text.",
+        "Tin rationale corrected: Charfi 2026 measured no tin, so it is no longer cited for tin. Tin evidence now cites WHO GEMS/Food 2005 (maximum 11,100 µg/kg, 5.6% of the limit) and Astolfi et al. 2021 (maximum 1.94 µg/kg in glass). Value unchanged."
+      ],
+      "added": [
+        "Tin and packaging section: the 200,000 µg/kg tin limit stays; olive oil in glass or non-tin bottles is exempt from routine tin testing; tin can packaging is always tested. Value unchanged."
       ]
     },
     {

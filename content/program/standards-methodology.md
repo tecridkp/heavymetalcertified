@@ -17,6 +17,7 @@ connections:
   - { label: "Method v1 to Method v2", href: "/program/method" }
   - { label: "How limits are derived", href: "/program/structure" }
   - { label: "The subcategory standards register", href: "/standards" }
+  - { label: "Testing rules: core four, tin and packaging, baseline", href: "/program/testing-rules" }
   - { label: "Regulatory Watch", href: "/articles/regulatory-watch" }
   - { label: "Example: olive oil standard (HMTC-STD-30)", href: "/standards/olive-oil" }
   - { label: "Heavy Metal Index", href: "https://heavymetalindex.com" }
