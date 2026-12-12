@@ -245,7 +245,16 @@ async function build(slug) {
       }
     : { title: `${title}: HMTc Standard`, dek, updated: /^\d{4}-\d{2}/.test(eff) ? eff.slice(0, 7) : "2026-08", ...(certDoi ? { cert_doi: certDoi } : {}) }
   fs.mkdirSync(OUT, { recursive: true })
-  await renderScholarlyPdf({ fm, body: ed ? dedash(body) : body, outPath: path.join(OUT, `${slug}.pdf`), cfg: { masthead: "Heavy Metal Certified  ·  Certification Standard", slug, pathSeg: "standards", references: references(cells) } })
+  await renderScholarlyPdf({ fm, body: ed ? dedash(body) : body, outPath: path.join(OUT, `${slug}.pdf`), cfg: { masthead: "Heavy Metal Certified  ·  Certification Standard", slug, pathSeg: "standards", references: references(cells), meta: {
+    edition: ed ? ed.edition : (pfm.edition || null),
+    standardId: ed ? ed.standard_id : (pfm.standard_id || null),
+    year: ed ? ed.dates.valid_from : String(eff),
+    subject: pfm.subcategory || title,
+    creators: ed ? [ed.creator.name, ed.editor.name] : undefined,
+    rights: ed ? "Prose " + ed.license.prose.title + " (CC BY 4.0). " + ed.license.structured_data + " " + ed.license.marks : undefined,
+    licenseUrl: ed ? ed.license.prose.path : undefined,
+    keywords: [catName, "heavy metals", "certification standard"].filter(Boolean),
+  } } })
   console.log(`standard-pdf: wrote content/static/standards/${slug}.pdf`)
 }
 

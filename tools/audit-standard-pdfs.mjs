@@ -49,8 +49,13 @@ function nextLines(text, label) {
 export function auditPdfText(text, bytes, cells) {
   const flags = []
   if (/\bTier\s*[12]\b/.test(text) || /\bTIER\b/.test(text)) flags.push("tier")
-  const orcid = text.includes("0000-0002-2348-7259")
-  if (!orcid || /Pendergrass\s*·\s*·/.test(text)) flags.push("orcid")
+  // Universal ORCID rule (12 Dec 2026): the byline carries the official green iD icon as a
+  // link annotation to the ORCID record. A missing link, an empty slot, or the raw number
+  // printed in the byline is stale.
+  const raw = Buffer.isBuffer(bytes) ? bytes.toString("latin1") : String(bytes || "")
+  const orcidLink = raw.includes("/URI (https://orcid.org/0000-0002-2348-7259)")
+  const rawNumberByline = /Pendergrass\s*·\s*0000-0002-2348-7259/.test(text) || /\(ORCID (iD|linked)\)/.test(text)
+  if (!orcidLink || rawNumberByline || /Pendergrass\s*·\s*·/.test(text)) flags.push("orcid")
   if (/\bbriefing\b/i.test(text)) flags.push("briefing")
   // Old generator basis cells. Narrative "strictest applicable government maximum level"
   // in the method paragraph is not a basis cell; a named "(Instrument)" cell is not generic.

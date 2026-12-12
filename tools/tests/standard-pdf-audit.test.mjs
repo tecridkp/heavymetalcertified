@@ -2,11 +2,12 @@ import assert from "node:assert/strict"
 import test from "node:test"
 import { auditPdfText } from "../audit-standard-pdfs.mjs"
 
-const bytes = Buffer.from("%PDF-1.3\n/Producer (react-pdf)\n%%EOF")
+const bytes = Buffer.from("%PDF-1.3\n/Producer (react-pdf)\n/URI (https://orcid.org/0000-0002-2348-7259)\n%%EOF")
+const bytesNoOrcidLink = Buffer.from("%PDF-1.3\n/Producer (react-pdf)\n%%EOF")
 
-test("a house PDF with a named basis and the ORCID digits is clean", () => {
+test("a house PDF with a named basis and the linked ORCID iD icon is clean", () => {
   const text = [
-    "Karen Pendergrass · 0000-0002-2348-7259 · Heavy Metal Tested & Certified",
+    "Karen Pendergrass · Heavy Metal Tested & Certified",
     "government maximum level in the product's native basis",
     "every value traces to a named sovereign maximum level, disclosed",
     "Lead (Pb)",
@@ -18,6 +19,14 @@ test("a house PDF with a named basis and the ORCID digits is clean", () => {
   ].join("\n")
   const cells = { iAs: { type: "subsumed", value: null, subsumed_by: "tAs" } }
   assert.deepEqual(auditPdfText(text, bytes, cells), [])
+})
+
+test("raw ORCID number in the byline or no ORCID link annotation is stale (icon rule)", () => {
+  const cells = {}
+  assert.ok(auditPdfText("Karen Pendergrass · 0000-0002-2348-7259 · ICS\nThis standard", bytes, cells).includes("orcid"))
+  assert.ok(auditPdfText("Karen Pendergrass · Editor: Karen Pendergrass (ORCID iD) · ICS", bytes, cells).includes("orcid"))
+  assert.ok(auditPdfText("Karen Pendergrass · ICS", bytesNoOrcidLink, cells).includes("orcid"))
+  assert.ok(!auditPdfText("Karen Pendergrass · ICS", bytes, cells).includes("orcid"))
 })
 
 test("tier, empty ORCID, briefing, generic basis, and a numeric subsumed species are stale", () => {

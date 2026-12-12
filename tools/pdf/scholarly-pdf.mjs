@@ -29,6 +29,8 @@ import {
   StyleSheet,
   renderToFile,
 } from "@react-pdf/renderer"
+import { embedPdfMetadata } from "./pdf-metadata.mjs"
+import { BRAND, PUBLISHER, EDITOR, dedashMeta, productBase, standardDocTitle, standardIdOf } from "../lib/pdf-identity.mjs"
 import { registerFonts } from "./fonts.mjs"
 import { houseApaCite, houseFooterCite } from "../lib/house-cite.mjs"
 import { backMatterBlocks } from "../lib/pdf-back-matter.mjs"
@@ -340,6 +342,7 @@ function buildModel(fm, body, cfg) {
 
   return {
     isStandard,
+    doi,
     licenseLine,
     footerLicense,
     masthead: cfg.masthead,
@@ -376,10 +379,11 @@ function buildModel(fm, body, cfg) {
 // vectors so it stays sharp in print. The link target carries the identifier.
 const ORCID_CELL_MARK = "{{ORCID}}"
 const ORCID_URL = "https://orcid.org/0000-0002-2348-7259"
-function OrcidIcon({ size = 11 }) {
+function OrcidIcon({ size = 11, orcid }) {
+  const id = orcid ? String(orcid).replace(/^https?:\/\/orcid\.org\//, "") : null
   return h(
     Link,
-    { src: ORCID_URL, style: { marginLeft: 2, marginRight: 1, textDecoration: "none" } },
+    { src: id ? "https://orcid.org/" + id : ORCID_URL, style: { marginLeft: 2, marginRight: 1, textDecoration: "none" } },
     h(Svg, { width: size, height: size, viewBox: "0 0 256 256" }, [
       h(Circle, { key: "bg", cx: 128, cy: 128, r: 128, fill: "#A6CE39" }),
       h(Path, { key: "id", fill: "#fff", d: "M86.3 186.2H70.9V79.1h15.4v107.1zm22.6-107.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z" }),
@@ -624,18 +628,16 @@ function ScholarlyDocument(m) {
     m.authorLine.editor
       ? h(View, { key: "a", style: s.authorRow }, [
           h(Text, { key: "t", style: s.authorText }, `${m.authorLine.name} · Editor: ${m.authorLine.editor}`),
-          h(OrcidIcon, { key: "orcid", size: 11 }),
+          h(OrcidIcon, { key: "orcid", size: 11, orcid: m.authorLine.orcid }),
           h(Text, { key: "f", style: s.authorText }, ` · ${m.authorLine.affil}`),
         ])
-      : h(Text, { key: "a", style: s.authorLine }, [
-      `${m.authorLine.name} · `,
-      h(
-        Link,
-        { key: "orcid", src: `https://orcid.org/${m.authorLine.orcid}`, style: s.authorText },
-        m.authorLine.orcid,
-      ),
-      ` · ${m.authorLine.affil}`,
-    ]),
+      // Universal rule (12 Dec 2026): never print the raw ORCID number or an "(ORCID iD)"
+      // label. Every byline carries the official green iD icon, linked to the record.
+      : h(View, { key: "a", style: s.authorRow }, [
+          h(Text, { key: "t", style: s.authorText }, m.authorLine.name),
+          h(OrcidIcon, { key: "orcid", size: 11, orcid: m.authorLine.orcid }),
+          h(Text, { key: "f", style: s.authorText }, ` · ${m.authorLine.affil}`),
+        ]),
     m.gradeLine ? h(Text, { key: "g", style: s.gradeLine }, m.gradeLine) : null,
     h(View, { key: "rule", style: s.ruleBurgundy }),
     h(FrontMatter, { key: "fm", ...m }),
@@ -669,7 +671,7 @@ function ScholarlyDocument(m) {
 
   return h(
     Document,
-    { title: m.title, author: m.docAuthor || "Karen Pendergrass", subject: "Heavy Metal Certified", creator: "Heavy Metal Certified" },
+    { title: m.docMeta.title, author: m.docMeta.author, subject: m.docMeta.subject, keywords: m.docMeta.keywords.join(", "), creator: "Heavy Metal Certified", language: "en-US" },
     h(Page, { size: "LETTER", style: s.page }, [
       ...children,
       // Static footer, repeated on every page. react-pdf's dynamic `render`
@@ -682,8 +684,41 @@ function ScholarlyDocument(m) {
 }
 
 // ── public API ──────────────────────────────────────────────────────────────
+// Machine metadata for EVERY PDF this renderer writes (standards, manuals, briefings):
+// DataCite-aligned PDF Info + XMP (Dublin Core, PRISM prism:doi, pdfx:doi). See
+// tools/pdf/pdf-metadata.mjs and second-brain standards/UNIVERSAL-PDF-DOI-PUBLISHING-STANDARD.md.
+export function docMetaOf(m, fm, cfg) {
+  const cm = cfg.meta || {}
+  const doi = m.doi || null
+  const isStd = cfg.pathSeg === "standards"
+  const kindLabel = isStd ? "certification standard" : cfg.pathSeg === "manuals" ? "certification program manual" : "evidence briefing"
+  const title = isStd
+    ? standardDocTitle({ title: m.title, edition: cm.edition, year: cm.year || m.firstPublished || m.revision })
+    : dedashMeta(/^Heavy Metal/.test(m.title) ? m.title : BRAND + " " + m.title)
+  const stdId = isStd ? standardIdOf({ standardId: cm.standardId, doi }) : null
+  const subject = [BRAND + " " + kindLabel, cm.subject || m.title, cm.edition ? "Edition " + cm.edition : null, stdId, doi ? "doi:" + doi : null, PUBLISHER].filter(Boolean).join("; ")
+  const keywords = [BRAND, PUBLISHER, isStd ? productBase(m.title) : null, stdId, doi, ...(cm.keywords || []), ...m.keywords]
+  return {
+    title,
+    author: EDITOR + "; " + PUBLISHER,
+    creators: cm.creators || [PUBLISHER, EDITOR],
+    publisher: PUBLISHER,
+    subject,
+    description: m.abstract || null,
+    keywords: [...new Set(keywords.filter(Boolean).map(dedashMeta))],
+    rights: cm.rights || m.licenseLine,
+    licenseUrl: cm.licenseUrl || null,
+    doi,
+    url: m.url,
+    date: (m.revision || m.firstPublished || "") || null,
+    language: "en-US",
+  }
+}
+
 export async function renderScholarlyPdf({ fm, body, outPath, cfg }) {
   const model = buildModel(fm, body, cfg)
+  model.docMeta = docMetaOf(model, fm, cfg)
   await renderToFile(h(ScholarlyDocument, model), outPath)
+  await embedPdfMetadata(outPath, model.docMeta)
   return model
 }

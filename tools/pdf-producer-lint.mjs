@@ -20,11 +20,31 @@ import { fileURLToPath } from "node:url"
 export const BROWSER_MARKERS = ["Skia/PDF", "Skia", "Chromium", "HeadlessChrome", "wkhtmltopdf", "Puppeteer", "Playwright"]
 
 // Pure, testable check on the raw PDF bytes (Buffer or string).
+// Only producer/creator FIELDS are scanned (PDF Info /Producer and /Creator as literal or
+// hex strings, XMP pdf:Producer and xmp:CreatorTool). Body text, keywords and the XMP
+// abstract legitimately name the metal chromium, which must not read as a browser print.
+function decodeHex(h) {
+  const b = h.replace(/\s+/g, "")
+  let out = ""
+  if (/^feff/i.test(b)) { for (let i = 4; i + 3 < b.length; i += 4) out += String.fromCharCode(parseInt(b.slice(i, i + 4), 16)) }
+  else { for (let i = 0; i + 1 < b.length; i += 2) out += String.fromCharCode(parseInt(b.slice(i, i + 2), 16)) }
+  return out
+}
+export function producerFields(text) {
+  const vals = []
+  const re = /\/(Producer|Creator)\s*(?:\(((?:\\.|[^\\)])*)\)|<([0-9A-Fa-f\s]*)>)/g
+  let m
+  while ((m = re.exec(text))) vals.push(m[2] != null ? m[2] : decodeHex(m[3]))
+  const x = /<(pdf:Producer|xmp:CreatorTool)>([^<]*)</g
+  while ((m = x.exec(text))) vals.push(m[2])
+  return vals
+}
 export function checkPdfProducer(buf) {
   const text = Buffer.isBuffer(buf) ? buf.toString("latin1") : String(buf)
-  const hasReactPdf = /react-pdf/i.test(text)
-  const browserHit = BROWSER_MARKERS.find((m) =>
-    new RegExp(m.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").test(text)) || null
+  const fields = producerFields(text)
+  const hasReactPdf = fields.some((v) => /react-pdf/i.test(v))
+  const browserHit = BROWSER_MARKERS.find((mk) =>
+    fields.some((v) => new RegExp(mk.replace(/[.*+?^$(){}|[\]\\]/g, "\\$&"), "i").test(v))) || null
   return { ok: hasReactPdf && !browserHit, hasReactPdf, browserHit }
 }
 

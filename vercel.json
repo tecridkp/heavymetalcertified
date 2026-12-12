@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "dnf install -y nss nspr mesa-libgbm && npm ci",
-  "buildCommand": "node tools/design-lint.mjs && npm run build:design-review",
+  "buildCommand": "node tools/design-lint.mjs && node tools/build-pdf-headers.mjs --check && npm run build:design-review",
   "outputDirectory": "public",
   "framework": null,
   "cleanUrls": true,
@@ -56,6 +56,3934 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/aas-injectable.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Injectable-Anabolic-androgenic-Steroids-Standard-2026-HMTC-STD-26.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.26.aas-injectable>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/air-product-refill-materials.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Replacement-refill-Materials-for-Any-Dispensing-System-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.air-product-refill-materials>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/anti-static-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Anti-static-Products-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.anti-static-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/anti-wrinkle-wrinkle-release-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Anti-wrinkle-wrinkle-release-Products-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.anti-wrinkle-wrinkle-release-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/antiperspirant.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Antiperspirant-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/art-craft-materials.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Art-and-Craft-Materials-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.art-craft-materials>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/automatic-puff-releasers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Automatic-Puff-Releasers-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.automatic-puff-releasers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-cereals-dry.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Cereals-and-Dry-Grain-Products-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.baby-cereals-dry>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-lotion-cream.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Lotion-and-Cream-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-lotion-cream>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-oil.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Oil-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-oil>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-powder-cornstarch.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Powder-Cornstarch-Base-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-powder-cornstarch>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-shampoo-body-wash.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Shampoo-and-Body-Wash-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-shampoo-body-wash>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-sunscreen-chemical.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Sunscreen-Chemical-UV-Filters-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-sunscreen-chemical>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-sunscreen-mineral.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Sunscreen-Mineral-UV-Filters-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-sunscreen-mineral>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-talcum-powder.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Talcum-Powder-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-talcum-powder>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/baby-wipes.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Baby-Wipes-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.baby-wipes>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bakeware.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bakeware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.bakeware>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bar-bath-soap.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bar-bath-Soap-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.bar-bath-soap>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/beef-product.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Beef-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bibs.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bibs-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/blankets-and-sleep-sacks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Blankets-and-Sleep-Sacks-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bleaching-whitening-additives.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bleaching-whitening-Additives-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.bleaching-whitening-additives>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/body-hand-leave-on-skin-care.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Body-hand-Leave-on-Skin-Care-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.body-hand-leave-on-skin-care>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/body-wash-shower-gel.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Body-Wash-shower-Gel-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.body-wash-shower-gel>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bone-broth.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bone-Broth-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bottled-drinking-water.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bottled-Drinking-Water-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bouillon-seasoning-blends.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bouillon-stock-Cubes-and-Powdered-Seasoning-Blends-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/bread-and-baked-goods.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Bread-and-Baked-Goods-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.bread-and-baked-goods>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/breakfast-cereal-non-rice.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Breakfast-Cereal-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.breakfast-cereal-non-rice>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/breakfast-cereal-rice-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Breakfast-Cereal-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.breakfast-cereal-rice-based>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/breath-fresheners.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Breath-Fresheners-Standard-2026-HMTC-STD-20.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.20.breath-fresheners>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cannabis-concentrates.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cannabis-Concentrates-and-Extracts-Standard-2026-HMTC-STD-25.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.25.cannabis-concentrates>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cannabis-edibles.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cannabis-Edibles-Standard-2026-HMTC-STD-25.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.25.cannabis-edibles>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cannabis-flower.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cannabis-Flower-and-Dried-Herb-Standard-2026-HMTC-STD-25.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.25.cannabis-flower>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cannabis-tinctures-oils.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cannabis-Tinctures-and-Sublingual-Oils-Standard-2026-HMTC-STD-25.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.25.cannabis-tinctures-oils>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cannabis-topicals.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cannabis-Topicals-Standard-2026-HMTC-STD-25.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.25.cannabis-topicals>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cannabis-vape-cartridge-fill.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cannabis-Vape-Cartridge-Fill-Standard-2026-HMTC-STD-25.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.25.cannabis-vape-cartridge-fill>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/canned-meats.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Canned-Meats-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/canned-seafood.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Canned-Seafood-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.canned-seafood>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/capillary-reed-wood-diffusers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Capillary-Reed-wood-Diffusers-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.capillary-reed-wood-diffusers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/car-seats.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Car-Seats-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.car-seats>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cashews.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cashews-Standard-2026-HMTC-STD-28.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.28.cashews>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cephalopods.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cephalopods-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.cephalopods>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/childrens-lip-balm-mineral-bearing.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Children-s-Lip-Balm-Mineral-bearing-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.childrens-lip-balm-mineral-bearing>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/childrens-lip-balm-plain.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Children-s-Lip-Balm-Plain-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.childrens-lip-balm-plain>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/childrens-makeup.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Children-s-Makeup-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.childrens-makeup>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/childrens-nail-polish.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Children-s-Nail-Polish-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.childrens-nail-polish>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/chocolate.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cocoa-and-Chocolate-Products-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/clasps-fasteners-infant-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Clasps-fasteners-Used-in-Infant-Products-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.clasps-fasteners-infant-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cocoa-beverage-mixes.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cocoa-hot-chocolate-Beverage-Mixes-and-Malted-Drink-Powders-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/coffee-ready-to-drink.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Coffee-Ready-to-drink-Standard-2026-HMTC-STD-5.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.5.coffee-ready-to-drink>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/coffee.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Coffee-Standard-2026-HMTC-STD-5.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.5.coffee>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/conditioner-adult-rinse-out.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Conditioner-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.conditioner-adult-rinse-out>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/confectionery-candy.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Candy-and-Confectionery-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cooking-oils-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cooking-Oils-Other-Standard-2026-HMTC-STD-30.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.30.cooking-oils-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cookware-ceramic-coated.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ceramic-coated-Cookware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.cookware-ceramic-coated>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cookware-metal-alloy.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Metal-and-Alloy-Cookware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.cookware-metal-alloy>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cookware-nonstick-coated.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Nonstick-coated-Cookware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.cookware-nonstick-coated>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cookware-specialty-alloy.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Specialty-Alloy-Cookware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.cookware-specialty-alloy>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cribs-and-bassinets.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cribs-and-Bassinets-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.cribs-and-bassinets>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cultivated-mushrooms-oyster-shiitake.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oyster-and-Shiitake-Mushrooms-Standard-2026-HMTC-STD-29.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.29.cultivated-mushrooms-oyster-shiitake>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cultivated-mushrooms.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cultivated-Mushrooms-Standard-2026-HMTC-STD-29.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.29.cultivated-mushrooms>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/cutting-boards.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cutting-Boards-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.cutting-boards>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-cheese.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cheese-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-cheese>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-condensed-evaporated.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Condensed-and-Evaporated-Milks-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-condensed-evaporated>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-cream.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cream-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-cream>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-milk-camel.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Camel-Milk-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-milk-camel>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-milk-cow.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Liquid-Milk-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-milk-cow>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-milk-goat-sheep.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Liquid-Milk-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-milk-goat-sheep>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-milk-powders.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Milk-Powders-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-milk-powders>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dairy-yogurt-cultured.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Yogurt-and-Cultured-Dairy-Standard-2026-HMTC-STD-24.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.24.dairy-yogurt-cultured>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/deep-conditioning-treatments-rinse-off.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Deep-Conditioning-Treatments-hair-Masks-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.deep-conditioning-treatments-rinse-off>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dentifrices.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Dentifrices-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/denture-orthodontic-care.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Denture-and-Orthodontic-appliance-Care-Standard-2026-HMTC-STD-20.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.20.denture-orthodontic-care>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/deodorants.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Deodorants-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.deodorants>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/diaper-cream-non-zno.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Diaper-Cream-Non-ZnO-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.diaper-cream-non-zno>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/diaper-cream-zno.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Diaper-Cream-ZnO-based-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.diaper-cream-zno>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/douches-vaginal-irrigation.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Douches-and-Vaginal-Irrigation-Solutions-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.douches-vaginal-irrigation>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dried-fruit.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Dried-Fruit-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dusting-powder-cornstarch-adult.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Dusting-Powder-Cornstarch-Base-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.dusting-powder-cornstarch-adult>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/dusting-talc-powders-adult.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Dusting-talc-Powders-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.dusting-talc-powders-adult>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/eggs-product.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Eggs-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/electric-plug-in-evaporators.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Electric-Plug-in-Evaporators-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.electric-plug-in-evaporators>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/exfoliants-scrubs.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Exfoliants-scrubs-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.exfoliants-scrubs>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/eye-makeup.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Eye-Makeup-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.eye-makeup>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fabric-contact-combination-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Combination-Products-Serving-Multiple-Functions-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.fabric-contact-combination-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fabric-contact-products-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Fabric-contact-Home-Products-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.fabric-contact-products-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fabric-protectants.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fabric-Protectants-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.fabric-protectants>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fabric-refresher-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fabric-Refresher-Products-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.fabric-refresher-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fabric-softeners.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fabric-Softeners-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.fabric-softeners>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/face-neck-leave-on-skin-care.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Face-neck-Leave-on-Skin-Care-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.face-neck-leave-on-skin-care>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/face-paint.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Children-s-Face-Paint-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.face-paint>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/facial-cleansers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Facial-Cleansers-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.facial-cleansers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/feminine-deodorants.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Feminine-Deodorants-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.feminine-deodorants>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/feminine-wipes.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Feminine-Wipes-and-Towelettes-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.feminine-wipes>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fermented-beverages-non-tea-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fermented-Beverages-Non-tea-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/filter-media-and-housings.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Filter-Media-and-Housings-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.filter-media-and-housings>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fish-freshwater.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Freshwater-Fish-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.fish-freshwater>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fish-marine-non-predatory.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Marine-Non-predatory-Fish-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.fish-marine-non-predatory>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fish-marine-predatory.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Marine-Predatory-Fish-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.fish-marine-predatory>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fish-sauce.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fish-Sauce-Standard-2026-HMTC-STD-32.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.32.fish-sauce>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/flavored-waters.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Flavored-Waters-Standard-2026-HMTC-STD-5.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.5.flavored-waters>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/floss-interdental-cleaners.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Floss-and-Interdental-Cleaners-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/flour-non-rice.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Flour-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.flour-non-rice>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-cans-lids.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Cans-lids-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-cans-lids>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-caps-closures.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Caps-closures-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-caps-closures>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-flexible-pouches-films.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Flexible-Pouches-films-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-flexible-pouches-films>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-foils-wraps.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Foils-wraps-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-foils-wraps>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-glass-jars.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Glass-Jars-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-glass-jars>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-paperboard-cartons.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Paperboard-Cartons-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-paperboard-cartons>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-packaging-plastic-tubs.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plastic-Tubs-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-packaging-plastic-tubs>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-prep-blender-jars.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Blender-Jars-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-prep-blender-jars>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-prep-coffee-maker-pathways.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Coffee-maker-Pathways-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-prep-coffee-maker-pathways>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-prep-kettle-interiors.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Kettle-Interiors-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-prep-kettle-interiors>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-prep-processor-bowls.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Food-Processor-Bowls-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-prep-processor-bowls>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-storage-glass-containers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Glass-Food-Storage-Containers-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-storage-glass-containers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-storage-lids-gaskets.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Lids-gaskets-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-storage-lids-gaskets>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-storage-plastic-containers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plastic-Food-Storage-Containers-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-storage-plastic-containers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/food-storage-silicone.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Silicone-Food-Storage-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.food-storage-silicone>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fragrance-preparations.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fragrance-Preparations-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.fragrance-preparations>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fresh-fruit.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fresh-and-Frozen-Fruit-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fruit-juice-not-canned.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fruit-Juice-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.fruit-juice-not-canned>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fruit-juices-apple-containing.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fruit-Juices-Apple-containing-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fruit-juices-non-apple.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fruit-Juices-Non-apple-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fruit-purees.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fruit-Purees-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.fruit-purees>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/fruit-snacks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fruit-Snacks-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/game-meats.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Game-Meats-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/gel-diffusers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Gel-Diffusers-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.gel-diffusers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/grain-based-snacks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Grain-based-Snacks-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.grain-based-snacks>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/gummies-jellies.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Gummies-and-Jelly-Sweets-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/hair-dye-rinse-off.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Hair-Dye-color-Rinses-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.hair-dye-rinse-off>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/hair-removal-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Hair-Removal-Products-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.hair-removal-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/hand-soap.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Hand-Soap-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.hand-soap>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/heated-oil-diffusers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Heated-Oil-Diffusers-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.heated-oil-diffusers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/herbal-botanical-infusions.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Herbal-botanical-Infusions-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/high-chairs-and-booster-seats.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-High-Chairs-and-Booster-Seats-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.high-chairs-and-booster-seats>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/home-air-emission-products-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Home-air-Emission-Products-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.home-air-emission-products-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/honey.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Honey-Standard-2026-HMTC-STD-31.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.31.honey>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/hot-chili-sauces.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Hot-Sauce-and-Chili-Sauces-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/incense-sticks-cones.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Incense-Sticks-cones-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.incense-sticks-cones>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/infant-carriers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Infant-Carriers-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.infant-carriers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/infant-clothing.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Clothing-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/infant-formula-powder.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Infant-Formula-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.infant-formula-powder>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/infant-formula-ready-to-feed.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Infant-Formula-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.infant-formula-ready-to-feed>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/infant-nursery-water.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Infant-Water-Nursery-Water-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/instant-air-refreshment-sprays.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Instant-Air-Refreshment-Sprays-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.instant-air-refreshment-sprays>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/intimate-washes-cleansers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Intimate-Washes-and-Cleansers-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.intimate-washes-cleansers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/kombucha-tea-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Kombucha-Tea-based-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/lamb-mutton.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Lamb-mutton-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/laundry-detergent-boosters-additives.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Laundry-Detergent-Boosters-additives-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.laundry-detergent-boosters-additives>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/laundry-detergents.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Laundry-Detergents-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.laundry-detergents>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/laundry-prewash-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Laundry-Prewash-Products-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.laundry-prewash-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/laundry-starch-sizing-fabric-finish.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Laundry-Starch-sizing-fabric-Finish-Products-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.laundry-starch-sizing-fabric-finish>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/leafy-vegetables-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Leafy-and-Green-Vegetables-Other-Than-Spinach-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/leave-on-hair-preparations.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Leave-on-Hair-Preparations-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.leave-on-hair-preparations>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/leave-on-preparations-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Leave-on-Preparations-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.leave-on-preparations-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/legumes-pulses-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Legumes-and-Pulses-Standard-2026-HMTC-STD-27.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.27.legumes-pulses-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/lipstick.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Lip-Products-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.lipstick>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/makeup-body-paints-bases-fixatives.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Makeup-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.makeup-body-paints-bases-fixatives>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/makeup-foundation-powders-blush.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Makeup-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.makeup-foundation-powders-blush>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/manicuring-preparations-leave-on.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Manicuring-Preparations-That-Remain-on-Nails-skin-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.manicuring-preparations-leave-on>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/matcha.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Matcha-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/menstrual-cups.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Menstrual-Cups-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.menstrual-cups>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/menstrual-discs.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Menstrual-Discs-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.menstrual-discs>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/menstrual-intimate-products-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Menstrual-and-Intimate-Products-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.menstrual-intimate-products-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/menstrual-pads.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Menstrual-Pads-and-Liners-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.menstrual-pads>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/menstrual-tampons.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Menstrual-Tampons-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.menstrual-tampons>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/mineral-water.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Mineral-Water-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/mixed-meals-prepared-foods.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Mixed-and-Prepared-Meals-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/mixed-meals.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Mixed-Meals-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.mixed-meals>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/mouthwash-oral-rinse.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Mouthwash-oral-Rinse-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/mustard-mayo-dressings.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Prepared-Mustard-Mayonnaise-and-Salad-Dressings-Standard-2026-HMTC-STD-32.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.32.mustard-mayo-dressings>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/nebula-diffusers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Nebula-Diffusers-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.nebula-diffusers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/non-root-vegetable-purees.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Non-root-Vegetable-Purees-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.non-root-vegetable-purees>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/non-root-vegetables.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Non-root-Vegetables-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/nut-seed-butters-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Nut-and-Seed-Butters-Standard-2026-HMTC-STD-28.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.28.nut-seed-butters-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/nuts-seeds-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Nuts-and-Seeds-Standard-2026-HMTC-STD-28.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.28.nuts-seeds-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/olive-oil.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Olive-Oil-Standard-2026-1-HMTC-STD-30.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.30.olive-oil>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/oral-irrigators-water-flossers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Irrigators-water-Flossers-and-Tips-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/oral-products-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Oral-Products-Standard-2026-HMTC-STD-20.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.20.oral-products-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/other-grain-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Grain-Products-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.other-grain-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pasta-rice-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pasta-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.pasta-rice-based>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pasta-wheat-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pasta-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.pasta-wheat-based>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/peanut-butter.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Peanut-Butter-Standard-2026-HMTC-STD-27.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.27.peanut-butter>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/peanuts.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Peanuts-Standard-2026-HMTC-STD-27.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.27.peanuts>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/peptides-injectable-hormones.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Injectable-Peptide-Hormones-Standard-2026-HMTC-STD-26.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.26.peptides-injectable-hormones>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/peptides-nasal-sublingual.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Nasal-sublingual-troche-Gray-market-Peptide-Preparations-Standard-2026-HMTC-STD-26.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.26.peptides-nasal-sublingual>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/period-underwear-reusable-garments.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Period-Underwear-and-Reusable-Garments-Standard-2026-HMTC-STD-15.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.15.period-underwear-reusable-garments>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/permanent-hair-dyes-tints.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Permanent-Hair-Dyes-tints-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.permanent-hair-dyes-tints>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-chews-dental.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pet-Chews-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-chews-dental>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-canned-wet.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Canned-Wet-Pet-Food-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-canned-wet>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-dry-kibble.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Dry-Pet-Food-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-dry-kibble>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-fermentation-derived-protein.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fermentation-derived-Single-cell-Protein-Ingredients-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-fermentation-derived-protein>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-fish-marine-protein.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Fish-based-Marine-protein-Pet-Diets-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-fish-marine-protein>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-freeze-dried.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Freeze-dried-Dehydrated-Pet-Food-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-freeze-dried>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-raw.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Raw-Pet-Food-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-raw>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-food-semi-moist.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Semi-moist-Pet-Food-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-food-semi-moist>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-milk-replacers-specialty-liquids.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pet-Milk-Replacers-and-Specialty-Liquids-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-milk-replacers-specialty-liquids>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-botanical-herbal.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Botanical-herbal-Blends-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-botanical-herbal>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-calming-behavioral.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Calming-behavioral-Supplements-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-calming-behavioral>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-functional-blends.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Joint-skin-coat-Functional-Blends-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-functional-blends>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-oils.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oils-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-oils>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Pet-Ingestibles-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-probiotics-digestive.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Probiotics-digestive-Aids-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-probiotics-digestive>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-supplements-vitamin-mineral.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Vitamin-mineral-Supplements-Standard-2026-HMTC-STD-18.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.18.pet-supplements-vitamin-mineral>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-toppers-mixers-broths.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pet-Toppers-Mixers-and-Broths-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-toppers-mixers-broths>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pet-treats-snacks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pet-Treats-and-Snacks-Standard-2026-HMTC-STD-17.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.17.pet-treats-snacks>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pickled-fermented-vegetables.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pickled-Fermented-and-Brined-Vegetables-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/plant-based-meat-alternatives.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plant-based-Meat-Alternatives-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/plant-milks-non-soy-non-rice.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plant-Milks-Non-soy-Non-rice-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/plant-milks-rice-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plant-Milks-Rice-based-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/plant-milks-soy-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plant-Milks-Soy-based-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/play-yards-and-gates.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Play-Yards-and-Gates-enclosures-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.play-yards-and-gates>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pork-product.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pork-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/potpourri-sachets.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Potpourri-sachets-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.potpourri-sachets>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/poultry-product.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Poultry-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/pre-treaters-stain-removers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pre-treaters-and-Stand-alone-Stain-spot-Removers-Standard-2026-HMTC-STD-19.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.19.pre-treaters-stain-removers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/processed-meats.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Processed-Meats-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/refined-sugar.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Refined-Sugar-Standard-2026-HMTC-STD-31.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.31.refined-sugar>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/research-chem-raw-powders.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Raw-AAS-Peptide-Powders-Standard-2026-HMTC-STD-26.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.26.research-chem-raw-powders>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/rice-beverages-rice-milk.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Rice-Beverages-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.rice-beverages-rice-milk>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/rice-bulk-grain.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Rice-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.rice-bulk-grain>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/rice-grain-syrup.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Rice-and-Grain-Syrup-Standard-2026-HMTC-STD-31.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.31.rice-grain-syrup>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/rice-noodles.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Rice-Noodles-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.rice-noodles>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/rice-snacks-crackers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Rice-Snacks-and-Crackers-Standard-2026-HMTC-STD-3.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.3.rice-snacks-crackers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/rinse-off-preparations-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Rinse-off-Preparations-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.rinse-off-preparations-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/root-tuber-vegetables.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Root-and-Tuber-Vegetables-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/root-vegetable-purees.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Root-vegetable-Purees-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.root-vegetable-purees>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/salt.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Salt-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sarms-oral.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-SARMs-Standard-2026-HMTC-STD-26.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.26.sarms-oral>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/scented-candles.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Scented-Candles-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.scented-candles>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/scented-wax-blocks-melts.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Scented-Wax-Blocks-wax-Melts-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.scented-wax-blocks-melts>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/seaweed-kelp-foods.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Seaweed-and-Kelp-Foods-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.seaweed-kelp-foods>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sensor-puff-releasers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sensor-Puff-Releasers-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.sensor-puff-releasers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/shampoo-adult.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Shampoo-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.shampoo-adult>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/shaving-cream-gel-foam.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Shaving-Cream-gel-foam-Standard-2026-HMTC-STD-14.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.14.shaving-cream-gel-foam>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/shellfish.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Shellfish-Standard-2026-HMTC-STD-6.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.6.shellfish>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/soft-drinks-carbonated-beverages.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Soft-Drinks-carbonated-Beverages-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/soups-broths-stocks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Soups-Broths-and-Stocks-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/soy-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Soy-Products-Standard-2026-HMTC-STD-27.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.27.soy-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/soy-sauce-fermented.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Soy-Sauce-and-Fermented-Seasoning-Sauces-Standard-2026-HMTC-STD-32.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.32.soy-sauce-fermented>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sparkling-carbonated-water.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sparkling-carbonated-Water-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/spices.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Herbs-Spices-and-Dried-Seasonings-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/spinach.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Spinach-and-Similar-Leaves-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sports-energy-drinks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sports-energy-Drinks-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/strollers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Strollers-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.strollers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sun-suntan-mineral.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sun-suntan-Products-Mineral-UV-Filters-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.sun-suntan-mineral>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sun-suntan-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sun-suntan-Products-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.sun-suntan-products>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sunflower-seed-butter.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sunflower-Seed-Butter-Standard-2026-HMTC-STD-28.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.28.sunflower-seed-butter>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/sunflower-seeds.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sunflower-Seeds-Standard-2026-HMTC-STD-28.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.28.sunflower-seeds>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-algae-seaweed-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-algae-seaweed-based>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-amino-acids-isolates.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-amino-acids-isolates>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-bars-labeled.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Food-like-Forms-Bars-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-bars-labeled>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-botanicals-herbs.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-botanicals-herbs>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-clay-mineral-earth.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-clay-mineral-earth>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-enzymes.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-enzymes>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-greens-superfood.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-greens-superfood>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-mushroom-fungal.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-mushroom-fungal>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oil-based.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oil-based>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-liquids-droppers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Liquids-Droppers-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-liquids-droppers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-liquids-shots.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Liquids-Liquid-Shots-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-liquids-shots>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-liquids-syrups.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Liquids-Syrups-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-liquids-syrups>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-liquids-tinctures.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Liquids-Tinctures-drops-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-liquids-tinctures>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-capsules.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Capsules-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-capsules>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-effervescent.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Effervescent-Tablets-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-effervescent>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-gummies.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Gummies-chewables-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-gummies>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-lozenges.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Lozenges-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-lozenges>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-powders.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Powders-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-powders>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-softgels.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Softgels-gelcaps-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-softgels>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-oral-solids-tablets.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Oral-Solids-Tablets-caplets-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-oral-solids-tablets>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-probiotics.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-probiotics>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-protein-collagen-powders.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-protein-collagen-powders>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-teas-labeled.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Food-like-Forms-Teas-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-teas-labeled>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/supplements-vitamin-mineral.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ingredient-Class-Standard-2026-HMTC-STD-16.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.16.supplements-vitamin-mineral>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/swings-and-bouncers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Swings-and-Bouncers-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.swings-and-bouncers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/syrups-maple-agave-molasses.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Syrups-Standard-2026-HMTC-STD-31.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.31.syrups-maple-agave-molasses>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tableware-ceramicware.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Ceramicware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.tableware-ceramicware>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tableware-decorative-decals-coatings.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Decorative-Decals-coatings-on-Tableware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.tableware-decorative-decals-coatings>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tableware-glassware.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Glassware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.tableware-glassware>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tableware-metal-bottles-tumblers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Metal-Bottles-tumblers-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.tableware-metal-bottles-tumblers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tableware-plastic-drinkware.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plastic-Drinkware-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.tableware-plastic-drinkware>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tattoo-inks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Tattoo-Inks-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/teething-and-snacks.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Teething-Biscuits-and-Finger-Snacks-Standard-2026-HMTC-STD-1.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.1.teething-and-snacks>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tomato-condiments.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Tomato-Condiments-Standard-2026-HMTC-STD-32.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.32.tomato-condiments>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tongue-cleaners-scrapers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Tongue-Cleaners-scrapers-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toothbrushes.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Toothbrushes-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toothpaste.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Children-s-Toothpaste-Standard-2026-HMTC-STD-2.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.2.toothpaste>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toy-chests.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Toy-Chests-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toy-chests>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toy-pacifiers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Toy-Pacifiers-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toy-pacifiers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-attached-cribs-playpens.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Toys-Attached-to-Cribs-playpens-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-attached-cribs-playpens>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-balloons.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Balloons-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-balloons>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-balls.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Balls-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-balls>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-battery-electronic.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Battery-operated-electronic-Toys-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-battery-electronic>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-crafts-other.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Other-Toys-crafts-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-crafts-other>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-marbles.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Marbles-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-marbles>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-painted.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-General-Toys-with-Paint-surface-Coatings-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-painted>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-pompoms-fibrous-craft.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Pompoms-and-Similar-Small-Fibrous-Craft-Items-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-pompoms-fibrous-craft>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-projectile-guns.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Projectile-Toys-and-Toy-Guns-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-projectile-guns>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-rattles.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Rattles-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-rattles>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-sound-producing.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Sound-producing-Toys-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-sound-producing>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-squeeze.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Squeeze-Toys-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-squeeze>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-stroller-carriage.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Stroller-carriage-Toys-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-stroller-carriage>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-stuffed-bean-bag.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Stuffed-Toys-and-Bean-Bag-type-Toys-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-stuffed-bean-bag>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-stuffing-materials.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Stuffing-Materials-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-stuffing-materials>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-substrate-materials.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Toy-Substrate-Materials-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-substrate-materials>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-with-magnets.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Toys-with-Magnets-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-with-magnets>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/toys-yo-yo-elastic-tether.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Yo-yo-Elastic-Tether-Toys-Standard-2026-HMTC-STD-21.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.21.toys-yo-yo-elastic-tether>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/traditional-eye-cosmetics.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Traditional-imported-Eye-Cosmetics-Standard-2026-HMTC-STD-13.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.13.traditional-eye-cosmetics>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/tree-nuts-high-nickel.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-High-nickel-Tree-Nuts-Standard-2026-HMTC-STD-28.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.28.tree-nuts-high-nickel>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/true-tea-camellia-sinensis.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-True-Tea-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/utensils-metal.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Metal-Utensils-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.utensils-metal>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/utensils-plastic-silicone-tools.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Plastic-silicone-Tools-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.utensils-plastic-silicone-tools>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/vacuum-cleaner-fragrance-additives.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Vacuum-Cleaner-Fragrance-Additives-Standard-2026-HMTC-STD-22.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.22.vacuum-cleaner-fragrance-additives>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/vegetable-juices-non-root.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Vegetable-Juices-Non-root-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/vegetable-juices-root-vegetable-containing.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Vegetable-Juices-Root-vegetable-containing-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/vinegar.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Vinegar-Standard-2026-HMTC-STD-32.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.32.vinegar>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/walkers.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Walkers-Standard-2026-HMTC-STD-10.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.10.walkers>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/water-filters.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Water-Filters-Standard-2026-HMTC-STD-23.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.23.water-filters>; rel=\"cite-as\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/whitening-products.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Whitening-Products-Standard-2026.pdf\""
+        }
+      ]
+    },
+    {
+      "source": "/(static/standards|standards)/wild-mushrooms.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Heavy-Metal-Tested-and-Certified-Wild-Mushrooms-Standard-2026-HMTC-STD-29.pdf\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://doi.org/10.83138/hmtc.std.29.wild-mushrooms>; rel=\"cite-as\""
         }
       ]
     }
