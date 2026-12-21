@@ -100,3 +100,5 @@ A Proposition 65 listing, in the end, is a government telling the public that a 
       <p style="font-size:11.5px;line-height:1.55;color:#a9a1a1;max-width:84ch;margin:0">Prose CC BY 4.0. Direct reproduction of substantial portions requires written permission from Institute of Contaminant Standards (ICS)</p>
     </div>
   </div>
+
+This page describes the certification program and is general information, not legal advice.

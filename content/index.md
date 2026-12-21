@@ -12,6 +12,70 @@ home_snapshot:
   - ["Priority metals", "8"]
 ---
 
+
+<section id="shelf-clarity" style="max-width:1760px;margin:0 auto;padding:64px 48px 56px;background:#F1EBDF;border-bottom:1px solid #EAA221" data-no-cite>
+  <div style="display:grid;grid-template-columns:88px minmax(0,1fr);gap:24px;align-items:center;margin-bottom:36px">
+    <img src="/static/hmtc-mark-red.svg" alt="Heavy Metal Tested & Certified unmodified trademark seal" width="72" height="84" style="display:block;width:72px;height:84px" />
+    <div>
+      <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#480C24;margin:0 0 6px">Why Brands Choose Explicit Heavy Metal Proof</p>
+      <h2 style="font-family:Lora,serif;font-weight:400;font-size:34px;line-height:1.18;color:#480C24;margin:0">Split-second clarity, public standards, and checkable lot-level proof.</h2>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-bottom:40px">
+    <div style="background:#fffdfb;border:1px solid #480C24;border-top:4px solid #EAA221;padding:24px">
+      <h3 style="font-family:Lora,serif;font-weight:400;font-size:20px;color:#480C24;margin:0 0 10px">Split-second clarity, not nebulous badges</h3>
+      <p style="font-size:14.5px;line-height:1.68;color:#2b1f1f;margin:0">Your customer knows in a glance that the product was third-party tested for heavy metals and met published limits, without having to guess what a generic &ldquo;clean&rdquo; label covers.</p>
+    </div>
+    <div style="background:#fffdfb;border:1px solid #480C24;border-top:4px solid #EAA221;padding:24px">
+      <h3 style="font-family:Lora,serif;font-weight:400;font-size:20px;color:#480C24;margin:0 0 10px">Public standards, not secret thresholds</h3>
+      <p style="font-size:14.5px;line-height:1.68;color:#2b1f1f;margin:0">Every HMTc limit is open, DOI-cited, and grounded in the strictest verified government regulations cell-by-cell. Anyone can inspect the exact numbers on <a href="/standards" style="color:#480C24">/standards</a>.</p>
+    </div>
+    <div style="background:#fffdfb;border:1px solid #480C24;border-top:4px solid #EAA221;padding:24px">
+      <h3 style="font-family:Lora,serif;font-weight:400;font-size:20px;color:#480C24;margin:0 0 10px">Lot-level lab proof, not annual snapshots</h3>
+      <p style="font-size:14.5px;line-height:1.68;color:#2b1f1f;margin:0">Accredited ISO/IEC 17025 laboratories issue verifiable lot records (TECRID) tied to real production runs, backed by practical supplier remediation and verified-lot sourcing (VLE).</p>
+    </div>
+  </div>
+  <div style="overflow-x:auto;background:#fffdfb;border:1px solid #480C24">
+    <table style="width:100%;border-collapse:collapse;font-size:14px">
+      <thead>
+        <tr style="background:#480C24;color:#F1EBDF;text-align:left">
+          <th style="padding:14px 16px;font-weight:500">Dimension</th>
+          <th style="padding:14px 16px;font-weight:500">Conventional Generic Badges</th>
+          <th style="padding:14px 16px;font-weight:500;color:#EAA221">Heavy Metal Tested &amp; Certified (HMTc)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e8e1db">
+          <td style="padding:13px 16px;color:#480C24">On-pack clarity</td>
+          <td style="padding:13px 16px;color:#3f3a3a">Broad &ldquo;clean&rdquo; language that leaves buyers asking whether heavy metals were tested</td>
+          <td style="padding:13px 16px;color:#2b1f1f">Explicit Heavy Metal Tested &amp; Certified mark answering the exact question in under a second</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e8e1db;background:#faf7f4">
+          <td style="padding:13px 16px;color:#480C24">Numeric limits &amp; DOIs</td>
+          <td style="padding:13px 16px;color:#3f3a3a">Proprietary or unpublished category thresholds</td>
+          <td style="padding:13px 16px;color:#2b1f1f">Public, DOI-cited numeric limits for 8 priority metals (10 analytes) in native basis</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e8e1db">
+          <td style="padding:13px 16px;color:#480C24">Verification proof</td>
+          <td style="padding:13px 16px;color:#3f3a3a">Annual snapshots or static PDF certificates</td>
+          <td style="padding:13px 16px;color:#2b1f1f">Checkable lot-level laboratory records (<a href="/verify" style="color:#480C24">/verify</a>) under ongoing surveillance</td>
+        </tr>
+        <tr style="background:#faf7f4">
+          <td style="padding:13px 16px;color:#480C24">Lab billing &amp; remediation</td>
+          <td style="padding:13px 16px;color:#3f3a3a">Bundled or undisclosed testing fees; limited remediation path</td>
+          <td style="padding:13px 16px;color:#2b1f1f">At-cost ISO/IEC 17025 lab billing ($275 / $495) with zero markup plus <a href="/program/remediation" style="color:#480C24">Active Remediation</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin:20px 0 0;display:flex;flex-wrap:wrap;gap:14px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em">
+    <a href="/how-to-get-certified" style="color:#480C24">5-Step Certification Path</a>
+    <a href="/pricing" style="color:#480C24">Transparent Pricing</a>
+    <a href="/compare" style="color:#480C24">Full Comparison Matrix</a>
+    <a href="/faq" style="color:#480C24">12 Core Buyer FAQs</a>
+  </p>
+</section>
+
 <section id="what" style="max-width:1760px;margin:0 auto;padding:72px 48px 72px" data-no-cite>
   <div style="display:grid;grid-template-columns:300px minmax(0,1fr);gap:96px;align-items:start" class="hmtc-prose-grid">
     <div>
@@ -31,7 +95,7 @@ home_snapshot:
     <a href="/analytes/lead" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Lead</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">82 &middot; Pb &middot; Total elemental lead</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">EFSA (2010) could not identify a threshold for the critical neurodevelopmental effects in children; JECFA withdrew its provisional tolerable weekly intake in 2011 as no longer health-protective for an endpoint without one.</p></a>
     <a href="/analytes/cadmium" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Cadmium</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">48 &middot; Cd &middot; Total elemental cadmium</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">Biological half-life of 10 to 30 years with the renal cortex as target organ. IARC classifies cadmium and its compounds as Group 1, carcinogenic to humans.</p></a>
     <a href="/analytes/arsenic" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Arsenic</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">33 &middot; As &middot; Inorganic (iAs), speciated</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">IARC Group 1 on lung, skin and bladder cancer evidence. EFSA&rsquo;s 2024 reassessment derived a cancer reference point near 0.06 &micro;g/kg bw/day and found margins of exposure at current dietary intakes low.</p></a>
-    <a href="/analytes/mercury" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Mercury</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">80 &middot; Hg &middot; Total; MeHg on trigger</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">Crosses the blood&ndash;brain barrier and accumulates in developing neural tissue; prenatal and early postnatal windows are the most critical exposure periods.</p></a>
+    <a href="/analytes/mercury" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Mercury</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">80 &middot; Hg &middot; Total; MeHg on trigger</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">Crosses the blood to brain barrier and accumulates in developing neural tissue; prenatal and early postnatal windows are the most critical exposure periods.</p></a>
     <a href="/analytes/nickel" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Nickel</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">28 &middot; Ni &middot; Total elemental nickel</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">EFSA has established a chronic tolerable daily intake of 13 &micro;g/kg bw/day. Largely controllable through sourcing and process control.</p></a>
     <a href="/analytes/tin" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Tin</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">50 &middot; Sn &middot; Total elemental tin</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">Acute gastrointestinal endpoint only, with a very large margin to chronic-effect levels. Carried mainly as a sentinel for packaging integrity.</p></a>
     <a href="/analytes/aluminum" style="display:block;text-decoration:none;background:#fffdfb;padding:20px 21px"><div style="font-family:Lora,serif;font-size:20px;line-height:1.25;color:#9f2727">Aluminum</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae;margin-top:5px">13 &middot; Al &middot; Total elemental aluminum</div><p style="font-size:12.5px;line-height:1.6;color:#736b6b;margin:11px 0 0">JECFA has established a provisional tolerable weekly intake of 2 mg/kg bw/week. Controllable through water treatment and process controls.</p></a>
@@ -46,7 +110,7 @@ home_snapshot:
     </div>
     <div style="min-width:0" class="hmtc-faq-list">
       <details class="hmtc-faq" data-hmi-faq="home"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">What products can be certified today?</span></summary><div class="hmtc-faq-a" data-hmi-faq-answer><p>A product is eligible the moment a published standard exists for its subcategory. The register lists every live standard and which of them already carry a firm analyte limit. A firm limit is published for each analyte as it clears the five shipping gates, and the standard widens as the evidence base and governance review clear more cells. A brand does not wait for the rest of its category.</p><a class="hmtc-faq-link" href="/standards">See the register &rarr;</a></div></details>
-      <details class="hmtc-faq" data-hmi-faq="home"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">How much does certification cost, and how long does it take?</span></summary><div class="hmtc-faq-a" data-hmi-faq-answer><p>Fees are annual and scale with the applicant&rsquo;s gross annual revenue, so a small brand is not priced at an enterprise rate. Two-year terms take 10% off and three-year terms 20%. Standard processing runs four to eight weeks; rush handling is $5,000 for ten business days and $10,000 for three.</p></div></details>
+      <details class="hmtc-faq" data-hmi-faq="home"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">How much does certification cost, and how long does it take?</span></summary><div class="hmtc-faq-a" data-hmi-faq-answer><p>Fees are annual and scale with the applicant&rsquo;s gross annual revenue, so a small brand is not priced at an enterprise rate. Two-year terms take 10% off and three-year terms 20%. ISO/IEC 17025 laboratory tests ($275 for the 8-metal ICP-MS panel and $495 for inorganic arsenic speciation) and shipping are billed strictly at cost with zero markup. Certification proceeds through five transparent stages from application intake to seal issuance; see <a href="/pricing">/pricing</a> and <a href="/how-to-get-certified">/how-to-get-certified</a> for full details.</p></div></details>
       <details class="hmtc-faq" data-hmi-faq="home"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">What does the HMTc mark mean on a package?</span></summary><div class="hmtc-faq-a" data-hmi-faq-answer><p>That the product was tested at an accredited laboratory and found at or below every value in the published standard for its subcategory, on the published analyte panel, in the basis the product is sold in. The mark must appear with a scope line naming the standard and its edition, so the claim can be checked rather than trusted.</p></div></details>
       <details class="hmtc-faq" data-hmi-faq="home"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Does certification mean a product is safe?</span></summary><div class="hmtc-faq-a" data-hmi-faq-answer><p>No, and the program does not claim it. Certification is a statement about a measurement against a published threshold, not a health verdict on an individual product or diet. A program implying otherwise would be making a claim its evidence cannot support.</p></div></details>
       <details class="hmtc-faq" data-hmi-faq="home"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Who sets the limits, and are they stricter than government limits?</span></summary><div class="hmtc-faq-a" data-hmi-faq-answer><p>Each limit defaults to the strictest applicable government maximum, in the product&rsquo;s native basis. For the four Tier-1 toxics and for the cells no government regulates, the program pools peer-reviewed and government occurrence data and takes the stricter of that pooled figure and the government maximum: sometimes stricter than a government limit, never looser.</p><a class="hmtc-faq-link" href="/program/structure">How limits are derived &rarr;</a></div></details>

@@ -146,3 +146,5 @@ rail_box:
   </div>
   <p style="font-size:16.5px;line-height:1.78;color:#3f3a3a;margin:0 0 18px;max-width:72ch">A denial can be appealed to the Independent Appeals Committee, whose review is binding on the program operator. That route exists precisely so that a refusal can be tested by someone who does not answer to the party who issued it.</p>
 </section>
+
+**Program basis and material-connection disclosure:** Heavy Metal Tested & Certified (HMTc) is a voluntary third-party certification program licensed for a fee. Every seal and verification record ties to a published subcategory standard, edition, numeric limit table, and tested lot scope verified by ISO/IEC 17025 accredited laboratory analysis. Full standards: [/standards](/standards).

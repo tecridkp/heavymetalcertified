@@ -30,6 +30,12 @@ Regulatory and quality teams check whether a certification&rsquo;s scientific ba
 
 HMTc is not legal advice, and it does not determine a brand&rsquo;s reporting, recall, disclosure, or contractual obligations. It provides a documented, independently verified control record. It does not promise a legal outcome.
 
+## Does certification protect against lawsuits, Prop 65 notices, or FDA action?
+
+Heavy Metal Tested & Certified documents independent ISO/IEC 17025 laboratory testing against strict, publicly published numeric standards, ongoing lot surveillance, and Active Remediation due diligence. However, certification is not legal insurance, a regulatory exemption, or a guarantee against consumer lawsuits, California Proposition 65 notices, or FDA enforcement action. Brands should rely on qualified legal counsel for regulatory defense. This page describes the certification program and is general information, not legal advice.
+
+For additional commercial and technical answers, review the [FAQ](/faq), [Testing Rules](/program/testing-rules), and [Active Remediation](/program/remediation).
+
 ## How the limits are set, and traced
 
 - [How every limit is derived](/program/structure), the derivation, the five publication gates, and the rationale tag every published value carries.
