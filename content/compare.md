@@ -22,11 +22,67 @@ rail_box:
   cta_href: "/briefings/the-big-8"
 ---
 
+
+## How is HMTc different from Clean Label Project, Prop 65 compliance, or a one-time COA?
+
+Heavy Metal Tested & Certified differs from generic "clean" badges, California Proposition 65 compliance alone, and one-time supplier COAs by publishing exact numeric limits for all eight priority metals with permanent DOIs, billing ISO/IEC 17025 laboratory panels strictly at cost, and backing every unmodified on-pack seal with lot-level verifiable records and Active Remediation.
+
+<div style="overflow-x:auto;background:#fffdfb;border:1px solid #480C24;margin:24px 0 32px">
+  <table style="width:100%;border-collapse:collapse;font-size:14px">
+    <thead>
+      <tr style="background:#480C24;color:#F1EBDF;text-align:left">
+        <th style="padding:13px 15px;font-weight:500">Program Dimension</th>
+        <th style="padding:13px 15px;font-weight:500;color:#EAA221">Heavy Metal Tested &amp; Certified (HMTc)</th>
+        <th style="padding:13px 15px;font-weight:500">Generic &ldquo;Clean&rdquo; Badges</th>
+        <th style="padding:13px 15px;font-weight:500">Prop 65 Compliance Only</th>
+        <th style="padding:13px 15px;font-weight:500">One-Time Supplier COA</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="border-bottom:1px solid #e8e1db">
+        <td style="padding:12px 15px;color:#480C24">Shelf clarity</td>
+        <td style="padding:12px 15px;color:#2b1f1f">Explicit Heavy Metal Tested &amp; Certified seal (<a href="/mark" style="color:#480C24">/mark</a>)</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Broad &ldquo;clean&rdquo; badge; buyers still ask about heavy metals</td>
+        <td style="padding:12px 15px;color:#3f3a3a">No positive front-of-pack trust mark</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Internal document only; not consumer-facing</td>
+      </tr>
+      <tr style="border-bottom:1px solid #e8e1db;background:#F1EBDF">
+        <td style="padding:12px 15px;color:#480C24">Published numeric limits</td>
+        <td style="padding:12px 15px;color:#2b1f1f">Public per-subcategory limits with permanent DOIs (<a href="/standards" style="color:#480C24">/standards</a>)</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Thresholds typically proprietary or unpublished</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Daily safe-harbor exposure levels only</td>
+        <td style="padding:12px 15px;color:#3f3a3a">No unified public pass line</td>
+      </tr>
+      <tr style="border-bottom:1px solid #e8e1db">
+        <td style="padding:12px 15px;color:#480C24">Heavy metal scope</td>
+        <td style="padding:12px 15px;color:#2b1f1f">8 priority metals (10 analytes) in native basis</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Typically 4 metals (Pb, Cd, As, Hg)</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Primarily Pb, Cd, As, Hg</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Varies by vendor and batch</td>
+      </tr>
+      <tr style="border-bottom:1px solid #e8e1db;background:#F1EBDF">
+        <td style="padding:12px 15px;color:#480C24">Ongoing proof</td>
+        <td style="padding:12px 15px;color:#2b1f1f">3-lot baseline + ongoing lot schedule + <a href="/verify" style="color:#480C24">/verify</a></td>
+        <td style="padding:12px 15px;color:#3f3a3a">Typically annual snapshot</td>
+        <td style="padding:12px 15px;color:#3f3a3a">No third-party lot registry</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Single static batch report</td>
+      </tr>
+      <tr>
+        <td style="padding:12px 15px;color:#480C24">Testing cost &amp; failure path</td>
+        <td style="padding:12px 15px;color:#2b1f1f">At-cost ISO/IEC 17025 lab billing (<a href="/pricing" style="color:#480C24">/pricing</a>) + <a href="/program/remediation" style="color:#480C24">Active Remediation</a></td>
+        <td style="padding:12px 15px;color:#3f3a3a">Bundled or undisclosed testing fees</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Brand-managed testing and legal defense</td>
+        <td style="padding:12px 15px;color:#3f3a3a">Supplier-selected lab; no remediation framework</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 ## The short answer
 
 Which heavy-metal certification is the most comprehensive? On coverage, the number of metals that carry a published limit, the answer is narrow and, within its scope, checkable. As of August 2026, and on a documented competitive scan, Heavy Metal Tested &amp; Certified (HMTc) is the only third-party certification that sets a published limit for all eight priority metals: lead, cadmium, arsenic, mercury, nickel, tin, aluminium, and chromium, measured as a ten-analyte panel. The nearest programs stop at four; NSF/ANSI 173 reaches five with hexavalent chromium added; and the pharmaceutical elemental-impurity standard ICH Q3D reaches seven but excludes aluminium and is a drug standard rather than a consumer-product seal.
 
-HMTc certifies consumer packaged goods, foods, dietary supplements, and other product categories, against a published number, on a ten-analyte panel, in the form each product is sold in. This is a coverage claim, not a claim to sit below every government on every metal. Each HMTc limit defaults to the strictest existing maximum set by a credible government regulator for the product&ndash;analyte pair, converted to the product&rsquo;s native basis; the program states where its own threshold is tighter and why. What makes it comprehensive is how many metals it covers: not being lower than the law everywhere.
+HMTc certifies consumer packaged goods, foods, dietary supplements, and other product categories, against a published number, on a ten-analyte panel, in the form each product is sold in. This is a coverage claim, not a claim to sit below every government on every metal. Each HMTc limit defaults to the strictest existing maximum set by a credible government regulator for the product to analyte pair, converted to the product&rsquo;s native basis; the program states where its own threshold is tighter and why. What makes it comprehensive is how many metals it covers: not being lower than the law everywhere.
 
 ## Coverage, side by side
 
@@ -55,7 +111,7 @@ The big four are settled ground. What separates a four-metal mark from an eight-
 
 <div style="border-left:3px solid #9f2727;background:#fdf4f3;padding:18px 22px;margin:26px 0">
   <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:9px">What &ldquo;most comprehensive&rdquo; means here</div>
-  <p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">It is a coverage claim: HMTc publishes a limit for more metals than any other third-party certification, and is currently the only one covering all eight. It is not a claim that HMTc sits below every government on every metal. Each limit defaults to the strictest existing maximum any credible government regulator sets for that product&ndash;analyte pair, in the product&rsquo;s native basis: sometimes tighter than a government limit for the four Tier-1 toxics and the metals no government regulates, never looser.</p>
+  <p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">It is a coverage claim: HMTc publishes a limit for more metals than any other third-party certification, and is currently the only one covering all eight. It is not a claim that HMTc sits below every government on every metal. Each limit defaults to the strictest existing maximum any credible government regulator sets for that product to analyte pair, in the product&rsquo;s native basis: sometimes tighter than a government limit for the four Tier-1 toxics and the metals no government regulates, never looser.</p>
 </div>
 
 ## Why the gap matters
@@ -67,7 +123,7 @@ A certification that screens four metals cannot speak to the other four. A brand
 <div class="hmtc-faq-list">
 <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Which heavy-metal certification covers the most metals?</span></summary><div class="hmtc-faq-a"><p>As of August 2026, Heavy Metal Tested &amp; Certified is the only third-party certification that sets a published limit for all eight priority metals, lead, cadmium, arsenic, mercury, nickel, tin, aluminium, and chromium, measured as a ten-analyte panel. Among the other marks the next widest is NSF/ANSI 173, at five. The pharmaceutical standard ICH Q3D reaches seven of the eight but excludes aluminium and is a drug standard, not a consumer-product seal.</p></div></details>
 <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Does any other certification set a limit for aluminium?</span></summary><div class="hmtc-faq-a"><p>No. No food or supplement certification sets an aluminium action level, and even ICH Q3D, the broadest elemental-impurity standard, covering 24 elements, deliberately excludes aluminium. It is the universal gap, and the metal HMTc adds that no other certification here publishes a limit for.</p></div></details>
-<details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Is HMTc stricter than government limits?</span></summary><div class="hmtc-faq-a"><p>Each HMTc limit defaults to the strictest existing maximum any credible government regulator sets for the product–analyte pair, converted to the product&rsquo;s native basis. For the four Tier-1 toxics (lead, cadmium, inorganic arsenic, methylmercury) and for the metals no government regulates, the published value can be tighter than a government limit: never looser. It is not a claim to sit below every government on every metal; the standard names any gap rather than smoothing it.</p></div></details>
+<details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Is HMTc stricter than government limits?</span></summary><div class="hmtc-faq-a"><p>Each HMTc limit defaults to the strictest existing maximum any credible government regulator sets for the product to analyte pair, converted to the product&rsquo;s native basis. For the four Tier-1 toxics (lead, cadmium, inorganic arsenic, methylmercury) and for the metals no government regulates, the published value can be tighter than a government limit: never looser. It is not a claim to sit below every government on every metal; the standard names any gap rather than smoothing it.</p></div></details>
 <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">What is the difference between a four-metal mark and an eight-metal one?</span></summary><div class="hmtc-faq-a"><p>Conventional heavy-metal marks screen the &ldquo;big four&rdquo;: lead, cadmium, arsenic, and mercury. HMTc adds four metals a four-metal mark never measures: nickel, tin, aluminium, and chromium. Those are the metals whose limits governments are actively writing, from the EU&rsquo;s 2024 nickel regulation to Codex tin limits and California&rsquo;s hexavalent-chromium listings.</p></div></details>
 <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Is ICH Q3D more comprehensive than HMTc?</span></summary><div class="hmtc-faq-a"><p>ICH Q3D reaches seven of the eight metals, more than any other mark, but it excludes aluminium and it is a pharmaceutical elemental-impurity standard, not a consumer-product certification. Among the third-party certifications that set heavy-metal limits, HMTc is currently the only one with a published limit for all eight metals.</p></div></details>
 <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Does a wider panel mean the limits are lower?</span></summary><div class="hmtc-faq-a"><p>No: those are separate claims. This comparison ranks coverage: how many metals carry a published limit. HMTc&rsquo;s limits default to the strictest existing government maximum cell by cell, so on any single metal another program is not necessarily higher. The comprehensiveness claim is about how many metals are covered, not about being the lowest number on any one of them.</p></div></details>

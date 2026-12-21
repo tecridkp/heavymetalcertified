@@ -77,6 +77,25 @@ const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.
   .join("\n")}\n</urlset>\n`;
 
 fs.writeFileSync(path.join(PUBLIC, "sitemap-scholarly.xml"), body, "utf8");
+
+// Emit /sitemap-articles.xml (ORDER-HMTC-META-1) containing all canonical indexable /articles/ pages.
+const articleUrls = walk(PUBLIC)
+  .filter((file) => file.endsWith(".html") && path.basename(file) !== "404.html")
+  .flatMap((file) => {
+    const rel = path.relative(PUBLIC, file).split(path.sep).join("/");
+    if (!rel.startsWith("articles/")) return [];
+    const html = fs.readFileSync(file, "utf8");
+    const robots = attr(html, "meta", "name", "robots", "content") ?? "";
+    const canonical = attr(html, "link", "rel", "canonical", "href");
+    if (!canonical || /noindex/i.test(robots)) return [];
+    return [canonical];
+  });
+const uniqueArticles = [...new Set(articleUrls)].sort();
+const articlesBody = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${uniqueArticles
+  .map((url) => `  <url><loc>${escapeXml(url)}</loc></url>`)
+  .join("\n")}\n</urlset>\n`;
+fs.writeFileSync(path.join(PUBLIC, "sitemap-articles.xml"), articlesBody, "utf8");
+console.log(`postbuild-cert-sitemaps: wrote ${uniqueArticles.length} article URLs to public/sitemap-articles.xml`);
 // Report the exclusions so a future section that should be scholarly, but is not
 // listed above, shows up in the build log instead of silently vanishing.
 const skippedSections = {}
@@ -91,7 +110,7 @@ console.log(
 if (skipped.length) {
   console.log(
     `postbuild-cert-sitemaps: excluded ${skipped.length} citation-bearing page(s) ` +
-      `as non-scholarly — ${Object.entries(skippedSections)
+      `as non-scholarly ,  ${Object.entries(skippedSections)
         .map(([k, v]) => `${k}: ${v}`)
         .join(", ")} (still in sitemap.xml)`,
   )

@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// postbuild-cert-jsonld.mjs — inject the cross-site Organization graph into the
-// cert homepage (plan 6.B / Step 7).
+// postbuild-cert-jsonld.mjs: inject the cross-site Organization, Dataset, and
+// Certification entity graph into the cert homepage (plan 6.B / Gate 2).
 //
-// Shared stable IDs express the author/operator relationships. These statements
-// do not guarantee indexing, Knowledge Graph inclusion, or ranking outcomes.
+// Shared stable IDs express the author/operator relationships. Uses active
+// Schema.org types (Organization + sameAs, Dataset, Certification, WebSite, Service)
+// rather than retired Google FAQPage or HowTo rich snippet types.
 
 import fs from "node:fs"
 import path from "node:path"
@@ -24,6 +25,8 @@ import {
 } from "./lib/entity-graph.mjs"
 
 const PUBLIC = path.join(process.cwd(), "public")
+const CERT_DATASET_ID = `${CERT_BASE}/data#dataset`
+const CERT_MARK_ID = `${CERT_BASE}/mark#certification`
 
 const orgGraph = {
   "@context": "https://schema.org",
@@ -41,8 +44,6 @@ const orgGraph = {
       creator: { "@id": KAREN_PERSON_ID },
       publisher: { "@id": ICS_ORGANIZATION_ID },
     },
-    // WebSite node names the entity + head terms for the search/AI graph and lets
-    // Google treat the domain as one site rather than a bag of pages.
     {
       "@type": "WebSite",
       "@id": CERT_WEBSITE_ID,
@@ -50,22 +51,62 @@ const orgGraph = {
       alternateName: "HMTc",
       url: CERT_BASE,
       description:
-        "Published heavy-metal testing limits for the Big 8 and third-party certification for food and supply-chain products.",
+        "Published heavy-metal testing limits for eight priority metals and third-party certification for food, supplements, and supply-chain products.",
       inLanguage: "en",
       publisher: { "@id": CERT_ORGANIZATION_ID },
     },
-    // Service node puts the transactional head terms ("heavy metal testing and
-    // certification") into structured data, mapped to the actual program.
     {
       "@type": "Service",
       "@id": CERT_SERVICE_ID,
       serviceType: "Heavy metal testing and certification",
       name: "Heavy Metal Tested & Certified (HMTc) certification",
-      url: `${CERT_BASE}/for-brands`,
+      url: `${CERT_BASE}/how-to-get-certified`,
       description:
-        "Third-party certification of food, supplements, and supply-chain products against published numeric heavy-metal limits, verified by accredited-laboratory testing on a ten-analyte panel in the product's native basis.",
+        "Third-party certification of food, supplements, and supply-chain products against published numeric heavy-metal limits, verified by ISO/IEC 17025 accredited laboratory testing on a ten-analyte panel in the product's native basis.",
       provider: { "@id": CERT_ORGANIZATION_ID },
       areaServed: "US",
+    },
+    // Schema.org Certification node (Product Certification markup)
+    {
+      "@type": "Certification",
+      "@id": CERT_MARK_ID,
+      name: "Heavy Metal Tested & Certified (HMTc)",
+      alternateName: "HMTc",
+      url: `${CERT_BASE}/mark`,
+      logo: `${CERT_BASE}/static/hmtc-mark-red.svg`,
+      description:
+        "Third-party heavy metal certification mark backed by publicly published subcategory limits for eight priority metals (ten analytes), ISO/IEC 17025 laboratory testing billed at cost, and verifiable lot-level registry records.",
+      issuedBy: { "@id": ICS_ORGANIZATION_ID },
+      certificationStatus: "https://schema.org/CertificationActive",
+      about: {
+        "@type": "Thing",
+        name: "Heavy metal limits for food, dietary supplements, and consumer packaged goods",
+      },
+    },
+    // Schema.org Dataset node pointing to the canonical machine-readable standards export
+    {
+      "@type": "Dataset",
+      "@id": CERT_DATASET_ID,
+      name: "Heavy Metal Tested & Certified (HMTc) Published Subcategory Standards Dataset",
+      url: `${CERT_BASE}/data`,
+      description:
+        "Machine-readable JSON and CSV export of published HMTc numeric limits for eight priority heavy metals (lead, cadmium, arsenic, mercury, nickel, tin, aluminum, chromium) per product subcategory in native basis.",
+      creator: { "@id": CERT_ORGANIZATION_ID },
+      publisher: { "@id": ICS_ORGANIZATION_ID },
+      isAccessibleForFree: true,
+      inLanguage: "en",
+      distribution: [
+        {
+          "@type": "DataDownload",
+          encodingFormat: "application/json",
+          contentUrl: `${CERT_BASE}/data`,
+        },
+        {
+          "@type": "DataDownload",
+          encodingFormat: "text/csv",
+          contentUrl: `${CERT_BASE}/data`,
+        },
+      ],
     },
   ],
 }
@@ -89,4 +130,4 @@ html = html.replace(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\
 if (!html.includes("</head>")) throw new Error("Homepage has no head for entity metadata")
 html = html.replace("</head>", `${tag}</head>`)
 fs.writeFileSync(homepage, html, "utf8")
-console.log("postbuild-cert-jsonld: refreshed author, organization and website graph.")
+console.log("postbuild-cert-jsonld: refreshed author, organization, certification, dataset, and website graph.")

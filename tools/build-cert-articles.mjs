@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// build-cert-articles.mjs — stamp the canonical cert Article design onto the
+// build-cert-articles.mjs ,  stamp the canonical cert Article design onto the
 // synthesis-coverage articles.
 //
 // These articles are the cert site's ONE-WAY coverage of the Heavy Metal Index
 // synthesis findings (AGENTS.md §5: content/articles/ is "research coverage of
-// Index findings"). The prose is a cert-audience REFRAME authored per finding —
+// Index findings"). The prose is a cert-audience REFRAME authored per finding , 
 // never a copy of the wiki page (Part 2 firewall). It lives in a data spec at
 // data/articles/synthesis/<slug>.json; this generator supplies the fixed
 // apparatus so the design does not drift article to article:
@@ -18,7 +18,7 @@
 // NOT in the spec dir, so it is left untouched (same pattern as import-briefings
 // leaving the-big-8.md alone). content/articles/index.md is hand-authored too.
 //
-// Design canon (docs/design-canon/): NO BOLD on the reading surface — this file
+// Design canon (docs/design-canon/): NO BOLD on the reading surface ,  this file
 // emits font-weight 400 only (500 for a mono label), no <strong>/<b>. If you add
 // markup here, keep it bold-free or design-lint (--all) will flag it.
 
@@ -66,14 +66,14 @@ const abstractText = (s) =>
 // verified against the on-disk synthesis". That precondition no longer holds:
 // each Journal/Preprint reference is now resolved to a specific Heavy Metal Index
 // source record (via the paired synthesis page's `anchor_sources`), and that
-// record's DOI is verified against Crossref under a two-factor gate — Crossref
+// record's DOI is verified against Crossref under a two-factor gate ,  Crossref
 // title identity with the corpus record, or the cite-key author appearing in
 // Crossref's author list. Only references carrying a `doi` that passed that gate
 // are hyperlinked, and their `title`, `authors`, `journal`, `year`, `volume` and
 // `pages` are Crossref's authoritative values rather than a drafting paraphrase.
 //
 // A reference WITHOUT a `doi` field failed verification or has no corpus record.
-// It is still NAMED but NOT linked, exactly as before — the rule remains that an
+// It is still NAMED but NOT linked, exactly as before ,  the rule remains that an
 // unverifiable external link is never published. Legislation, Standard and
 // Government references are named, not linked, because they are primary
 // instruments rather than corpus records.
@@ -133,7 +133,7 @@ function renderRefs(refs) {
   const verified = refs.filter((r) => r.doi).length
   const lede =
     `Works cited in this analysis&rsquo;s text, in first-appearance order. This is not the full evidence base for the finding; it is what the prose above draws on. ` +
-    `The complete occurrence record and per-source pages live on the Heavy Metal Index &mdash; this analysis links to them rather than re-hosting them. ` +
+    `The complete occurrence record and per-source pages live on the Heavy Metal Index ,  this analysis links to them rather than re-hosting them. ` +
     (verified
       ? `${verified} of ${refs.length} references carry a DOI verified against Crossref and are linked to it; `
       : ``) +
@@ -197,6 +197,7 @@ function build(spec) {
     // Verifiable first-publication date (read from git once, committed as spec
     // data). Gives Scholar a full YYYY-MM-DD instead of a bare year.
     spec.published ? `published: "${spec.published}"` : null,
+    spec.cert_doi ? `cert_doi: "${spec.cert_doi}"` : null,
     spec.report_number ? `report_number: "${q(spec.report_number)}"` : null,
     `scholar_eligible: ${spec.scholar_eligible === false ? "false" : "true"}`,
     `scholar_pdf: ${spec.scholar_pdf === false ? "false" : "true"}`,
@@ -261,7 +262,7 @@ function build(spec) {
   return { slug, title, description: plain(spec.description || spec.dek || ""), metals: Array.isArray(spec.metals) ? spec.metals : [], kind: spec.article_kind || "synthesis" }
 }
 
-// content/articles/index.md — GENERATED here so every synthesis-coverage article
+// content/articles/index.md ,  GENERATED here so every synthesis-coverage article
 // is linked (no orphan) and the directory never goes stale as articles are added.
 // The hand-authored long-form (chocolate) is listed first, then the reframes A→Z.
 // Bold-free (design canon); a real body <a> per row feeds the internal link graph.
@@ -283,7 +284,7 @@ function writeIndex(built) {
     slug: "lead-and-cadmium-in-dark-chocolate",
     title: "Lead and Cadmium in Dark Chocolate: A Decade of Divergence",
     description:
-      "One metal fell under a decade of Proposition 65 pressure; the other did not — and where each enters the cocoa supply chain explains why.",
+      "One metal fell under a decade of Proposition 65 pressure; the other did not ,  and where each enters the cocoa supply chain explains why.",
     metals: ["Lead", "Cadmium"],
   }
   const watch = built.filter((item) => item.kind === "regulatory-watch").sort((a, b) => a.title.localeCompare(b.title))
@@ -319,10 +320,10 @@ ${rows}
 
 ## Evidence anchors on the index
 
-- Lead in food — the occurrence record and the metal review: [heavymetalindex.com/metals/lead](https://heavymetalindex.com/metals/lead)
-- Cadmium — distribution and exposure: [heavymetalindex.com/metals/cadmium](https://heavymetalindex.com/metals/cadmium)
-- Inorganic arsenic — speciation and the rice/seaweed signal: [heavymetalindex.com/metals/arsenic](https://heavymetalindex.com/metals/arsenic)
-- Mercury — total versus methylmercury in seafood: [heavymetalindex.com/metals/mercury](https://heavymetalindex.com/metals/mercury)
+- Lead in food ,  the occurrence record and the metal review: [heavymetalindex.com/metals/lead](https://heavymetalindex.com/metals/lead)
+- Cadmium ,  distribution and exposure: [heavymetalindex.com/metals/cadmium](https://heavymetalindex.com/metals/cadmium)
+- Inorganic arsenic ,  speciation and the rice/seaweed signal: [heavymetalindex.com/metals/arsenic](https://heavymetalindex.com/metals/arsenic)
+- Mercury ,  total versus methylmercury in seafood: [heavymetalindex.com/metals/mercury](https://heavymetalindex.com/metals/mercury)
 
 ## Program briefings
 

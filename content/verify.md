@@ -89,3 +89,5 @@ connections:
   </div>
   <p style="font-size:16.5px;line-height:1.78;color:#3f3a3a;margin:0 0 18px;max-width:72ch">Requests for the full lot-level record behind a certificate, including laboratory reports and chain of custody, are handled directly. The program does not require a subpoena to produce its own conformity evidence to a regulator.</p>
 </section>
+
+**Program basis and material-connection disclosure:** Heavy Metal Tested & Certified (HMTc) is a voluntary third-party certification program licensed for a fee. Every seal and verification record ties to a published subcategory standard, edition, numeric limit table, and tested lot scope verified by ISO/IEC 17025 accredited laboratory analysis. Full standards: [/standards](/standards).

@@ -27,17 +27,21 @@ export function HomeHero({ fm }: { fm: Record<string, any> }) {
   const fallback = Array.isArray(fm.home_snapshot) ? fm.home_snapshot : []
   const rows = glanceRows(generated.length ? generated : fallback)
   return (
-    <section class="hmtc-home-hero" aria-label="Heavy Metal Certified" data-no-cite>
+    <section class="hmtc-home-hero" aria-label="Heavy Metal Tested & Certified" style="background:#480C24;color:#F1EBDF" data-no-cite>
       <div class="hmtc-home-hero-grid">
         <div class="hmtc-home-copy">
-          <h1 class="hmtc-home-title">Published standards<br /><span>for heavy metals.</span></h1>
-          <p class="hmtc-home-dek">Product-specific limits for eight priority metals. Independent laboratory testing and ongoing lot surveillance support every certification.</p>
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px">
+            <img src="/static/hmtc-mark-white.svg" alt="Heavy Metal Tested & Certified unmodified trademark seal" width="54" height="63" style="display:block;width:54px;height:63px" />
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#EAA221">Heavy Metal Tested &amp; Certified (HMTc)</span>
+          </div>
+          <h1 class="hmtc-home-title" style="color:#F1EBDF">A mark that says what it means<br /><span style="color:#EAA221">in less than a split second.</span></h1>
+          <p class="hmtc-home-dek" style="color:#F1EBDF">Buyers should never have to guess what &ldquo;clean&rdquo; means or email you to ask if a batch was heavy metal tested. Heavy Metal Tested &amp; Certified puts third-party heavy metal testing, publicly available numeric standards, and checkable lot-level lab proof right on the pack, cutting consumer friction and building instant trust.</p>
           <div id="site-search" class="hmtc-hero-search">
             <form class="hmtc-search-form" role="search" aria-label="Search the site" action="/" method="get">
               <label class="hmi-sr-only" for="site-search-input">Search standards, briefings and analytes</label>
               <div class="hmtc-search-field">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
-                <input id="site-search-input" name="q" type="search" placeholder="Search standards, briefings, analytes…" autocomplete="off" aria-describedby="site-search-status" aria-controls="site-search-results" />
+                <input id="site-search-input" name="q" type="search" placeholder="Search standards, briefings, analytes..." autocomplete="off" aria-describedby="site-search-status" aria-controls="site-search-results" />
                 <button type="submit">Search</button>
               </div>
             </form>
@@ -47,16 +51,17 @@ export function HomeHero({ fm }: { fm: Record<string, any> }) {
             </div>
           </div>
           <nav class="hmtc-home-actions" aria-label="Explore certification">
-            <a class="hmtc-home-action hmtc-home-action--primary" href="https://app.heavymetalcertified.com/hmt/get-started">Get Started</a>
-            <a class="hmtc-home-action" href="/briefings/the-big-8">The Big 8</a>
-            <a class="hmtc-home-action" href="/challenge">10-Step Challenge</a>
+            <a class="hmtc-home-action hmtc-home-action--primary" href="/standards" style="background:#EAA221;color:#480C24;border-color:#EAA221">Browse Public Standards</a>
+            <a class="hmtc-home-action" href="/apply" style="background:#F1EBDF;color:#480C24;border-color:#F1EBDF">Apply for the 50-Brand Founding Cohort</a>
+            <a class="hmtc-home-action" href="/how-to-get-certified">How to Get Certified</a>
+            <a class="hmtc-home-action" href="/pricing">Pricing</a>
           </nav>
         </div>
         <aside class="hmtc-home-sidebar" aria-label="Program snapshot">
           <section class="hmtc-home-snapshot" aria-label="Program snapshot">
             <div class="hmtc-home-snapshot-inner"><h2>Program at a glance</h2>
             <dl>{rows.map(([label,value]) => <div key={label} data-glance-row={glanceKey(label)}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
-            <a href="/standards">Explore the standards register <span aria-hidden="true">→</span></a></div>
+            <a href="/standards">Explore the standards register <span aria-hidden="true">-&gt;</span></a></div>
           </section>
         </aside>
       </div>

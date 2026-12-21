@@ -4,7 +4,7 @@ type: apply
 audience: [brand-legal, retailer-compliance, certifier]
 description: "HMTc is administered by the Institute of Contaminant Standards (ICS) alongside Certified Paleo, KETO Certified and Grain-Free Certified. Fees are annual and revenue-based; a brand may hold several programs on one application."
 snapshot:
-  - { k: "Standard timeline", v: "4–8 weeks" }
+  - { k: "Standard timeline", v: "4 to 8 weeks" }
   - { k: "Subcategories open", v: "15" }
   - { k: "Term options", v: "1 / 2 / 3 yr" }
   - { k: "Programs bundlable", v: "4" }
@@ -79,13 +79,13 @@ connections:
     <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Readiness fees credited toward certification</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;white-space:nowrap">defined portion</span></div>
     <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Surveillance</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;white-space:nowrap">included in the term</span></div>
     <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Renewal</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;white-space:nowrap">short-form in good standing</span></div>
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Rush</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;white-space:nowrap">+$5,000 / +$10,000</span></div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">ISO/IEC 17025 lab panel &amp; shipping</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;white-space:nowrap">at cost ($275 8-metal / $495 iAs)</span></div>
   </div>
 </section>
 
 <section id="calculator" style="margin-bottom:52px">
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Estimate your certification fee</h2>
-  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">This calculator prices Heavy Metal Tested &amp; Certified on its own. Fees are annual, quoted in USD, and scale with the applicant&rsquo;s gross annual revenue so that certification stays reachable for a small brand. Choose a revenue band, a term and a processing speed to read the fee for that combination.</p>
+  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">This calculator prices Heavy Metal Tested &amp; Certified on its own. Fees are annual, quoted in USD, and scale with the applicant&rsquo;s gross annual revenue so that certification stays reachable for a small brand. Choose a revenue band and a term to read the published license fee for that combination (PRICING_VERSION 2026-10-21; full table on <a href="/pricing" style="color:#480C24">/pricing</a>).</p>
   <div data-fee-calculator style="border:1px solid #e8e1db;background:#fffdfb;margin-bottom:16px">
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1px;background:#e8e1db;border-bottom:1px solid #e8e1db">
       <label style="display:block;background:#fffdfb;padding:16px 18px">
@@ -94,17 +94,13 @@ connections:
       </label>
       <label style="display:block;background:#fffdfb;padding:16px 18px">
         <span style="display:flex;align-items:baseline;gap:9px;margin-bottom:9px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#9f2727">02</span><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#736b6b">Certification term</span></span>
-        <select data-fee-term aria-label="Certification term" style="width:100%;font:inherit;font-size:14px;color:#2b1f1f;background:#faf7f4;border:1px solid #c9bdb8;border-radius:2px;padding:9px 11px"><option value="1">1 year</option><option value="2">2 years (save 10%)</option><option value="3">3 years (save up to 20%)</option></select>
-      </label>
-      <label style="display:block;background:#fffdfb;padding:16px 18px">
-        <span style="display:flex;align-items:baseline;gap:9px;margin-bottom:9px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#9f2727">03</span><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#736b6b">Processing speed</span></span>
-        <select data-fee-rush aria-label="Processing speed" style="width:100%;font:inherit;font-size:14px;color:#2b1f1f;background:#faf7f4;border:1px solid #c9bdb8;border-radius:2px;padding:9px 11px"><option value="0">Standard, 4 to 8 weeks</option><option value="5000">Rush, 10 business days (+$5,000)</option><option value="10000">Rush, 3 business days (+$10,000)</option></select>
+        <select data-fee-term aria-label="Certification term" style="width:100%;font:inherit;font-size:14px;color:#2b1f1f;background:#faf7f4;border:1px solid #c9bdb8;border-radius:2px;padding:9px 11px"><option value="1">1 year</option><option value="2">2 years (save 10%)</option><option value="3">3 years (save 20%)</option></select>
       </label>
     </div>
     <div data-fee-result></div>
-    <noscript><p style="padding:18px 22px;margin:0;font-size:13px;line-height:1.7;color:#736b6b">This estimate needs JavaScript. Fees are annual and revenue-based: they begin at $6,000 for a provisional brand under $250k in revenue and rise by band. Multi-year terms take 10% off at two years and up to 20% at three, and a rush adds a flat $5,000 for ten business days or $10,000 for three.</p></noscript>
+    <noscript><p style="padding:18px 22px;margin:0;font-size:13px;line-height:1.7;color:#736b6b">This estimate needs JavaScript. Fees are annual and revenue-based: they begin at $6,000 for a provisional brand under $250k in revenue and rise by band. Multi-year terms take a flat 10% off at two years and a flat 20% off at three years across all fourteen revenue bands. ISO/IEC 17025 lab tests ($275 8-metal panel / $495 inorganic arsenic speciation) and shipping are billed at cost with zero markup. See /pricing for the full server-rendered table.</p></noscript>
   </div>
-  <p style="font-size:11.5px;line-height:1.65;color:#a9a1a1;margin:0;max-width:84ch">An estimate, not a quote. The figure is the annual-basis certification licensing fee for the revenue band, term and speed selected. Laboratory analysis is not included in that licensing fee; it is billed as its own line on the itemized quote in the portal, and sampling and shipping are labeled separately. The number of distinct product forms can add to the total. Bundling with Certified Paleo, KETO Certified or Grain-Free Certified is arranged on application and is not priced here.</p>
+  <p style="font-size:11.5px;line-height:1.65;color:#a9a1a1;margin:0;max-width:84ch">An estimate, not a quote. The figure is the annual-basis certification licensing fee for the revenue band and term selected. Laboratory analysis is not included in that licensing fee; it is billed as its own line on the itemized quote in the portal, and sampling and shipping are labeled separately. The number of distinct product forms can add to the total. Bundling with Certified Paleo, KETO Certified or Grain-Free Certified is arranged on application and is not priced here.</p>
 </section>
 
 <section id="included" style="margin-bottom:52px">
@@ -126,7 +122,7 @@ connections:
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Questions</h2>
   <div class="hmtc-faq-list">
     <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Can I certify several products on one application?</span></summary><div class="hmtc-faq-a"><p>Yes. Certification covers the brand, and a single application can include many products. Each product still receives its own certificate against the standard for its subcategory and basis, because those differ per product form.</p></div></details>
-    <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">How long does it take?</span></summary><div class="hmtc-faq-a"><p>Four to eight weeks from submission for standard processing. Rush options run ten business days for an additional $5,000 or three business days for $10,000, for time-sensitive launches.</p></div></details>
+    <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">How long does it take?</span></summary><div class="hmtc-faq-a"><p>Certification proceeds through five stages: application intake, baseline or blind retail lot acquisition, ISO/IEC 17025 ICP-MS analysis, two-person issuer review, and seal issuance. Elapsed time depends on sample availability, matrix complexity, and qualifying prior lot reports under Rule B. See <a href="/how-to-get-certified">/how-to-get-certified</a> for the complete workflow.</p></div></details>
     <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">What happens when the certificate expires?</span></summary><div class="hmtc-faq-a"><p>Renewal reminders go out sixty, thirty and ten days before expiry. Renewal is streamlined for a brand in good standing, and multi-year renewals carry the same multi-year discounts.</p></div></details>
     <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Are there discounts for small brands?</span></summary><div class="hmtc-faq-a"><p>Pricing is revenue-based rather than flat, so a company with lower gross annual revenue pays a lower annual fee. That is the mechanism by which certification stays reachable rather than a separate discount.</p></div></details>
     <details class="hmtc-faq"><summary><span class="hmtc-faq-sign"></span><span class="hmtc-faq-q">Which programs can be combined?</span></summary><div class="hmtc-faq-a"><p>Certified Paleo, KETO Certified and Grain-Free Certified can be held together, and Heavy Metal Tested can be added for eligible product categories. Bundling reduces duplicated audit work; it does not relax any threshold.</p></div></details>
