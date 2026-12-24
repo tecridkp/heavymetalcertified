@@ -15,7 +15,7 @@ home_snapshot:
 
 <section id="shelf-clarity" style="max-width:1760px;margin:0 auto;padding:64px 48px 56px;background:#F1EBDF;border-bottom:1px solid #EAA221" data-no-cite>
   <div style="display:grid;grid-template-columns:88px minmax(0,1fr);gap:24px;align-items:center;margin-bottom:36px">
-    <img src="/static/hmtc-mark-red.svg" alt="Heavy Metal Tested & Certified unmodified trademark seal" width="72" height="84" style="display:block;width:72px;height:84px" />
+    <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:72px;height:auto" />
     <div>
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#480C24;margin:0 0 6px">Why Brands Choose Explicit Heavy Metal Proof</p>
       <h2 style="font-family:Lora,serif;font-weight:400;font-size:34px;line-height:1.18;color:#480C24;margin:0">Split-second clarity, public standards, and checkable lot-level proof.</h2>

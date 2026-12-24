@@ -50,7 +50,7 @@ rail_box:
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Artwork</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1px;background:#e8e1db;border:1px solid #e8e1db;margin-bottom:16px">
     <div style="background:#fffdfb;padding:24px;display:flex;flex-direction:column;align-items:center;gap:14px">
-      <img src="/static/hmtc-mark-red.svg" alt="HMTc mark, burgundy on light" width="72" height="84" style="display:block;width:72px;height:84px" />
+      <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:72px;height:auto" />
       <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#a9a1a1;text-align:center">Primary &middot; on light</div>
     </div>
     <div style="background:#7f1f1f;padding:24px;display:flex;flex-direction:column;align-items:center;gap:14px">
@@ -59,7 +59,7 @@ rail_box:
     </div>
   </div>
   <div style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:16px">
-    <a href="/static/hmtc-mark-red.svg" download style="display:inline-block;background:#9f2727;color:#fff;font-size:12.5px;padding:9px 15px;border-radius:3px;text-decoration:none">Primary SVG</a>
+    <a href="/static/heavy-metal-tested-certified-seal.png" download="heavy-metal-tested-certified-seal.png" style="display:inline-block;background:#9f2727;color:#fff;font-size:12.5px;padding:9px 15px;border-radius:3px;text-decoration:none">Primary PNG</a>
     <a href="/static/hmtc-mark-white.svg" download style="display:inline-block;color:#9f2727;background:#fffdfb;border:1px solid #f2dcda;font-size:12.5px;padding:9px 15px;border-radius:3px;text-decoration:none">Reversed SVG</a>
   </div>
   <div style="border:1px dotted #e8e1db;background:#faf7f4;padding:15px 18px">
