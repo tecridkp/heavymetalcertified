@@ -320,7 +320,7 @@ header.hmi-topnav-shell::after {
   padding-right: 8px;
   background: none !important;
 }
-.hmtc-mark { display: block; width: 36px; height: 42px; flex: 0 0 auto; }
+.hmtc-mark { display: block; width: 36px; height: auto; aspect-ratio: 1286 / 1285; flex: 0 0 auto; }
 .hmtc-wordmark {
   font-family: Lora, serif;
   font-size: 22px;

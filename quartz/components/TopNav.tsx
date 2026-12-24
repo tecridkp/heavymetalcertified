@@ -35,10 +35,11 @@ export default (() => {
         <a class="hmtc-brand" href={baseDir} aria-label={`${wordmark} home`}>
           <img
             class="hmtc-mark"
-            src={`${baseDir}/static/hmtc-mark-red.svg`}
-            alt=""
-            width="36"
-            height="42"
+            src={`${baseDir}/static/heavy-metal-tested-certified-seal.png`}
+            alt="Heavy Metal Tested & Certified official certification seal by the Institute of Contaminant Standards"
+            title="Heavy Metal Tested & Certified Official Seal"
+            width="1286"
+            height="1285"
           />
           <span class="hmtc-wordmark">{wordmark}</span>
         </a>

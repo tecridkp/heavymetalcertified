@@ -11,15 +11,15 @@
 //                                           wordmark on the brand red, so an
 //                                           unfurled link reads as HMTc.
 //   content/static/heavy-metal-tested-certified-seal.png
-//                               1200x1200 — the red mark on paper, for on-page
-//                                           <img> and the image sitemap. Pass
-//                                           `seal` to regenerate only this file.
+//                               1286x1285: the canonical black-and-white HMTc
+//                                           seal, committed as-is and only
+//                                           verified (never regenerated).
 //
 // One-off / manual (NOT in the prebuild chain). Re-run after the mark or wordmark
 // changes:  node tools/build-cert-brand-assets.mjs
 //
 // Deps already in the repo: sharp (raster), satori (text layout), and the site
-// fonts under tools/pdf/fonts/. The mark comes from content/static/hmtc-mark-*.svg.
+// fonts under tools/pdf/fonts/. The mark comes from content/static/hmtc-mark-white.svg.
 
 import { readFile, writeFile } from "node:fs/promises"
 import { fileURLToPath } from "node:url"
@@ -152,25 +152,20 @@ async function buildOgImage() {
   console.log("wrote quartz/static/og-image.png (1200x630, content-forward, subtle mark)")
 }
 
-// Square Images asset: the existing red mark (content/static/hmtc-mark-red.svg)
-// on the paper ground it is drawn for. Not a new brand. 1200×1200 so Google
-// Images has a raster larger than the CSS display size.
-const PAPER = { r: 255, g: 253, b: 251, alpha: 1 }
-
+// Square Images asset: the canonical black-and-white Heavy Metal Tested &
+// Certified seal supplied by Karen (December 24, 2026), replacing the retired
+// red mark. The file is committed as-is (artwork pixels untouched apart from
+// clearing stray outer-edge slivers) with PNG iTXt and XMP metadata. It is
+// never regenerated or re-rendered here, so the trademark artwork stays exact.
 async function buildSeal() {
-  const size = 1200
-  const raw = await readFile(p("content/static/hmtc-mark-red.svg"))
-  const mark = await sharp(raw, { density: 192 })
-    .resize({ height: 1040, fit: "inside", background: { r: 0, g: 0, b: 0, alpha: 0 } })
-    .png()
-    .toBuffer()
-  await sharp({
-    create: { width: size, height: size, channels: 4, background: PAPER },
-  })
-    .composite([{ input: mark, gravity: "centre" }])
-    .png({ compressionLevel: 9 })
-    .toFile(p("content/static/heavy-metal-tested-certified-seal.png"))
-  console.log("wrote content/static/heavy-metal-tested-certified-seal.png (1200x1200, red mark on paper)")
+  const file = p("content/static/heavy-metal-tested-certified-seal.png")
+  const meta = await sharp(await readFile(file)).metadata()
+  if (meta.width !== 1286 || meta.height !== 1285) {
+    throw new Error(
+      `content/static/heavy-metal-tested-certified-seal.png must stay the canonical 1286x1285 seal (found ${meta.width}x${meta.height})`,
+    )
+  }
+  console.log("kept content/static/heavy-metal-tested-certified-seal.png (1286x1285, canonical black-and-white seal)")
 }
 
 const only = process.argv[2]
