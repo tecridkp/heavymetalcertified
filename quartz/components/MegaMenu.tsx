@@ -87,7 +87,7 @@ export function MegaMenu({ slug }: { slug: FullSlug }) {
                   <div class="hmi-nav-title">{panel.panelLabel}</div>
                   <p class="hmi-nav-blurb">{panel.blurb}</p>
                   <a class="hmi-nav-all" href={resolveRelative(slug, panel.slug as SimpleSlug)}>
-                    {panel.allLabel} <span aria-hidden="true">→</span>
+                    {panel.allLabel}
                   </a>
                 </div>}
                 <div class={panel.layout === "ecosystem" ? "hmi-nav-cols hmi-nav-cols--ecosystem" : "hmi-nav-cols"}>
@@ -104,7 +104,6 @@ export function MegaMenu({ slug }: { slug: FullSlug }) {
                             <li>
                               <a href={href}>
                                 <span class="hmi-nav-childlabel">{child.label}</span>
-                                {child.href && <span aria-hidden="true">↗</span>}
                                 {child.count ? (
                                   <span class="hmi-nav-count">
                                     {child.count.toLocaleString("en-US")}

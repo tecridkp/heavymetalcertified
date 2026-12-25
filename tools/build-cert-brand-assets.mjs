@@ -30,7 +30,7 @@ import satori from "satori"
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const p = (...s) => path.join(ROOT, ...s)
 
-const RED = "#9f2727"
+const RED = "#480C24"
 const MARK_W = 1126
 const MARK_H = 1314
 const markAspect = MARK_W / MARK_H
@@ -49,11 +49,11 @@ async function loadFonts() {
 const div = (style, children) => ({ type: "div", props: { style, children } })
 const text = (style, value) => ({ type: "div", props: { style, children: value } })
 
-// The mark SVG ships as white linework on a #7f1f1f plaque; strip the plaque so
+// The mark SVG ships as white linework on a #480C24 plaque; strip the plaque so
 // only the white linework renders (subtle logo directly on the card, no dark box).
 async function whiteMarkNoPlaque() {
   const raw = await readFile(p("content/static/hmtc-mark-white.svg"), "utf8")
-  return raw.replace(/fill="#7f1f1f"/g, 'fill="none"')
+  return raw.replace(/fill="#480C24"/g, 'fill="none"')
 }
 
 // ---- favicon: white ampersand on the brand red (legible at 16-48px) --------

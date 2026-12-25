@@ -154,7 +154,7 @@ for (const row of catalog.rows) {
   const tdPool = `${TD};font-family:'IBM Plex Mono',monospace;color:#3f3a3a"`
   const tdRat = `${TD};color:#736b6b"`
   const tdRatDev = `${TD};color:#736b6b;line-height:1.55"`
-  const tdStatPub = `${TD};font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9f2727"`
+  const tdStatPub = `${TD};font-family:'IBM Plex Mono',monospace;font-size:12px;color:#480C24"`
   const tdStatMuted = `${TD};font-family:'IBM Plex Mono',monospace;font-size:12px;color:#a9a1a1"`
   const rowsHtml = PANEL.map((a, i) => {
     const cell = analytes[a]
@@ -180,10 +180,10 @@ for (const row of catalog.rows) {
   }).join("\n")
 
   const scopeRow = (label, val) =>
-    `    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">${label}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;text-align:right">${val}</span></div>`
+    `    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">${label}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;text-align:right">${val}</span></div>`
 
   const devNote = !hasFirm
-    ? `  <div style="border-left:3px solid #9f2727;background:#fdf4f3;padding:18px 22px;margin-top:16px"><p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">No analyte in this subcategory has cleared all five shipping gates yet, so no firm limit is in force. This page reports the current evidence state honestly; it is not yet a published standard. See <a href="/program/structure" style="color:#1c43ad">Program structure</a> for how a subcategory reaches publication.</p></div>`
+    ? `  <div style="border-left:3px solid #480C24;background:#fdf4f3;padding:18px 22px;margin-top:16px"><p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">No analyte in this subcategory has cleared all five shipping gates yet, so no firm limit is in force. This page reports the current evidence state honestly; it is not yet a published standard. See <a href="/program/structure" style="color:#1c43ad">Program structure</a> for how a subcategory reaches publication.</p></div>`
     : ""
 
   const occSection = occurrenceRationaleSection({
@@ -208,7 +208,7 @@ for (const row of catalog.rows) {
   <div style="overflow-x:auto">
   <table style="width:100%;font-size:13.5px;border:1px solid #e8e1db;min-width:48rem;border-collapse:collapse">
     <thead>
-      <tr style="background:#9f2727;color:#fff">
+      <tr style="background:#480C24;color:#fff">
         <th ${TH}>Analyte</th><th ${TH}>HMTc limit</th><th ${TH}>Pooled</th><th ${TH}>Rationale</th><th ${TH}>Status</th>
       </tr>
     </thead>
@@ -227,7 +227,7 @@ ${devNote}
   <div style="border:1px solid #e8e1db;background:#fffdfb;padding:16px 18px">
 ${scopeRow("Published (firm limit in force)", covered.length ? covered.join(", ") : "none yet")}
 ${scopeRow("In scope, in development (no firm limit yet)", inScopeNotPub.length ? inScopeNotPub.join(", ") : "none")}
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Out of scope for this subcategory</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;text-align:right">${outScope.length ? outScope.join(", ") : "none"}</span></div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Out of scope for this subcategory</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;text-align:right">${outScope.length ? outScope.join(", ") : "none"}</span></div>
   </div>
 </section>
 
@@ -236,7 +236,7 @@ ${occSection}
 <section id="cite">
   <h2 ${H2S}>Cite this standard</h2>
   <div style="border:1px solid #e8e1db;background:#fffdfb">
-    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Reuse this page</div>
+    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Reuse this page</div>
     <div style="padding:14px 15px">
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.75;color:#5a4141;margin:0 0 10px">Pendergrass, K. (2026). <em style="font-style:italic">${subj}: HMTc standard</em>${(row.cert_doi && String(row.cert_doi).toLowerCase() !== "null") ? ` (Standard No. ${row.cert_doi}). Institute of Contaminant Standards. <a href="https://doi.org/${row.cert_doi}" style="color:#1c43ad">https://doi.org/${row.cert_doi}</a>` : `. Institute of Contaminant Standards.`}</p>
       <p style="font-size:11px;line-height:1.6;color:#736b6b;margin:0 0 14px">&copy; 2026 Institute of Contaminant Standards / Heavy Metal Certified. All rights reserved.</p>
@@ -288,7 +288,7 @@ const editionRows = publishedManuals.length
         // card offers Download-PDF IN ADDITION to the title's page link); otherwise fall
         // back to "Read the standard" (custom_landing) or the copied pdf.
         const dl = servedDownload(m)
-        const btnStyle = `font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727;border:1px solid #f2dcda;background:#fdf4f3;border-radius:2px;padding:5px 10px;text-decoration:none;white-space:nowrap`
+        const btnStyle = `font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24;border:1px solid #f2dcda;background:#fdf4f3;border-radius:2px;padding:5px 10px;text-decoration:none;white-space:nowrap`
         const button = dl
           ? `<a href="${dl}" download="download" style="${btnStyle}">Download PDF</a>`
           : m.custom_landing
@@ -369,7 +369,7 @@ const catGroups = Object.keys(byCat)
       .join("\n")
     return `  <div style="margin-bottom:26px">
     <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:9px;border-bottom:1px solid #e8e1db;margin-bottom:11px">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727">${g.name}</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24">${g.name}</span>
       <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b7aeae">${basis}</span>
     </div>
     <div style="display:flex;flex-direction:column">
@@ -412,12 +412,12 @@ const idxBody = `<section id="edition" class="hmtc-section">
   <div style="border:1px solid #e8e1db;background:#fffdfb;margin-bottom:16px">
 ${editionRows}
   </div>
-  <a href="/manuals" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9f2727;text-decoration:none">All program manuals &rarr;</a>
+  <a href="/manuals" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;text-decoration:none">All program manuals</a>
 </section>
 
 <section id="subcats">
   <h2 ${H2}>Subcategory standards</h2>
-  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">${inForceRows} locked rows across ${Object.keys(byCat).length} categories. Each publishes in the native basis of its own product form, and each has its own page. Numbering restarts per category, so a citation names both &mdash; <span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727">Seafood 3.1</span> and <span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727">Culinary Oils and Fats 3.1</span> are different standards.</p>
+  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">${inForceRows} locked rows across ${Object.keys(byCat).length} categories. Each publishes in the native basis of its own product form, and each has its own page. Numbering restarts per category, so a citation names both: <span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24">Seafood 3.1</span> and <span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24">Culinary Oils and Fats 3.1</span> are different standards.</p>
   <div style="border:1px dotted #e8e1db;background:#faf7f4;padding:15px 18px;margin-bottom:20px">
     <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#a9a1a1;margin-bottom:7px">${inForceFirmCells} firm analyte limit${inForceFirmCells === 1 ? "" : "s"} across ${inForceRowsWithFirm} subcategor${inForceRowsWithFirm === 1 ? "y" : "ies"}</div>
     <p style="font-size:13px;line-height:1.65;color:#a9a1a1;margin:0">Every row below is locked and has its own page. An analyte renders a firm limit only once it clears all five shipping gates; a row with no firm cell yet is in force as a page but shows its per-analyte state as in development. The standard widens as the evidence base and governance review clear more cells.</p>

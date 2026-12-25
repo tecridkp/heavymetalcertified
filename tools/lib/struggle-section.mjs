@@ -76,7 +76,7 @@ function readRecords(compiledDir) {
 // occurrence: the loaded { cells: {...} } object; categoryDirName: e.g. "cat1-compiled".
 // Returns an HTML <section> string (always — the section is canonical), including an honest
 // "no systematic gap" statement when nothing struggles.
-export function renderStruggleSection({ compiledDir, occurrence, categoryDirName, categoryName, LINK = "#1c43ad", ACCENT = "#9f2727" }) {
+export function renderStruggleSection({ compiledDir, occurrence, categoryDirName, categoryName, LINK = "#1c43ad", ACCENT = "#480C24" }) {
   const records = readRecords(compiledDir)
   const screen = SCREEN_ANALYTES[categoryDirName] || new Set()
   const occCells = occurrence.cells || occurrence
@@ -121,7 +121,7 @@ export function renderStruggleSection({ compiledDir, occurrence, categoryDirName
   const rows = order.map(([an, list], i) => {
     list.sort((a, b) => b.ratio - a.ratio)
     const items = list.map((x) =>
-      `<span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;white-space:nowrap;font-variant-numeric:tabular-nums">~${showRatio(x.ratio)}&times;</span><span style="font-size:13.5px;line-height:1.55;color:#736b6b">${esc(x.name)} <span style="color:#a9a1a1">(the ${x.limit} ppb limit)</span>${x.thin ? `<span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#c3b9b9"> thin data</span>` : ""}</span>`,
+      `<span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;white-space:nowrap;font-variant-numeric:tabular-nums">~${showRatio(x.ratio)}&times;</span><span style="font-size:13.5px;line-height:1.55;color:#736b6b">${esc(x.name)} <span style="color:#a9a1a1">(the ${x.limit} ppb limit)</span>${x.thin ? `<span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#c3b9b9"> thin data</span>` : ""}</span>`,
     ).join("")
     const link = ANALYTE_PAGE[an]
       ? `<a href="${ANALYTE_PAGE[an]}" style="display:inline-block;margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:${LINK};text-decoration:none">Analyte page &rarr;</a>`
@@ -158,7 +158,7 @@ const CURATED_PROCESS_RISK = {
   },
 }
 
-export function renderRiskFlagForStandard({ slug, name, cells, occurrence, categoryDirName, LINK = "#1c43ad", ACCENT = "#9f2727" }) {
+export function renderRiskFlagForStandard({ slug, name, cells, occurrence, categoryDirName, LINK = "#1c43ad", ACCENT = "#480C24" }) {
   const H2 = `font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px`
   const head = `<section class="hmtc-section"><h2 id="risk-flag" class="hmtc-h2" style="${H2}">Risk Flag</h2>`
   const screen = SCREEN_ANALYTES[categoryDirName] || new Set()
@@ -205,7 +205,7 @@ export function renderRiskFlagForStandard({ slug, name, cells, occurrence, categ
 <summary class="hmtc-mhard-sum"><span class="hmtc-mhard-sign" aria-hidden="true"></span><span class="hmtc-mhard-name">${esc(MECHANISM[x.an].name)}</span></summary>
 <div class="hmtc-mhard-panel">
 <p style="font-size:15.5px;line-height:1.76;color:#3f3a3a;margin:0 0 16px;max-width:78ch">${MECHANISM[x.an].why}</p>
-<div style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 16px;align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;white-space:nowrap;font-variant-numeric:tabular-nums">~${showRatio(x.ratio)}&times;</span><span style="font-size:13.5px;line-height:1.55;color:#736b6b">pooled market median vs the ${x.limit} ppb limit${x.thin ? `<span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#c3b9b9"> thin data</span>` : ""}</span></div>${link}
+<div style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 16px;align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;white-space:nowrap;font-variant-numeric:tabular-nums">~${showRatio(x.ratio)}&times;</span><span style="font-size:13.5px;line-height:1.55;color:#736b6b">pooled market median vs the ${x.limit} ppb limit${x.thin ? `<span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#c3b9b9"> thin data</span>` : ""}</span></div>${link}
 </div>
 </details>`)
   })

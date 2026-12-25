@@ -8,7 +8,11 @@ export const KAREN = {
   profile: "/authors/karen-pendergrass",
   portrait: "/static/authors/karen-pendergrass-red.png",
   affiliations: [
+    { name: "Microbial Metallomics", url: "https://microbialmetallomics.com/" },
     { name: "Institute of Contaminant Standards", url: "https://contaminantstandards.com/" },
+    { name: "Heavy Metal Index", url: "https://heavymetalindex.com/" },
+    { name: "TECRID", url: "https://tecrid.com/" },
+    { name: "Verified Lot Exchange", url: "https://vle.exchange/" },
     { name: "Paleo Foundation", url: "https://paleofoundation.com/" },
     { name: "Microbiome Medicine", url: "https://microbiomemedicine.com/" },
     { name: "WikiBiome", url: "https://www.wikibiome.com/" },
@@ -45,8 +49,8 @@ export function AuthorCard({ updated }: { updated?: string }) {
             <div><span class="hmtc-author-eyebrow">About the author</span><span><a class="hmtc-author-popover-name" href={KAREN.profile}>{KAREN.name}</a><sup class="hmtc-author-popover-orcid-sup"><a class="hmtc-author-popover-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`${KAREN.name} ORCID profile`} title="View ORCID profile"><OrcidIcon /></a></sup></span></div>
           </div>
           <p id="hmtc-author-summary">{KAREN.bio}</p>
-          <p class="hmtc-author-affiliations">Institute of Contaminant Standards · Paleo Foundation · Microbiome Medicine · WikiBiome</p>
-          <a class="hmtc-author-more" href={KAREN.profile}>View biography &amp; public works <span aria-hidden="true">→</span></a>
+          <p class="hmtc-author-affiliations">Microbial Metallomics · Institute of Contaminant Standards · Paleo Foundation · Microbiome Medicine · WikiBiome</p>
+          <a class="hmtc-author-more" href={KAREN.profile}>View biography &amp; public works</a>
         </section>
       </div>
       <div class="hmtc-author-details">
@@ -69,9 +73,9 @@ export function AuthorProfileHero() {
         <nav class="hmtc-hb-crumb" aria-label="Breadcrumb"><a href="/">HMTc</a><span>/</span><span>Author profile</span></nav>
         <h1 class="hmtc-hb-title">{KAREN.name}<sup class="hmtc-profile-orcid-sup"><a class="hmtc-profile-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`${KAREN.name} ORCID profile`} title="View ORCID profile"><OrcidIcon /></a></sup></h1>
         <p class="hmtc-hb-dek">{KAREN.bio} Architect of the Heavy Metal Index evidence system.</p>
-        <nav class="hmtc-document-actions" aria-label="Author profile"><a href="#public-works">Public works</a><a href="#work-history">Work history</a><a href={`https://www.wikibiome.com/researchers/${KAREN.orcid}`}>WikiBiome profile ↗</a></nav>
+        <nav class="hmtc-document-actions" aria-label="Author profile"><a href="#public-works">Public works</a><a href="#work-history">Work history</a><a href={`https://www.wikibiome.com/researchers/${KAREN.orcid}`}>WikiBiome profile</a></nav>
       </div>
-      <aside class="hmtc-hb-sidebar hmtc-profile-affiliations" aria-label="Affiliations"><h2>Affiliations</h2>{KAREN.affiliations.map(a=><a href={a.url}>{a.name}<span aria-hidden="true">↗</span></a>)}</aside>
+      <aside class="hmtc-hb-sidebar hmtc-profile-affiliations" aria-label="Affiliations"><h2>Affiliations</h2>{KAREN.affiliations.map(a=><a href={a.url}>{a.name}</a>)}</aside>
     </div>
   </section>
 }

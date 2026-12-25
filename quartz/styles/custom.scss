@@ -40,7 +40,7 @@
 
 :root {
   /* Brand colors */
-  --color-primary: #9f2727;
+  --color-primary: #480C24;
   --color-secondary: #78716c;
   --color-accent: #aab8be;
   --color-background: #fdfdfc;
@@ -56,8 +56,8 @@
   --color-primary-300: #e3a9a5;
   --color-primary-400: #cf736d;
   --color-primary-500: #b84640;
-  --color-primary-600: #9f2727;
-  --color-primary-700: #7f1f1f;
+  --color-primary-600: #480C24;
+  --color-primary-700: #480C24;
   --color-primary-800: #631818;
   --color-primary-900: #4a1212;
   --color-primary-950: #2b0c0c;
@@ -1958,7 +1958,7 @@ article > table {
 
 :root[saved-theme="dark"] footer.site-footer,
 :root[saved-theme="dark"] .hmi-home-corpus-counter {
-  background: #7f1f1f;
+  background: #480C24;
 }
 
 /* -----------------------------------------------------------

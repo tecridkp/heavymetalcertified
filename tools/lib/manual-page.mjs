@@ -20,7 +20,7 @@
 // ── v3 tokens (verbatim from the canvas) ──────────────────────────────────────
 import { SECTION_CLASS, H2_CLASS, PROSE_CLASS } from "./design-tokens.mjs"
 
-const ACCENT = "#9f2727"
+const ACCENT = "#480C24"
 const LINK = "#1c43ad"
 const INK = "#2b1f1f"
 const BODY = "#3f3a3a"
@@ -51,7 +51,7 @@ export function renderMatrix({ analytes, rows, tier1Labels = [], tier2Labels = [
   // The canonical `.wiki-content thead tr/th` rule (cert-chrome.scss) supplies the
   // burgundy head, white IBM Plex Mono th, and padding (all !important). We add ONLY
   // what the canon does not: right-alignment for numeric columns and the sticky
-  // first column (its own #9f2727 bg so cells scroll under it cleanly). No inline
+  // first column (its own #480C24 bg so cells scroll under it cleanly). No inline
   // background on <thead>/<tr> — that keeps the design-lint table-backlog clean.
   const th = (label, { align = "right", sticky = false } = {}) =>
     `<th style="text-align:${align}${sticky ? `;position:sticky;left:0;background:${ACCENT};z-index:1` : ""}">${label}</th>`

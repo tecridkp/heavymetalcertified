@@ -95,7 +95,7 @@ function lint(file) {
   })
 
   // Canonical-table advisory: a hand-rolled table head instead of .wiki-content table.
-  if (/<thead[\s>][\s\S]*?background:/i.test(lines.join("\n")) || /<tr[^>]*style="[^"]*background:#9f2727/i.test(lines.join("\n"))) {
+  if (/<thead[\s>][\s\S]*?background:/i.test(lines.join("\n")) || /<tr[^>]*style="[^"]*background:#480C24/i.test(lines.join("\n"))) {
     tableBacklog++
   }
 }

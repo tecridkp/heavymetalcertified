@@ -63,7 +63,7 @@ const certDoi = resolveManualCertDoi({
   versionDoi: readVersionDoi(VERSION_HISTORY),
 })
 const OCC = JSON.parse(fs.readFileSync(path.join(REPO, "data/standards/occurrence-evidence.json"), "utf8"))
-const LINK = "#1c43ad", ACCENT = "#9f2727"
+const LINK = "#1c43ad", ACCENT = "#480C24"
 
 const SHORT = { Pb: "Pb", iAs: "iAs", tAs: "tAs", tHg: "Hg", MeHg: "MeHg", Cd: "Cd", Cr: "Cr", "Cr-VI": "Cr-VI", Ni: "Ni", Sn: "Sn", Al: "Al" }
 const PANEL = META.panel

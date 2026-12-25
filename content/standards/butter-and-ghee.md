@@ -1,5 +1,5 @@
 ---
-title: "Butter and ghee — HMTc Standard"
+title: "Butter and ghee: HMTc Standard"
 type: standard-in-development
 description: "The HMTc standard for Butter and ghee (Dairy and Milk Products), stated in as sold. Per-analyte limits publish as each analyte clears the five shipping gates; a cell with no firm number yet shows its evidence state honestly."
 category: 24
@@ -42,7 +42,7 @@ connections:
   <div style="overflow-x:auto">
   <table style="width:100%;font-size:13.5px;border:1px solid #e8e1db;min-width:48rem;border-collapse:collapse">
     <thead>
-      <tr style="background:#9f2727;color:#fff">
+      <tr style="background:#480C24;color:#fff">
         <th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Analyte</th><th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">HMTc limit</th><th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Pooled</th><th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Rationale</th><th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Status</th>
       </tr>
     </thead>
@@ -61,16 +61,16 @@ connections:
   </table>
   </div>
   <p style="font-size:11.5px;line-height:1.55;color:#a9a1a1;max-width:84ch;margin:14px 0 0">Published values round to the HMTc primary increment ladder &mdash; 1 &middot; 2 &middot; 3 &middot; 5 &middot; 10 &middot; 15 &middot; 20 &middot; 25 &middot; 50 &middot; 100 &middot; 200 &middot; 500 &middot; 1000 &middot; 1300 &middot; 1500 &middot; 2000 &middot; 5000 &middot; 10000 &mdash; so a brand has an unambiguous bin to test against.</p>
-  <div style="border-left:3px solid #9f2727;background:#fdf4f3;padding:18px 22px;margin-top:16px"><p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">No analyte in this subcategory has cleared all five shipping gates yet, so no firm limit is in force. This page reports the current evidence state honestly; it is not yet a published standard. See <a href="/program/structure" style="color:#1c43ad">Program structure</a> for how a subcategory reaches publication.</p></div>
+  <div style="border-left:3px solid #480C24;background:#fdf4f3;padding:18px 22px;margin-top:16px"><p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">No analyte in this subcategory has cleared all five shipping gates yet, so no firm limit is in force. This page reports the current evidence state honestly; it is not yet a published standard. See <a href="/program/structure" style="color:#1c43ad">Program structure</a> for how a subcategory reaches publication.</p></div>
 </section>
 
 <section id="scope" class="hmtc-section">
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Analyte scope</h2>
   <p style="font-size:16.5px;line-height:1.78;color:#3f3a3a;margin:0 0 18px;max-width:72ch">This disclosure travels with the mark so a certified product is never silently uncontrolled on an analyte. The panel is Pb, tAs, iAs, Cd, tHg, MeHg, Ni, Cr-VI, Sn, Al.</p>
   <div style="border:1px solid #e8e1db;background:#fffdfb;padding:16px 18px">
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Published (firm limit in force)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;text-align:right">none yet</span></div>
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">In scope, in development (no firm limit yet)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;text-align:right">Pb, Cd</span></div>
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Out of scope for this subcategory</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;text-align:right">tAs, iAs, tHg, MeHg, Ni, Cr-VI, Sn, Al</span></div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Published (firm limit in force)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;text-align:right">none yet</span></div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">In scope, in development (no firm limit yet)</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;text-align:right">Pb, Cd</span></div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Out of scope for this subcategory</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;text-align:right">tAs, iAs, tHg, MeHg, Ni, Cr-VI, Sn, Al</span></div>
   </div>
 </section>
 
@@ -79,7 +79,7 @@ connections:
 <section id="cite">
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Cite this standard</h2>
   <div style="border:1px solid #e8e1db;background:#fffdfb">
-    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Reuse this page</div>
+    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Reuse this page</div>
     <div style="padding:14px 15px">
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.75;color:#5a4141;margin:0 0 10px">Pendergrass, K. (2026). <em style="font-style:italic">Butter and ghee: HMTc standard</em>. Institute of Contaminant Standards.</p>
       <p style="font-size:11px;line-height:1.6;color:#736b6b;margin:0 0 14px">&copy; 2026 Institute of Contaminant Standards / Heavy Metal Certified. All rights reserved.</p>

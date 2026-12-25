@@ -66,13 +66,13 @@ const config: QuartzConfig = {
           gray: "#767067",
           darkgray: "#2a2d34",
           dark: "#1a1d24",
-          // HMTc red (#9f2727) — the v3 design accent, replacing the earlier
+          // HMTc red (#480C24) — the v3 design accent, replacing the earlier
           // verification-green. Drives links, active nav and component accents
           // through var(--secondary); the theme-stable brand grounds (hero,
           // footer, table heads) ride on proof-design.scss --burg.
-          secondary: "#9f2727",
+          secondary: "#480C24",
           tertiary: "#6b6b6b",
-          highlight: "rgba(159, 39, 39, 0.06)",
+          highlight: "rgba(72, 12, 36, 0.06)",
           textHighlight: "#f0e68c55",
         },
         darkMode: {

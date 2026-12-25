@@ -13,7 +13,7 @@ import { canonicalUrl, pathToRoot, simplifySlug, type FullSlug } from "../util/p
 // are PLAIN LINKS with server-built hrefs — no popup, no JavaScript — so they
 // always function, and the SVGs carry explicit width/height (not just CSS) so an
 // icon can never balloon if styles are slow to load. Monochrome brand glyphs
-// tint to the site red (#9f2727) in cert-chrome.scss. hrefs point at the page's
+// tint to the site red (#480C24) in cert-chrome.scss. hrefs point at the page's
 // absolute canonical URL, so a shared link is always the production page.
 const SHARE_GLYPH: Record<string, string> = {
   x: "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z",
@@ -52,7 +52,7 @@ const SHARE_ITEMS: { key: string; label: string; external: boolean }[] = [
 // the generators emit `pdf:` and NO inline body copy, so the download affordance
 // lives in one place — the rail — sitewide. Discreet by design so it does not
 // compete with the red Verify CTA: a mono label and a red download link, not a
-// second solid button. Canon-clean (no bold, #9f2727 accent).
+// second solid button. Canon-clean (no bold, #480C24 accent).
 function PdfCard({ href }: { href: string }) {
   return (
     <div class="hmtc-pdf">
@@ -106,10 +106,10 @@ export default (() => {
     // The page's PDF edition, declared in frontmatter by the generators. An
     // absolute href resolves the same locally and in production.
     if (fm.type === "author-profile") return <section class="hmtc-profile-links" aria-label="Research profiles"><h2>Research profiles</h2>
-      <a href={`https://orcid.org/${KAREN.orcid}`}>ORCID record ↗</a>
-      <a href={KAREN.profiles.scholar}>Karen Pendergrass on Google Scholar ↗</a>
-      <a href={KAREN.profiles.linkedin}>Karen Pendergrass on LinkedIn ↗</a>
-      <a href={`https://www.wikibiome.com/researchers/${KAREN.orcid}`}>WikiBiome researcher profile ↗</a>
+      <a href={`https://orcid.org/${KAREN.orcid}`}>ORCID record</a>
+      <a href={KAREN.profiles.scholar}>Karen Pendergrass on Google Scholar</a>
+      <a href={KAREN.profiles.linkedin}>Karen Pendergrass on LinkedIn</a>
+      <a href={`https://www.wikibiome.com/researchers/${KAREN.orcid}`}>WikiBiome researcher profile</a>
       <a href="#public-works">Selected public works</a>
       <a href="#heavy-metal-index-syntheses">Heavy Metal Index syntheses</a>
       <a href="https://heavymetalindex.com/contact">Contact the Index</a>

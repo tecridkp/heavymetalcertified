@@ -104,7 +104,7 @@ const H2 = "font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.
 const P = "font-size:16.5px;line-height:1.78;color:#3f3a3a;margin:0 0 18px;max-width:72ch"
 const PSUB = "font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch"
 const CARD = "border:1px solid #e8e1db;background:#fffdfb"
-const CALLOUT = "border-left:3px solid #9f2727;background:#fdf4f3;padding:18px 22px"
+const CALLOUT = "border-left:3px solid #480C24;background:#fdf4f3;padding:18px 22px"
 const CALLOUT_P = "font-size:15.5px;line-height:1.75;color:#5a4141;margin:0"
 const MONO = "font-family:'IBM Plex Mono',monospace"
 
@@ -160,17 +160,17 @@ function limitsTable(limits) {
   for (const a of groups) {
     const rows = byAnalyte.get(a).sort((x, y) => (x.value_ug_kg || 0) - (y.value_ug_kg || 0) || String(x.scope).localeCompare(String(y.scope)))
     const n = rows.length
-    bodyRows += `<tr><td colspan="4" style="padding:11px 15px;background:#faf7f4;border-top:1px solid #e8e1db;border-bottom:1px solid #f2ece7"><span style="${MONO};font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727">${esc(disp(a))}</span><span style="${MONO};font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9;margin-left:10px">${n} limit${n === 1 ? "" : "s"}</span></td></tr>`
+    bodyRows += `<tr><td colspan="4" style="padding:11px 15px;background:#faf7f4;border-top:1px solid #e8e1db;border-bottom:1px solid #f2ece7"><span style="${MONO};font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#480C24">${esc(disp(a))}</span><span style="${MONO};font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9;margin-left:10px">${n} limit${n === 1 ? "" : "s"}</span></td></tr>`
     for (const l of rows) {
       bodyRows += `<tr>` +
-        `<td style="padding:12px 15px;border-bottom:1px solid #f2ece7;text-align:right;${MONO};font-size:14px;color:#9f2727;background:#fdf4f3;white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:top">${l.value_ug_kg}</td>` +
+        `<td style="padding:12px 15px;border-bottom:1px solid #f2ece7;text-align:right;${MONO};font-size:14px;color:#480C24;background:#fdf4f3;white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:top">${l.value_ug_kg}</td>` +
         `<td style="padding:12px 15px;border-bottom:1px solid #f2ece7;border-left:1px solid #f4eee9;${MONO};font-size:11px;letter-spacing:.03em;color:#736b6b;line-height:1.5;vertical-align:top">${esc(l.basis || "")}</td>` +
         `<td style="padding:12px 15px;border-bottom:1px solid #f2ece7;border-left:1px solid #f4eee9;font-size:13.5px;color:#2b1f1f;line-height:1.55;vertical-align:top">${esc(l.scope)}</td>` +
         `<td style="padding:12px 15px;border-bottom:1px solid #f2ece7;border-left:1px solid #f4eee9;font-size:12.5px;color:#736b6b;line-height:1.55;vertical-align:top">${esc(provision(l.notes, l.status))}</td>` +
         `</tr>`
     }
   }
-  return `<div style="overflow-x:auto"><table style="width:100%;border:1px solid #e8e1db;border-collapse:collapse;min-width:56rem"><thead><tr style="background:#9f2727;color:#fff"><th style="${thBase};text-align:right;white-space:nowrap">Limit &micro;g/kg</th><th style="${thBase};white-space:nowrap">Basis</th><th style="${thBase}">Product scope</th><th style="${thBase}">Provision</th></tr></thead><tbody>${bodyRows}</tbody></table></div>`
+  return `<div style="overflow-x:auto"><table style="width:100%;border:1px solid #e8e1db;border-collapse:collapse;min-width:56rem"><thead><tr style="background:#480C24;color:#fff"><th style="${thBase};text-align:right;white-space:nowrap">Limit &micro;g/kg</th><th style="${thBase};white-space:nowrap">Basis</th><th style="${thBase}">Product scope</th><th style="${thBase}">Provision</th></tr></thead><tbody>${bodyRows}</tbody></table></div>`
 }
 
 // ── "Where HMTc cites it" section body ───────────────────────────────────────
@@ -191,7 +191,7 @@ function citedSection(inst, citeMap) {
       return `<div style="display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:15px 18px;border-bottom:1px solid #f2ece7">` +
         `<div style="min-width:0"><a href="${esc(s.href)}" style="font-size:15px;line-height:1.4;color:#1c43ad;text-decoration:none">${esc(s.name)}</a>` +
         `<div style="${MONO};font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#a9a1a1;margin-top:5px">Binds ${analytes}</div></div>` +
-        `<span style="${MONO};font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9f2727;white-space:nowrap">Strictest</span></div>`
+        `<span style="${MONO};font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;white-space:nowrap">Strictest</span></div>`
     })
     .join("")
   const nStd = byStd.size
@@ -254,12 +254,12 @@ function page(inst, citeMap, generated) {
     `<section id="instrument" class="hmtc-section"><h2 style="${H2}">The instrument</h2>` +
     `<p style="${P}">This page records the heavy-metal maximum levels set by ${esc(inst.name)}${issued ? `, the instrument of ${issued}` : ""}. Every value below is transcribed into the Heavy Metal Index register from the primary text and is the value an HMTc standard cites when this jurisdiction binds a certification limit. It is a record of law, not an HMTc threshold.</p>` +
     (inst.url
-      ? `<div style="${CARD};padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap"><div style="min-width:0"><div style="font-family:Lora,serif;font-size:17px;line-height:1.35;color:#2b1f1f">${esc(shortHandle(inst.name, inst.jurisdiction))}, official text</div><div style="font-size:12.5px;line-height:1.6;color:#a9a1a1;margin-top:3px">Published by ${esc(inst.authority || "the issuing authority")}.</div></div><a href="${esc(inst.url)}" style="${MONO};font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#9f2727;border:1px solid #9f2727;border-radius:2px;padding:8px 15px;text-decoration:none;white-space:nowrap" target="_blank" rel="noopener">Primary source &nearr;</a></div>`
+      ? `<div style="${CARD};padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap"><div style="min-width:0"><div style="font-family:Lora,serif;font-size:17px;line-height:1.35;color:#2b1f1f">${esc(shortHandle(inst.name, inst.jurisdiction))}, official text</div><div style="font-size:12.5px;line-height:1.6;color:#a9a1a1;margin-top:3px">Published by ${esc(inst.authority || "the issuing authority")}.</div></div><a href="${esc(inst.url)}" style="${MONO};font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#480C24;border:1px solid #480C24;border-radius:2px;padding:8px 15px;text-decoration:none;white-space:nowrap" target="_blank" rel="noopener">Primary source &nearr;</a></div>`
       : `<div style="${CARD};padding:16px 18px"><div style="font-size:12.5px;line-height:1.6;color:#a9a1a1">Transcribed into the Heavy Metal Index regulatory register from the primary text${inst.authority ? ` published by ${esc(inst.authority)}` : ""}; a direct primary-source URL is not tracked for this instrument.</div></div>`) +
     `</section>`
 
   const basisNote = bases.length > 1
-    ? `<div style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 12px;margin-top:18px;padding-top:16px;border-top:1px solid #e8e1db"><span style="${MONO};font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727;white-space:nowrap">Basis</span><span style="font-size:12.5px;line-height:1.6;color:#736b6b">Values appear in the basis the instrument states; no conversion is applied on this page. A standard citing a value in a different basis discloses the conversion on its own derivation table.</span></div>`
+    ? `<div style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 12px;margin-top:18px;padding-top:16px;border-top:1px solid #e8e1db"><span style="${MONO};font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#480C24;white-space:nowrap">Basis</span><span style="font-size:12.5px;line-height:1.6;color:#736b6b">Values appear in the basis the instrument states; no conversion is applied on this page. A standard citing a value in a different basis discloses the conversion on its own derivation table.</span></div>`
     : ""
   const limitsSec =
     `<section id="reglimits" class="hmtc-section"><h2 style="${H2}">Maximum levels</h2>` +
@@ -327,15 +327,15 @@ function indexPage(instruments, citeMap, generated) {
       ? `<span style="${MONO};font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#2c6e49;margin-left:10px">binds ${nStd}</span>`
       : ""
     return `<div style="display:grid;grid-template-columns:5.5rem minmax(0,1fr) auto;gap:6px 18px;align-items:baseline;padding:15px 18px;border-bottom:1px solid #f2ece7">` +
-      `<span style="${MONO};font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727;border:1px solid #f2dcda;background:#fdf4f3;border-radius:2px;padding:4px 7px;justify-self:start;white-space:nowrap">${esc(i.jurisdiction)}</span>` +
+      `<span style="${MONO};font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#480C24;border:1px solid #f2dcda;background:#fdf4f3;border-radius:2px;padding:4px 7px;justify-self:start;white-space:nowrap">${esc(i.jurisdiction)}</span>` +
       `<div style="min-width:0"><a href="/regulations/${i.slug}" style="font-size:15px;line-height:1.4;color:#1c43ad;text-decoration:none">${esc(shortHandle(i.name, i.jurisdiction))}</a>${citedTag}<div style="font-size:12.5px;line-height:1.6;color:#a9a1a1;margin-top:5px">${esc(i.name)}</div></div>` +
-      `<div style="text-align:right;white-space:nowrap"><div style="${MONO};font-size:14px;color:#9f2727;font-variant-numeric:tabular-nums">${i.limits.length}</div><div style="${MONO};font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9;margin-top:3px">limits</div></div>` +
+      `<div style="text-align:right;white-space:nowrap"><div style="${MONO};font-size:14px;color:#480C24;font-variant-numeric:tabular-nums">${i.limits.length}</div><div style="${MONO};font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9;margin-top:3px">limits</div></div>` +
       `</div>`
   }
   const instrumentsSec =
     `<section id="instruments" class="hmtc-section"><h2 style="${H2}">The instruments</h2>` +
     `<p style="${PSUB}">Official titles are given in full, as cited. The count is the number of heavy-metal maximum levels the instrument sets across all its product categories.</p>` +
-    `<div style="${MONO};font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin:0 0 10px">Cited by HMTc standards</div>` +
+    `<div style="${MONO};font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin:0 0 10px">Cited by HMTc standards</div>` +
     `<div style="${CARD};margin-bottom:26px">${curated.map(instRow).join("")}</div>` +
     `<div style="${MONO};font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#a9a1a1;margin:0 0 10px">Wider food-contaminant register</div>` +
     `<div style="${CARD}">${others.map(instRow).join("")}</div></section>`
@@ -346,7 +346,7 @@ function indexPage(instruments, citeMap, generated) {
     .sort((a, b) => b.limits.length - a.limits.length)
     .map((i) => {
       const w = Math.round((i.limits.length / maxCount) * 100)
-      return `<div style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px dotted #f2ece7"><span style="${MONO};font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#736b6b;flex:0 0 5.5rem">${esc(i.jurisdiction)}</span><div style="flex:1 1 auto;min-width:0;height:9px;background:#f4eee9"><div style="height:9px;background:#9f2727;width:${w}%"></div></div><span style="${MONO};font-size:12px;color:#9f2727;font-variant-numeric:tabular-nums;flex:0 0 2.5rem;text-align:right">${i.limits.length}</span></div>`
+      return `<div style="display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px dotted #f2ece7"><span style="${MONO};font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#736b6b;flex:0 0 5.5rem">${esc(i.jurisdiction)}</span><div style="flex:1 1 auto;min-width:0;height:9px;background:#f4eee9"><div style="height:9px;background:#480C24;width:${w}%"></div></div><span style="${MONO};font-size:12px;color:#480C24;font-variant-numeric:tabular-nums;flex:0 0 2.5rem;text-align:right">${i.limits.length}</span></div>`
     })
     .join("")
   const coverageSec =
@@ -358,7 +358,7 @@ function indexPage(instruments, citeMap, generated) {
   const interactionSec =
     `<section id="interaction" style="margin-bottom:20px"><h2 style="${H2}">How these interact with HMTc</h2>` +
     `<p style="${P}">HMTc certification standards adopt the <em>strictest existing</em> maximum level set by any credible government, applied cell-by-cell. Where an instrument holds the strictest value for a (product, analyte) cell, it binds the HMTc limit and the standard cites its page. These pages do not set or justify any HMTc threshold; they record the sovereign requirement the program measures against.</p>` +
-    `<div style="${CARD};padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap"><div style="min-width:0"><div style="font-family:Lora,serif;font-size:17px;line-height:1.35;color:#2b1f1f">See a derivation that uses them</div><div style="font-size:12.5px;line-height:1.6;color:#a9a1a1;margin-top:3px">Each standard lists every government value side by side and names which one binds.</div></div><a href="/standards" style="${MONO};font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#9f2727;border:1px solid #9f2727;border-radius:2px;padding:8px 15px;text-decoration:none;white-space:nowrap">Open the register</a></div></section>`
+    `<div style="${CARD};padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap"><div style="min-width:0"><div style="font-family:Lora,serif;font-size:17px;line-height:1.35;color:#2b1f1f">See a derivation that uses them</div><div style="font-size:12.5px;line-height:1.6;color:#a9a1a1;margin-top:3px">Each standard lists every government value side by side and names which one binds.</div></div><a href="/standards" style="${MONO};font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#480C24;border:1px solid #480C24;border-radius:2px;padding:8px 15px;text-decoration:none;white-space:nowrap">Open the register</a></div></section>`
 
   const body = [whatSec, instrumentsSec, coverageSec, interactionSec].join("\n")
   return `${fm}\n${body}\n`

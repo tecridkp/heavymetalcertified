@@ -27,7 +27,7 @@ rail_box:
 ---
 
 <div style="border:1px solid #f2dcda;background:#fdf4f3;padding:24px 26px;margin-bottom:52px">
-  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#9f2727;border-radius:3px;padding:7px 13px">THE RATIONALE</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Certification rationale &middot; Heavy Metal Certified &middot; August 2026</span></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#480C24;border-radius:3px;padding:7px 13px">THE RATIONALE</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Certification rationale &middot; Heavy Metal Certified &middot; August 2026</span></div>
   <p style="font-family:Lora,serif;font-size:24px;line-height:1.45;color:#2b1f1f;margin:0">HMTc limits aluminium because it accumulates against a low tolerable weekly intake derived from neurotoxic, reproductive and developmental endpoints — a limit that high-consuming infants can approach or exceed — and because human disease is documented where the kidney cannot clear it, in dialysis patients.</p>
 </div>
 
@@ -61,8 +61,8 @@ HMTc treats aluminium as a claim analyte and adopts the strictest existing gover
 
   <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 16px;max-width:84ch">Program analyses that trace how aluminium enters specific foods. Each covers a finding from the independent Heavy Metal Index and applies it to the certification question; the underlying occurrence record is on the Index.</p>
   <div style="border-top:1px solid #e8e1db">
-    <a href="/articles/infant-formula-metal-amplification" style="display:block;padding:13px 0;border-bottom:1px dotted #f2ece7;text-decoration:none"><span style="font-family:Lora,serif;font-size:16.5px;line-height:1.4;color:#9f2727">Metal amplification in infant formula</span><span style="display:block;font-size:13px;line-height:1.6;color:#736b6b;margin-top:4px;max-width:80ch">How a reconstituted powder concentrates the metals in its ingredients and water.</span></a>
-    <a href="/articles/cookware-utensil-metal-leaching-pathway" style="display:block;padding:13px 0;border-bottom:1px dotted #f2ece7;text-decoration:none"><span style="font-family:Lora,serif;font-size:16.5px;line-height:1.4;color:#9f2727">Metal leaching from cookware and utensils</span><span style="display:block;font-size:13px;line-height:1.6;color:#736b6b;margin-top:4px;max-width:80ch">Aluminium cookware and foil add to a food's load, more so with acid and heat.</span></a>
+    <a href="/articles/infant-formula-metal-amplification" style="display:block;padding:13px 0;border-bottom:1px dotted #f2ece7;text-decoration:none"><span style="font-family:Lora,serif;font-size:16.5px;line-height:1.4;color:#480C24">Metal amplification in infant formula</span><span style="display:block;font-size:13px;line-height:1.6;color:#736b6b;margin-top:4px;max-width:80ch">How a reconstituted powder concentrates the metals in its ingredients and water.</span></a>
+    <a href="/articles/cookware-utensil-metal-leaching-pathway" style="display:block;padding:13px 0;border-bottom:1px dotted #f2ece7;text-decoration:none"><span style="font-family:Lora,serif;font-size:16.5px;line-height:1.4;color:#480C24">Metal leaching from cookware and utensils</span><span style="display:block;font-size:13px;line-height:1.6;color:#736b6b;margin-top:4px;max-width:80ch">Aluminium cookware and foil add to a food's load, more so with acid and heat.</span></a>
   </div>
 
 
@@ -104,7 +104,7 @@ HMTc treats aluminium as a claim analyte and adopts the strictest existing gover
 ## Cite this page
 
   <div style="border:1px solid #e8e1db;background:#fffdfb">
-    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Reuse this analysis</div>
+    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Reuse this analysis</div>
     <div style="padding:14px 15px">
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.75;color:#5a4141;margin:0 0 14px">Pendergrass, K. (2026). <em style="font-style:normal">Why is aluminium limited in food? The certification rationale</em>. Heavy Metal Certified, Institute of Contaminant Standards (ICS). https://heavymetalcertified.com/why-we-limit/aluminum</p>
       <p style="font-size:11.5px;line-height:1.55;color:#a9a1a1;max-width:84ch;margin:0">Prose under CC BY 4.0. The underlying evidence base is the independent Heavy Metal Index, cited one way; this page applies that evidence to the certification question.</p>

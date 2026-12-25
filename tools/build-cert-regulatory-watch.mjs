@@ -56,17 +56,17 @@ function card(event) {
     : "No same-basis numerical comparison is asserted for this event."
   const articles = (event.article_slugs || []).map((slug) => `<a href="/articles/${slug}">analysis</a>`).join(" &middot; ")
   return `<article id="${event.event_id}" data-event-id="${event.event_id}" style="border:1px solid #e8e1db;background:#fffdfb;padding:22px 24px;margin:0 0 18px">
-  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px"><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#fff;background:#9f2727;border-radius:3px;padding:6px 9px">${esc(label(event.status))}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#736b6b">${esc(label(impact.action.priority))} &middot; verified primary</span></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px"><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#fff;background:#480C24;border-radius:3px;padding:6px 9px">${esc(label(event.status))}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#736b6b">${esc(label(impact.action.priority))} &middot; verified primary</span></div>
   <h3 style="font-family:Lora,serif;font-size:22px;line-height:1.3;font-weight:400;color:#2b1f1f;margin:0 0 10px">${esc(event.title)}</h3>
   <p style="font-size:15px;line-height:1.72;color:#3f3a3a;margin:0 0 16px">${esc(event.summary)}</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;border-top:1px solid #f2ece7;padding-top:14px">
-    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727">Action / date</span><br>${esc(impact.action.label)}<br>${esc(dateLine(event))}</p>
-    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727">Metals and scope</span><br>${esc(event.analytes.join(", "))}; ${esc(event.product_scopes.join(", "))}</p>
-    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727">Who owns the action</span><br>${esc(impact.action.owner)}<br>${esc(event.jurisdictions.join(", "))}</p>
-    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727">HMTc comparison</span><br>${esc(relation)}</p>
+    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24">Action / date</span><br>${esc(impact.action.label)}<br>${esc(dateLine(event))}</p>
+    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24">Metals and scope</span><br>${esc(event.analytes.join(", "))}; ${esc(event.product_scopes.join(", "))}</p>
+    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24">Who owns the action</span><br>${esc(impact.action.owner)}<br>${esc(event.jurisdictions.join(", "))}</p>
+    <p style="font-size:13px;line-height:1.6;color:#5a4141;margin:0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24">HMTc comparison</span><br>${esc(relation)}</p>
   </div>
-  <p style="font-size:13px;line-height:1.65;color:#5a4141;margin:14px 0 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727">Program consequence</span><br>${esc(impact.rationale)} ${esc(impact.what_does_not_change)}</p>
-  <p style="font-size:12.5px;line-height:1.65;color:#736b6b;margin:14px 0 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727">Evidence last verified</span> ${esc(event.verification.verified_on)} &middot; ${sourceLinks(event)}${articles ? ` &middot; ${articles}` : ""}</p>
+  <p style="font-size:13px;line-height:1.65;color:#5a4141;margin:14px 0 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24">Program consequence</span><br>${esc(impact.rationale)} ${esc(impact.what_does_not_change)}</p>
+  <p style="font-size:12.5px;line-height:1.65;color:#736b6b;margin:14px 0 0"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24">Evidence last verified</span> ${esc(event.verification.verified_on)} &middot; ${sourceLinks(event)}${articles ? ` &middot; ${articles}` : ""}</p>
 </article>`
 }
 
@@ -113,7 +113,7 @@ connections:
 ---
 
 <div style="border:1px solid #f2dcda;background:#fdf4f3;padding:24px 26px;margin-bottom:44px">
-  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#9f2727;border-radius:3px;padding:7px 13px">THE ASSERTION</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Q2 2026 &middot; evidence verified ${snapshot.generated}</span></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#480C24;border-radius:3px;padding:7px 13px">THE ASSERTION</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Q2 2026 &middot; evidence verified ${snapshot.generated}</span></div>
   <p style="font-family:Lora,serif;font-size:24px;line-height:1.45;color:#2b1f1f;margin:0">This watch is useful when it identifies what changed, who owns the response, which date controls, and whether the legal ceiling is equal to or looser than the published HMTc standard.</p>
 </div>
 
