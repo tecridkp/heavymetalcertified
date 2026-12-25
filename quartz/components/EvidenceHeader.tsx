@@ -84,8 +84,8 @@ export default (() => {
             href="https://orcid.org/0000-0002-2348-7259"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="ORCID iD 0000-0002-2348-7259"
-            title="ORCID iD 0000-0002-2348-7259"
+            aria-label="Karen Pendergrass ORCID profile"
+            title="View ORCID profile"
           >
             <OrcidIdIcon />
           </a>

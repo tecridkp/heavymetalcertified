@@ -35,10 +35,10 @@ export default (() => {
         <a class="hmtc-brand" href={baseDir} aria-label={`${wordmark} home`}>
           <img
             class="hmtc-mark"
-            src={`${baseDir}/static/hmtc-mark-red.svg`}
+            src={`${baseDir}/static/heavy-metal-tested-certified-seal.png`}
             alt=""
             width="36"
-            height="42"
+            height="36"
           />
           <span class="hmtc-wordmark">{wordmark}</span>
         </a>

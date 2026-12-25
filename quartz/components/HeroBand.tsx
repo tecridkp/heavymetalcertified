@@ -239,8 +239,8 @@ export default (() => {
                               href={`https://orcid.org/${orcid}`}
                               target="_blank"
                               rel="noopener noreferrer"
-                              aria-label={`ORCID iD ${orcid}`}
-                              title={`ORCID iD ${orcid}`}
+                              aria-label="ORCID profile"
+                              title="View ORCID profile"
                             >
                               <OrcidIdIcon />
                             </a>

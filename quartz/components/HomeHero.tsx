@@ -31,7 +31,7 @@ export function HomeHero({ fm }: { fm: Record<string, any> }) {
       <div class="hmtc-home-hero-grid">
         <div class="hmtc-home-copy">
           <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px">
-            <img src="/static/hmtc-mark-white.svg" alt="Heavy Metal Tested & Certified unmodified trademark seal" width="54" height="63" style="display:block;width:54px;height:63px" />
+            <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:54px;height:auto" />
             <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#EAA221">Heavy Metal Tested &amp; Certified (HMTc)</span>
           </div>
           <h1 class="hmtc-home-title" style="color:#F1EBDF">A mark that says what it means<br /><span style="color:#EAA221">in less than a split second.</span></h1>

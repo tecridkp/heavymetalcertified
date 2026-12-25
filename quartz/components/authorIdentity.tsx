@@ -42,11 +42,10 @@ export function AuthorCard({ updated }: { updated?: string }) {
         <section class="hmtc-author-popover" aria-label="About the author">
           <div class="hmtc-author-popover-heading">
             <img src={KAREN.portrait} alt="" width="56" height="56" loading="lazy" />
-            <div><span class="hmtc-author-eyebrow">About the author</span><a class="hmtc-author-popover-name" href={KAREN.profile}>{KAREN.name}</a></div>
+            <div><span class="hmtc-author-eyebrow">About the author</span><span><a class="hmtc-author-popover-name" href={KAREN.profile}>{KAREN.name}</a><sup class="hmtc-author-popover-orcid-sup"><a class="hmtc-author-popover-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`${KAREN.name} ORCID profile`} title="View ORCID profile"><OrcidIcon /></a></sup></span></div>
           </div>
           <p id="hmtc-author-summary">{KAREN.bio}</p>
           <p class="hmtc-author-affiliations">Institute of Contaminant Standards · Paleo Foundation · Microbiome Medicine · WikiBiome</p>
-          <a class="hmtc-author-popover-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer"><OrcidIcon /> {KAREN.orcid}</a>
           <a class="hmtc-author-more" href={KAREN.profile}>View biography &amp; public works <span aria-hidden="true">→</span></a>
         </section>
       </div>
@@ -54,7 +53,7 @@ export function AuthorCard({ updated }: { updated?: string }) {
         <a class="hmtc-author-label" href={KAREN.profile}>Author</a>
         <div class="hmtc-author-byline">
           <a class="hmtc-author-name" href={KAREN.profile}>{KAREN.name}</a>
-          <a class="hmtc-author-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`ORCID iD ${KAREN.orcid}`} title={`ORCID iD ${KAREN.orcid}`}><OrcidIcon /></a>
+          <a class="hmtc-author-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`${KAREN.name} ORCID profile`} title="View ORCID profile"><OrcidIcon /></a>
         </div>
         {updated && <p class="hmtc-author-updated">Last updated: {updated}</p>}
       </div>
@@ -68,8 +67,7 @@ export function AuthorProfileHero() {
       <div class="hmtc-profile-portrait"><img src={KAREN.portrait} alt={KAREN.name} width="236" height="236" /><span>Researcher &amp; standards architect</span></div>
       <div class="hmtc-hb-left">
         <nav class="hmtc-hb-crumb" aria-label="Breadcrumb"><a href="/">HMTc</a><span>/</span><span>Author profile</span></nav>
-        <h1 class="hmtc-hb-title">{KAREN.name}</h1>
-        <a class="hmtc-profile-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer"><OrcidIcon /> ORCID {KAREN.orcid}</a>
+        <h1 class="hmtc-hb-title">{KAREN.name}<sup class="hmtc-profile-orcid-sup"><a class="hmtc-profile-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`${KAREN.name} ORCID profile`} title="View ORCID profile"><OrcidIcon /></a></sup></h1>
         <p class="hmtc-hb-dek">{KAREN.bio} Architect of the Heavy Metal Index evidence system.</p>
         <nav class="hmtc-document-actions" aria-label="Author profile"><a href="#public-works">Public works</a><a href="#work-history">Work history</a><a href={`https://www.wikibiome.com/researchers/${KAREN.orcid}`}>WikiBiome profile ↗</a></nav>
       </div>
