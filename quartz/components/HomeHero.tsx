@@ -41,7 +41,7 @@ export function HomeHero({ fm }: { fm: Record<string, any> }) {
               <label class="hmi-sr-only" for="site-search-input">Search standards, briefings and analytes</label>
               <div class="hmtc-search-field">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
-                <input id="site-search-input" name="q" type="search" placeholder="Search standards, briefings, analytes..." autocomplete="off" aria-describedby="site-search-status" aria-controls="site-search-results" />
+                <input id="site-search-input" name="q" type="search" placeholder="Search standards & briefings..." autocomplete="off" aria-describedby="site-search-status" aria-controls="site-search-results" />
                 <button type="submit">Search</button>
               </div>
             </form>
