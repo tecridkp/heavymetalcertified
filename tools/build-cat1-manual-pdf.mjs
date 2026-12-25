@@ -2,7 +2,7 @@
 // build-cat1-manual-pdf.mjs — render the consolidated Infant and Child Foods
 // (Category 1) HMTc PROGRAM MANUAL to a real paginated PDF, in the approved HMTc
 // scholarly design (Lora headings, IBM Plex Mono for measured values, burgundy
-// #9f2727), at content/static/manuals/HMTc-Infant-and-Child-Foods-Program-Manual-2026-v2.pdf.
+// #480C24), at content/static/manuals/HMTc-Infant-and-Child-Foods-Program-Manual-2026-v2.pdf.
 //
 // Manual v3, thin TOC (not the retired V1 Zenodo dump):
 //   Cover · Contents
@@ -50,7 +50,7 @@ const HOUSE_DOI = readExistingHouseDoi()
 const INK_TITLE = "#1e1418"
 const INK_BODY = "#241c20"
 const INK_SUB = "#2b1f24"
-const BURGUNDY = "#9f2727"
+const BURGUNDY = "#480C24"
 const MUTE = "#4a4246"
 const FAINT = "#8a8288"
 const ABSTRACT_BG = "#fdf4f3"

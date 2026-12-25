@@ -25,7 +25,7 @@ const DATA = JSON.parse(fs.readFileSync(path.join(REPO, "data/analytes/analytes.
 const OUT = path.join(REPO, "content/analytes")
 fs.mkdirSync(OUT, { recursive: true })
 
-const ACCENT = "#9f2727"
+const ACCENT = "#480C24"
 const LINK = "#1c43ad"
 
 // The HMTc analytes California has listed under Proposition 65 (see
@@ -155,7 +155,7 @@ function pageBody(a) {
   // gave the center column no top line to align with the left/right rail dividers.
   // The badge is a bordered block at the top of the column, so it lands on the
   // shared three-column line the way a section heading does on standards pages.
-  const header = `<section style="margin-bottom:40px"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#9f2727;border-radius:3px;padding:7px 13px">THE ANALYTE</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#b7aeae">${a.z} &middot; ${esc(a.sym)} &middot; ${esc(a.species)}</span></div><p style="font-size:17px;line-height:1.7;color:#3f3a3a;margin:0;max-width:80ch">${linkify(a.thesis)}</p></section>`
+  const header = `<section style="margin-bottom:40px"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#480C24;border-radius:3px;padding:7px 13px">THE ANALYTE</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;color:#b7aeae">${a.z} &middot; ${esc(a.sym)} &middot; ${esc(a.species)}</span></div><p style="font-size:17px;line-height:1.7;color:#3f3a3a;margin:0;max-width:80ch">${linkify(a.thesis)}</p></section>`
 
   // `why_limited_intro` overrides the food framing for an analyte the program
   // limits only in a non-food standard (antimony: baby wipes).
@@ -265,7 +265,7 @@ function indexPage() {
   const tblRows = DATA.analytes
     .map(
       (a) =>
-        `<tr><td style="background:#fdf4f3;white-space:nowrap"><a href="/analytes/${a.slug}" style="color:${LINK};text-decoration:none">${esc(a.name)}</a></td><td style="font-family:'IBM Plex Mono',monospace;color:#9f2727;border-left:1px solid #f4eee9">${esc(a.sym)}</td><td style="border-left:1px solid #f4eee9">${esc(a.species)}</td><td style="border-left:1px solid #f4eee9;white-space:nowrap">${esc(roleLabel(a.slug))}</td></tr>`,
+        `<tr><td style="background:#fdf4f3;white-space:nowrap"><a href="/analytes/${a.slug}" style="color:${LINK};text-decoration:none">${esc(a.name)}</a></td><td style="font-family:'IBM Plex Mono',monospace;color:#480C24;border-left:1px solid #f4eee9">${esc(a.sym)}</td><td style="border-left:1px solid #f4eee9">${esc(a.species)}</td><td style="border-left:1px solid #f4eee9;white-space:nowrap">${esc(roleLabel(a.slug))}</td></tr>`,
     )
     .join("")
 

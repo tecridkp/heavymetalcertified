@@ -127,7 +127,7 @@ function renderRefs(refs) {
         r.meta || domLink
           ? `<p style="font-size:13.5px;line-height:1.6;color:#736b6b;margin:6px 0 0">${r.meta || ""}${domLink}</p>`
           : ""
-      return `    <div style="display:grid;grid-template-columns:42px minmax(0,1fr) 128px;gap:16px;align-items:start;padding:14px 0;border-bottom:1px dotted #f2ece7"><span id="ref-${r.n}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9f2727;white-space:nowrap">[${r.n}]</span><div style="min-width:0">${titleEl}${cite}${meta}</div><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#a9a1a1;text-align:right;white-space:nowrap">${r.type || ""}</span></div>`
+      return `    <div style="display:grid;grid-template-columns:42px minmax(0,1fr) 128px;gap:16px;align-items:start;padding:14px 0;border-bottom:1px dotted #f2ece7"><span id="ref-${r.n}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#480C24;white-space:nowrap">[${r.n}]</span><div style="min-width:0">${titleEl}${cite}${meta}</div><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#a9a1a1;text-align:right;white-space:nowrap">${r.type || ""}</span></div>`
     })
     .join("\n")
   const verified = refs.filter((r) => r.doi).length
@@ -147,7 +147,7 @@ ${rows}
 function renderClaim(claim, date) {
   const kicker = `Research analysis &middot; Heavy Metal Certified${date ? " &middot; " + date : ""}`
   return `<div style="border:1px solid #f2dcda;background:#fdf4f3;padding:24px 26px;margin-bottom:52px">
-  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#9f2727;border-radius:3px;padding:7px 13px">THE CLAIM</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">${kicker}</span></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#480C24;border-radius:3px;padding:7px 13px">THE CLAIM</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">${kicker}</span></div>
   <p style="font-family:Lora,serif;font-size:24px;line-height:1.45;color:#2b1f1f;margin:0">${claim}</p>
 </div>`
 }
@@ -162,7 +162,7 @@ function renderCite(title, year, url) {
   return `## Cite this analysis
 
   <div style="border:1px solid #e8e1db;background:#fffdfb">
-    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Reuse this analysis</div>
+    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Reuse this analysis</div>
     <div style="padding:14px 15px">
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.75;color:#5a4141;margin:0 0 14px">Pendergrass, K. (${year}). <em style="font-style:normal">${title}</em>. Heavy Metal Certified, Institute of Contaminant Standards (ICS). ${url}</p>
       <p style="font-size:11.5px;line-height:1.55;color:#a9a1a1;max-width:84ch;margin:0">Prose under CC BY 4.0. The underlying evidence base is the independent Heavy Metal Index, cited one way; this analysis applies that evidence to the certification question.</p>
@@ -272,10 +272,10 @@ function metalChips(metals) {
 function card(slug, title, description, metals) {
   return `    <a href="/articles/${slug}" style="display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:22px;align-items:start;padding:22px 0;border-bottom:1px solid #f2ece7;text-decoration:none">
       <span style="min-width:0">
-        <span style="display:block;font-family:Lora,serif;font-size:20px;line-height:1.3;color:#9f2727">${title}</span>
+        <span style="display:block;font-family:Lora,serif;font-size:20px;line-height:1.3;color:#480C24">${title}</span>
         <span style="display:block;font-size:14px;line-height:1.6;color:#3f3a3a;max-width:66ch;margin-top:7px">${description}</span>
       </span>
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9f2727;text-align:right">${metalChips(metals)}</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24;text-align:right">${metalChips(metals)}</span>
     </a>`
 }
 function writeIndex(built) {

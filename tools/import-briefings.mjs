@@ -172,7 +172,7 @@ function renderRefs(refs) {
       const noRecNote = noRecord
         ? `<p style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#c3b9b9;margin:6px 0 0">No source record &mdash; ${noRecReason}</p>`
         : ""
-      return `    <div style="display:grid;grid-template-columns:42px minmax(0,1fr) 128px;gap:16px;align-items:start;padding:14px 0;border-bottom:1px dotted #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9f2727;white-space:nowrap">[${r.n}]</span><div style="min-width:0">${titleEl}${meta}${noRecNote}</div><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#a9a1a1;text-align:right;white-space:nowrap">${r.type || ""}</span></div>`
+      return `    <div style="display:grid;grid-template-columns:42px minmax(0,1fr) 128px;gap:16px;align-items:start;padding:14px 0;border-bottom:1px dotted #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#480C24;white-space:nowrap">[${r.n}]</span><div style="min-width:0">${titleEl}${meta}${noRecNote}</div><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#a9a1a1;text-align:right;white-space:nowrap">${r.type || ""}</span></div>`
     })
     .join("\n")
   return `  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">Works cited in this briefing&rsquo;s text, in first-appearance order. This is not the full evidence base for the underlying standard; it is only what the prose above draws on. Every range in the briefing is a model built on one of these published anchors. Where a work carries a DOI or a public URL, its title and domain link to it; primary legal documents and published standards are named but not linked to a corpus record.</p>
@@ -197,7 +197,7 @@ function plain(s) {
 // `minmax(0,1fr) auto` let a long value (the subtitle) grow unbounded and
 // collapse the label to zero width, so "Subtitle" slid under its own value.
 function recordRow(label, value) {
-  return `    <div style="display:grid;grid-template-columns:minmax(96px,max-content) minmax(0,1fr);gap:24px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">${label}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.5;color:#9f2727;text-align:right">${value}</span></div>`
+  return `    <div style="display:grid;grid-template-columns:minmax(96px,max-content) minmax(0,1fr);gap:24px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">${label}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.5;color:#480C24;text-align:right">${value}</span></div>`
 }
 
 // The design's "THE CLAIM" lead callout — a red pill + kicker + the briefing's
@@ -205,7 +205,7 @@ function recordRow(label, value) {
 function renderClaim(text, seriesName, date) {
   const kicker = `Technical report &middot; ${seriesName}${date ? " &middot; " + date : ""}`
   return `<div style="border:1px solid #f2dcda;background:#fdf4f3;padding:24px 26px;margin-bottom:52px">
-  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#9f2727;border-radius:3px;padding:7px 13px">THE CLAIM</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">${kicker}</span></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#fff;background:#480C24;border-radius:3px;padding:7px 13px">THE CLAIM</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">${kicker}</span></div>
   <p style="font-family:Lora,serif;font-size:24px;line-height:1.45;color:#2b1f1f;margin:0">${text}</p>
 </div>`
 }
@@ -302,7 +302,7 @@ for (const file of fs.readdirSync(SRC).filter((f) => f.endsWith(".md"))) {
     recordRow("Language", "en"),
     recordRow("DOI", "not yet assigned"),
   ].filter(Boolean).join("\n")
-  const licenseRowLast = `    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">License</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#9f2727;text-align:right">© All rights reserved</span></div>`
+  const licenseRowLast = `    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">License</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#480C24;text-align:right">© All rights reserved</span></div>`
 
   const citeStr =`Pendergrass, K. (${year}). <em style="font-style:normal">${title}${subtitle ? ": " + subtitleHtml : ""}</em> (${seriesName}). Institute of Contaminant Standards (ICS).`
 
@@ -331,7 +331,7 @@ ${licenseRowLast}
 ## Cite this briefing
 
   <div style="border:1px solid #e8e1db;background:#fffdfb">
-    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#9f2727">Reuse this briefing</div>
+    <div style="padding:11px 15px;border-bottom:1px solid #e8e1db;background:#fdf4f3;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#480C24">Reuse this briefing</div>
     <div style="padding:14px 15px">
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.75;color:#5a4141;margin:0 0 14px">${citeStr}</p>
       <p style="font-size:11.5px;line-height:1.55;color:#a9a1a1;max-width:84ch;margin:0">© 2026 Institute of Contaminant Standards / Heavy Metal Certified. All rights reserved.</p>

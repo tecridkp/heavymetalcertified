@@ -34,7 +34,7 @@ export function HomeHero({ fm }: { fm: Record<string, any> }) {
             <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:54px;height:auto" />
             <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#EAA221">Heavy Metal Tested &amp; Certified (HMTc)</span>
           </div>
-          <h1 class="hmtc-home-title" style="color:#F1EBDF">A mark that says what it means<br /><span style="color:#EAA221">in less than a split second.</span></h1>
+          <h1 class="hmtc-home-title" style="color:#F1EBDF">A mark that says what it means{" "}<br class="hmtc-home-title-break" /><span style="color:#EAA221">in less than a split second.</span></h1>
           <p class="hmtc-home-dek" style="color:#F1EBDF">Buyers should never have to guess what &ldquo;clean&rdquo; means or email you to ask if a batch was heavy metal tested. Heavy Metal Tested &amp; Certified puts third-party heavy metal testing, publicly available numeric standards, and checkable lot-level lab proof right on the pack, cutting consumer friction and building instant trust.</p>
           <div id="site-search" class="hmtc-hero-search">
             <form class="hmtc-search-form" role="search" aria-label="Search the site" action="/" method="get">

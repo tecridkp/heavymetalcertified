@@ -32,7 +32,7 @@ const REGDIR = path.join(REPO, "content/regulations")
 const OCC = loadOccurrenceEvidence(path.join(REPO, "data/standards"))
 const TOX = loadToxAnchors(path.join(REPO, "data/standards"))
 
-const ACCENT = "#9f2727", LINK = "#1c43ad"
+const ACCENT = "#480C24", LINK = "#1c43ad"
 const PANEL = META.panel
 
 // Full analyte label bank (superset; only PANEL entries render).

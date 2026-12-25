@@ -41,20 +41,20 @@ try {
 const printCss = `
 @page { size: A4; margin: 18mm 15mm 19mm; }
 * { box-sizing:border-box; } body { margin:0; color:#292222; font:10pt/1.55 Arial,sans-serif; }
-.pdf-header { border-bottom:1px solid #9f2727; padding-bottom:14pt; margin-bottom:20pt; }
-.pdf-header .label { color:#9f2727; font:8pt/1.5 monospace; letter-spacing:.06em; text-transform:uppercase; }
-h1 { color:#9f2727; font:24pt/1.15 Georgia,serif; margin:10pt 0; } .pdf-byline,.pdf-canonical { font-size:8pt; margin:5pt 0; overflow-wrap:anywhere; }
-h2 { font:18pt/1.25 Georgia,serif !important; color:#9f2727 !important; margin:20pt 0 10pt !important; break-after:avoid; }
+.pdf-header { border-bottom:1px solid #480C24; padding-bottom:14pt; margin-bottom:20pt; }
+.pdf-header .label { color:#480C24; font:8pt/1.5 monospace; letter-spacing:.06em; text-transform:uppercase; }
+h1 { color:#480C24; font:24pt/1.15 Georgia,serif; margin:10pt 0; } .pdf-byline,.pdf-canonical { font-size:8pt; margin:5pt 0; overflow-wrap:anywhere; }
+h2 { font:18pt/1.25 Georgia,serif !important; color:#480C24 !important; margin:20pt 0 10pt !important; break-after:avoid; }
 h3 { font:13pt/1.35 Georgia,serif !important; margin:14pt 0 8pt !important; break-after:avoid; }
 p, li { font-size:10pt !important; line-height:1.55 !important; orphans:3; widows:3; } p { margin:0 0 9pt; }
-a { color:#9f2727; overflow-wrap:anywhere; } a[role=anchor] { display:none; }
+a { color:#480C24; overflow-wrap:anywhere; } a[role=anchor] { display:none; }
 section { margin-bottom:16pt !important; } div { max-width:100% !important; }
 [style*="overflow"] { overflow:visible !important; } table { width:100% !important; min-width:0 !important; border-collapse:collapse; table-layout:auto; margin:10pt 0; font-size:8pt !important; }
 thead { display:table-header-group; } tfoot { display:table-footer-group; } tr { break-inside:avoid; }
 th,td { padding:5pt 4pt !important; white-space:normal !important; overflow-wrap:break-word; font-size:8pt !important; line-height:1.4 !important; border:1px solid #e8e1db; }
 .pdf-wide-table th:first-child,.pdf-wide-table td:first-child { width:20%; }
 .pdf-wide-table th:last-child,.pdf-wide-table td:last-child { width:14%; }
-th { background:#9f2727 !important; color:#fff !important; font-weight:400; }
+th { background:#480C24 !important; color:#fff !important; font-weight:400; }
 img,svg { max-width:100%; height:auto; } pre { white-space:pre-wrap; overflow-wrap:anywhere; } button,nav { display:none; }
 .pdf-body details > summary { display:list-item; } .pdf-body details > * { content-visibility:visible; }
 .pdf-body [style*="grid-template-columns"] { gap:10pt !important; }

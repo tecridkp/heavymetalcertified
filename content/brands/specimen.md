@@ -35,11 +35,11 @@ rail_box:
     <div style="background:#fffdfb;display:flex;flex-direction:column">
       <div style="width:100%;aspect-ratio:4/3;background:#faf7f4;border-bottom:1px solid #e8e1db;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9">Product photograph</div>
       <div style="padding:19px 20px 20px;display:flex;flex-direction:column;flex:1">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:9px">Stage 1 &middot; 0&ndash;6 months</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:9px">Stage 1 &middot; 0&ndash;6 months</div>
         <div style="font-family:Lora,serif;font-weight:400;font-size:21px;line-height:1.3;color:#2b1f1f;margin-bottom:10px">Infant Formula, Powder</div>
         <p style="font-size:13.5px;line-height:1.65;color:#3f3a3a;margin:0 0 16px;flex:1">Cow-milk based, non-soy. Certified against Part 3.1 in powder as placed on market, with the prepared-for-feeding equivalent shown on the standard.</p>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#9f2727;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span>
           <a href="/standards" style="font-size:12.5px;color:#1c43ad">Part 3.1</a>
         </div>
       </div>
@@ -47,11 +47,11 @@ rail_box:
     <div style="background:#fffdfb;display:flex;flex-direction:column">
       <div style="width:100%;aspect-ratio:4/3;background:#faf7f4;border-bottom:1px solid #e8e1db;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9">Product photograph</div>
       <div style="padding:19px 20px 20px;display:flex;flex-direction:column;flex:1">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:9px">Stage 2 &middot; 6&ndash;12 months</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:9px">Stage 2 &middot; 6&ndash;12 months</div>
         <div style="font-family:Lora,serif;font-weight:400;font-size:21px;line-height:1.3;color:#2b1f1f;margin-bottom:10px">Follow-on Formula, Powder</div>
         <p style="font-size:13.5px;line-height:1.65;color:#3f3a3a;margin:0 0 16px;flex:1">The same subcategory standard and the same ten-analyte panel. A separate certificate because it is a separate product, not a variant of the one above.</p>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#9f2727;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span>
           <a href="/standards" style="font-size:12.5px;color:#1c43ad">Part 3.1</a>
         </div>
       </div>
@@ -59,11 +59,11 @@ rail_box:
     <div style="background:#fffdfb;display:flex;flex-direction:column">
       <div style="width:100%;aspect-ratio:4/3;background:#faf7f4;border-bottom:1px solid #e8e1db;display:grid;place-items:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#c3b9b9">Product photograph</div>
       <div style="padding:19px 20px 20px;display:flex;flex-direction:column;flex:1">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:9px">First foods</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:9px">First foods</div>
         <div style="font-family:Lora,serif;font-weight:400;font-size:21px;line-height:1.3;color:#2b1f1f;margin-bottom:10px">Oat Baby Cereal, Dry</div>
         <p style="font-size:13.5px;line-height:1.65;color:#3f3a3a;margin:0 0 16px;flex:1">Certified against the non-rice cereal standard, in dry as sold. A second standard because it is a different subcategory with a different pathway.</p>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#9f2727;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span>
           <a href="/standards" style="font-size:12.5px;color:#1c43ad">Part 3.6</a>
         </div>
       </div>
@@ -73,22 +73,22 @@ rail_box:
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:28px;padding:26px 24px;background:#faf7f4;border:1px solid #e8e1db;margin-bottom:48px">
   <div>
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#9f2727;font-variant-numeric:tabular-nums;margin-bottom:10px">10</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#480C24;font-variant-numeric:tabular-nums;margin-bottom:10px">10</div>
     <div style="font-size:13.5px;line-height:1.55;color:#3f3a3a;font-weight:500;margin-bottom:4px">Analytes per lot</div>
     <div style="font-size:12px;line-height:1.55;color:#736b6b">Eight priority metals plus speciated arsenic and mercury.</div>
   </div>
   <div>
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#9f2727;font-variant-numeric:tabular-nums;margin-bottom:10px">14</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#480C24;font-variant-numeric:tabular-nums;margin-bottom:10px">14</div>
     <div style="font-size:13.5px;line-height:1.55;color:#3f3a3a;font-weight:500;margin-bottom:4px">Lots tested to date</div>
     <div style="font-size:12px;line-height:1.55;color:#736b6b">Every production lot since certification, not a sample.</div>
   </div>
   <div>
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#9f2727;font-variant-numeric:tabular-nums;margin-bottom:10px">14</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#480C24;font-variant-numeric:tabular-nums;margin-bottom:10px">14</div>
     <div style="font-size:13.5px;line-height:1.55;color:#3f3a3a;font-weight:500;margin-bottom:4px">Consecutive conformant lots</div>
     <div style="font-size:12px;line-height:1.55;color:#736b6b">No withdrawal, no gap in the record.</div>
   </div>
   <div>
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#9f2727;font-variant-numeric:tabular-nums;margin-bottom:10px">2</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:1;color:#480C24;font-variant-numeric:tabular-nums;margin-bottom:10px">2</div>
     <div style="font-size:13.5px;line-height:1.55;color:#3f3a3a;font-weight:500;margin-bottom:4px">Standards held</div>
     <div style="font-size:12px;line-height:1.55;color:#736b6b">Part 3.1 and Part 3.6, each in its own native basis.</div>
   </div>
@@ -99,7 +99,7 @@ rail_box:
   <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">One certificate per product per standard. A product sold in two forms holds two certificates, because the standard and the basis differ by form.</p>
   <div style="overflow-x:auto">
   <table style="width:100%;font-size:13.5px;border:1px solid #e8e1db;min-width:46rem;border-collapse:collapse">
-    <thead><tr style="background:#9f2727;color:#fff">
+    <thead><tr style="background:#480C24;color:#fff">
       <th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Product</th>
       <th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Standard</th>
       <th style="text-align:left;padding:11px 15px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase">Basis</th>
@@ -111,28 +111,28 @@ rail_box:
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;color:#2b1f1f">Stage 1 Infant Formula, Powder</td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;color:#736b6b"><a href="/standards" style="color:#1c43ad">Part 3.1: powder, non-soy</a></td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3f3a3a">powder as placed on market</td>
-        <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#9f2727;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span></td>
+        <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span></td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3f3a3a">2027-05-18</td>
       </tr>
       <tr>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;color:#2b1f1f">Stage 2 Follow-on Formula, Powder</td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;color:#736b6b"><a href="/standards" style="color:#1c43ad">Part 3.1: powder, non-soy</a></td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3f3a3a">powder as placed on market</td>
-        <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#9f2727;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span></td>
+        <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span></td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3f3a3a">2027-05-18</td>
       </tr>
       <tr>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;color:#2b1f1f">Oat Baby Cereal, Dry</td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;color:#736b6b"><a href="/standards" style="color:#1c43ad">Part 3.6: dry, non-rice</a></td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3f3a3a">dry as sold</td>
-        <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#9f2727;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span></td>
+        <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7"><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;padding:3px 8px;white-space:nowrap;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda">Compliant</span></td>
         <td style="padding:13px 15px;vertical-align:top;border-bottom:1px solid #f2ece7;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#3f3a3a">2027-01-30</td>
       </tr>
     </tbody>
   </table>
   </div>
   <p style="font-size:11.5px;line-height:1.55;color:#a9a1a1;margin:14px 0 0">Specimen rows. Status B is a transitional variance on a Tier&nbsp;2 metal, disclosed rather than hidden: a real, tracked program state with a defined end date and mandatory corrective action, not a failure. During it the Certification Mark is withheld until the product returns to full compliance.</p>
-  <div style="border-left:3px solid #9f2727;background:#fdf4f3;padding:16px 20px;margin-top:16px">
+  <div style="border-left:3px solid #480C24;background:#fdf4f3;padding:16px 20px;margin-top:16px">
     <p style="font-size:14px;line-height:1.72;color:#5a4141;margin:0;max-width:78ch">Each product above was tested at or below every value in the standard named beside it, in that product&rsquo;s native basis, on the ten-analyte panel, by an accredited laboratory. The mark does not certify that a product is safe and does not extend to products not listed. <a href="/mark" style="color:#1c43ad">Full scope of the mark &rarr;</a></p>
   </div>
 </section>
@@ -142,22 +142,22 @@ rail_box:
   <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">Everything a buyer&rsquo;s compliance review or a reporter&rsquo;s fact-check needs, without an email to either party.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1px;background:#e8e1db;border:1px solid #e8e1db;margin-bottom:16px">
     <a href="/static/heavy-metal-tested-certified-seal.png" download="heavy-metal-tested-certified-seal.png" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Artwork</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:8px">Artwork</div>
       <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Mark artwork, black and white</div>
       <div style="font-size:12px;line-height:1.55;color:#736b6b">High-resolution PNG for print and screen.</div>
     </a>
     <a href="/static/heavy-metal-tested-certified-seal.png" download="heavy-metal-tested-certified-seal.png" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Artwork</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:8px">Artwork</div>
       <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Mark artwork, black and white</div>
       <div style="font-size:12px;line-height:1.55;color:#736b6b">High-resolution PNG for print and screen.</div>
     </a>
     <a href="/mark" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Reference</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:8px">Reference</div>
       <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Scope statement</div>
       <div style="font-size:12px;line-height:1.55;color:#736b6b">The verbatim line that must accompany the mark.</div>
     </a>
     <a href="/standards" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Reference</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:8px">Reference</div>
       <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">The standards behind the mark</div>
       <div style="font-size:12px;line-height:1.55;color:#736b6b">Part 3.1 and Part 3.6, with full derivations.</div>
     </a>

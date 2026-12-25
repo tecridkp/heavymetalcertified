@@ -8,7 +8,7 @@
 // are the cert brand system, not Examine's purple.
 //
 // Canon-clean: NO BOLD anywhere — emphasis is Lora (serif titles) + IBM Plex Mono
-// (mono kickers/labels) + colour, never font-weight. #9f2727 accent (kicker, marker,
+// (mono kickers/labels) + colour, never font-weight. #480C24 accent (kicker, marker,
 // close-hover), #6f2139 filled-action hover, #1c43ad outbound link, warm near-white
 // ground (#fffdfb), #e8e1db borders, #fdf4f3 header tint.
 //
@@ -111,7 +111,7 @@
 }
 .hmtc-cite-panel-close:hover,
 .hmtc-cite-panel-close:focus-visible {
-  color: #9f2727;
+  color: #480C24;
 }
 
 // Body — the honest document record: kicker · title · meta+blurb · type · actions.
@@ -126,7 +126,7 @@
   font-size: 10px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #9f2727;
+  color: #480C24;
   margin: 0 0 12px;
 }
 .hmtc-cite-panel-title {
@@ -171,7 +171,7 @@
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #9f2727;
+  color: #480C24;
   border: 1px solid #f2dcda;
   background: #fdf4f3;
   border-radius: 2px;
@@ -218,7 +218,7 @@
   gap: 10px;
   align-items: center;
 }
-// Filled primary action — route to the source record. #9f2727 → #6f2139 hover,
+// Filled primary action — route to the source record. #480C24 → #6f2139 hover,
 // white mono label. Two-class scope + explicit resets so no global `a` rule wins.
 .hmtc-cite-panel-body .hmtc-cite-panel-go {
   display: inline-block;
@@ -227,9 +227,9 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #ffffff;
-  background: #9f2727;
+  background: #480C24;
   padding: 9px 15px;
-  border: 1px solid #9f2727;
+  border: 1px solid #480C24;
   border-radius: 3px;
   text-decoration: none;
   transition:
@@ -252,7 +252,7 @@
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #9f2727;
+  color: #480C24;
   background: none;
   padding: 9px 15px;
   border: 1px solid #e8e1db;
@@ -265,10 +265,10 @@
 .hmtc-cite-panel-body .hmtc-cite-panel-alt:hover,
 .hmtc-cite-panel-body .hmtc-cite-panel-alt:focus-visible {
   background: #fdf4f3;
-  border-color: #9f2727;
-  color: #9f2727;
+  border-color: #480C24;
+  color: #480C24;
 }
-// Outlined secondary action — copy the citation. #9f2727 on a hairline, tint on hover.
+// Outlined secondary action — copy the citation. #480C24 on a hairline, tint on hover.
 .hmtc-cite-panel-copy {
   appearance: none;
   cursor: pointer;
@@ -276,7 +276,7 @@
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #9f2727;
+  color: #480C24;
   background: none;
   padding: 9px 15px;
   border: 1px solid #e8e1db;
@@ -288,7 +288,7 @@
 .hmtc-cite-panel-copy:hover,
 .hmtc-cite-panel-copy:focus-visible {
   background: #fdf4f3;
-  border-color: #9f2727;
+  border-color: #480C24;
 }
 
 // The wired inline citation reads as interactive at every width.

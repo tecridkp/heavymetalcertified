@@ -5,7 +5,7 @@
 // sibling of the Heavy Metal Index synthesis-PDF generator: SAME layout,
 // DIFFERENT entity posting (Heavy Metal Certified / Institute of Contaminant Standards (ICS),
 // operated by the Institute of Contaminant Standards) and DIFFERENT on-brand
-// accent — the HMTc red (#9f2727, the v3 design accent) shows on the eyebrow,
+// accent — the HMTc red (#480C24, the v3 design accent) shows on the eyebrow,
 // title, section headings and the rule, where the Index build is monochrome.
 //
 // Pure-JS (pdfkit) — no headless browser — so it's deterministic, fast and
@@ -22,7 +22,7 @@ const JOBS = [
 ]
 
 // Brand tokens — the cert-side rebrand of the Index generator.
-const RED = "#9f2727" // HMTc red (quartz.config secondary); the accent that must show
+const RED = "#480C24" // HMTc red (quartz.config secondary); the accent that must show
 const INK = "#1a1d24" // body ink
 const MUTE = "#555555"
 const FAINT = "#777777"

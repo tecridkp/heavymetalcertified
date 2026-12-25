@@ -2,7 +2,7 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import style from "./styles/footer.scss"
 
 // The v3 footer (Heavy Metal Certified v3.dc.html 2573–2597): a 1.5fr brand
-// column + four link columns on a deep-red (#7f1f1f) ground, closed by a
+// column + four link columns on a deep-red (#480C24) ground, closed by a
 // two-line legal bar. Column labels follow the design; every href resolves to a
 // page that exists in this repo (or a one-way external), so nothing 404s.
 const footerSections = [

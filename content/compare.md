@@ -109,8 +109,8 @@ The big four are settled ground. What separates a four-metal mark from an eight-
 - Tin: not covered by the conventional four-metal marks. Codex (CXS 193) and the ANZ Food Standards Code limit tin as a packaging-integrity sentinel; HMTc carries it for the same reason.
 - Aluminium: the universal gap. No food or supplement certification sets an aluminium action level, and even ICH Q3D, 24 elements, the broadest elemental-impurity standard for pharmaceuticals, deliberately excludes it. HMTc is the only certification in this comparison that publishes an aluminium limit.
 
-<div style="border-left:3px solid #9f2727;background:#fdf4f3;padding:18px 22px;margin:26px 0">
-  <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:9px">What &ldquo;most comprehensive&rdquo; means here</div>
+<div style="border-left:3px solid #480C24;background:#fdf4f3;padding:18px 22px;margin:26px 0">
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#480C24;margin-bottom:9px">What &ldquo;most comprehensive&rdquo; means here</div>
   <p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">It is a coverage claim: HMTc publishes a limit for more metals than any other third-party certification, and is currently the only one covering all eight. It is not a claim that HMTc sits below every government on every metal. Each limit defaults to the strictest existing maximum any credible government regulator sets for that product to analyte pair, in the product&rsquo;s native basis: sometimes tighter than a government limit for the four Tier-1 toxics and the metals no government regulates, never looser.</p>
 </div>
 

@@ -134,7 +134,7 @@ body[data-slug^="manuals/"] .wiki-content .hmtc-section > .hmtc-h2:first-child {
 .hmtc-principle-card .hmtc-principle-n {
   font-family: "IBM Plex Mono", monospace;
   font-size: 11px;
-  color: #9f2727;
+  color: #480C24;
 }
 .hmtc-principle-card p {
   font-size: 14px;
@@ -217,7 +217,7 @@ body[data-slug^="manuals/"] .wiki-content .hmtc-section > .hmtc-h2:first-child {
 
 // ---- Hero CTA hover (v3 style-hover) ----
 a.hmtc-hero-btn { transition: background 0.12s ease; }
-a.hmtc-hero-btn--solid:hover { background: #fbeceb !important; color: #7f1f1f; text-decoration: none; }
+a.hmtc-hero-btn--solid:hover { background: #fbeceb !important; color: #480C24; text-decoration: none; }
 a.hmtc-hero-btn:not(.hmtc-hero-btn--solid):hover { background: rgba(255, 255, 255, 0.14); text-decoration: none; color: #fff; }
 
 // ---- Narrow-viewport collapses for the home grids (< 1150px) ----
@@ -286,7 +286,7 @@ header.hmi-topnav-shell {
   transition: box-shadow 0.25s ease;
 }
 body.scrolled header.hmi-topnav-shell {
-  box-shadow: 0 1px 0 rgba(159, 39, 39, 0.06), 0 6px 16px rgba(26, 29, 36, 0.08);
+  box-shadow: 0 1px 0 rgba(72, 12, 36, 0.06), 0 6px 16px rgba(26, 29, 36, 0.08);
 }
 header.hmi-topnav-shell::after {
   // v3's 2px progress rule under the header
@@ -364,8 +364,8 @@ header.hmi-topnav-shell::after {
 .hmtc-nav .hmi-nav-top:hover,
 .hmtc-nav .hmi-nav-item:hover .hmi-nav-top,
 .hmtc-nav .hmi-nav-top.active {
-  color: #9f2727;
-  border-bottom-color: #9f2727;
+  color: #480C24;
+  border-bottom-color: #480C24;
 }
 // No chevron — the 2px underline is the whole affordance (v3).
 .hmtc-nav .hmi-nav-toggle { display: none; }
@@ -399,18 +399,18 @@ header.hmi-topnav-shell::after {
 .hmtc-search-label { font-size: 12.5px; color: #a9a1a1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .hmtc-search-kbd { margin-left: auto; font-family: "IBM Plex Mono", monospace; font-size: 10px; color: #b7aeae; border: 1px solid #ebe4de; border-radius: 2px; padding: 1px 4px; }
 .hmtc-login { font-size: 12.5px; color: #736b6b; flex: 0 0 auto; white-space: nowrap; text-decoration: none; background: none !important; }
-.hmtc-login:hover { color: #9f2727; }
+.hmtc-login:hover { color: #480C24; }
 .hmtc-apply {
   font-size: 12.5px;
   color: #fff !important;
-  background: #9f2727 !important;
+  background: #480C24 !important;
   border-radius: 3px;
   padding: 8px 15px;
   flex: 0 0 auto;
   white-space: nowrap;
   text-decoration: none;
 }
-.hmtc-apply:hover { background: #7f1f1f !important; }
+.hmtc-apply:hover { background: #340819 !important; }
 
 @media (min-width: 1200px) {
   .hmtc-burger { display: none; }
@@ -484,7 +484,7 @@ header.hmi-topnav-shell::after {
   &--ecosystem { grid-template-columns: minmax(0, 1fr); }
 }
 .hmtc-nav .hmi-nav-lead { border-right: 1px solid #efe9e3; padding-right: 40px; }
-.hmtc-nav .hmi-nav-title { font-family: Lora, serif; font-size: 20px; color: #9f2727; margin-bottom: 10px; }
+.hmtc-nav .hmi-nav-title { font-family: Lora, serif; font-size: 20px; color: #480C24; margin-bottom: 10px; }
 .hmtc-nav .hmi-nav-blurb { margin: 0 0 16px; font-size: 13px; line-height: 1.65; color: #736b6b; }
 // Curated panels contain at most three groups. Keep one readable row, with
 // the independent panel scroll limit as a backstop on short viewports.
@@ -520,7 +520,7 @@ header.hmi-topnav-shell::after {
   border-bottom: 1px dotted #f2ece7;
   background: none !important;
 }
-.hmtc-nav .hmi-nav-col li a:hover { color: #9f2727; }
+.hmtc-nav .hmi-nav-col li a:hover { color: #480C24; }
 .hmtc-nav .hmi-nav-count { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; color: #b7aeae; flex: 0 0 auto; }
 .hmtc-nav .hmi-nav-all {
   display: inline-block;
@@ -529,7 +529,7 @@ header.hmi-topnav-shell::after {
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #9f2727;
+  color: #480C24;
   text-decoration: none;
   background: none !important;
 }
@@ -566,7 +566,7 @@ header.hmi-topnav-shell::after {
 //  v3 INTERIOR HERO BAND (Heavy Metal Certified v3.dc.html 331–367)
 // ============================================================
 .hmtc-heroband-shell { width: 100%; }
-.hmtc-heroband { background: #9f2727; color: #fff; width: 100%; }
+.hmtc-heroband { background: #480C24; color: #fff; width: 100%; }
 .hmtc-heroband-inner {
   max-width: 1760px;
   margin: 0 auto;
@@ -725,7 +725,7 @@ header.hmi-topnav-shell::after {
 // ============================================================
 //  v3 FOOTER (Heavy Metal Certified v3.dc.html 2573–2597)
 // ============================================================
-footer.site-footer { background: var(--burg-dark, #7f1f1f) !important; color: rgba(255, 255, 255, 0.76); margin-top: 0; }
+footer.site-footer { background: var(--burg-dark, #480C24) !important; color: rgba(255, 255, 255, 0.76); margin-top: 0; }
 footer.site-footer .site-footer-inner {
   max-width: 1900px;
   margin: 0 auto;
@@ -811,14 +811,14 @@ footer.site-footer .site-footer-bottom p {
 .hmtc-faq > summary::-webkit-details-marker { display: none; }
 .hmtc-faq > summary::marker { content: ""; }
 .hmtc-faq > summary:hover { opacity: 0.72; }
-.hmtc-faq-sign { font-family: "IBM Plex Mono", monospace; font-size: 15px; line-height: 1.35; color: #9f2727; flex: 0 0 14px; }
+.hmtc-faq-sign { font-family: "IBM Plex Mono", monospace; font-size: 15px; line-height: 1.35; color: #480C24; flex: 0 0 14px; }
 .hmtc-faq-sign::before { content: "+"; }
 .hmtc-faq[open] .hmtc-faq-sign::before { content: "\2212"; }
-.hmtc-faq-q { font-family: Lora, serif !important; font-weight: 400 !important; font-size: 20px; line-height: 1.35; color: #9f2727; flex: 1; }
+.hmtc-faq-q { font-family: Lora, serif !important; font-weight: 400 !important; font-size: 20px; line-height: 1.35; color: #480C24; flex: 1; }
 .hmtc-faq-a { padding: 2px 0 22px 30px; }
 .hmtc-faq-a p { font-size: 15.5px; line-height: 1.75; color: #3f3a3f; margin: 0; max-width: 70ch; }
 .wiki-content .hmtc-faq-a p a { color: #1c43ad; }
-.wiki-content .hmtc-faq-link { display: inline-block; font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #9f2727; margin-top: 13px; text-decoration: none; }
+.wiki-content .hmtc-faq-link { display: inline-block; font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #480C24; margin-top: 13px; text-decoration: none; }
 .wiki-content .hmtc-faq-link:hover { text-decoration: underline; }
 .hmtc-faq-end { border-top: 1px solid #e8e1db; }
 
@@ -866,10 +866,10 @@ aside.snav { position: sticky; top: 92px; padding: 34px 28px 48px; }
   color: #3f3a3a;
   background: none !important;
 }
-.hmtc-rail:hover { color: #9f2727; }
-.hmtc-rail.active { border-left-color: #9f2727; color: #9f2727; }
+.hmtc-rail:hover { color: #480C24; }
+.hmtc-rail.active { border-left-color: #480C24; color: #480C24; }
 .hmtc-rail-num { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; letter-spacing: 0.04em; color: #c3b9b9; flex: 0 0 auto; }
-.hmtc-rail.active .hmtc-rail-num { color: #9f2727; }
+.hmtc-rail.active .hmtc-rail-num { color: #480C24; }
 .hmtc-rail-label { flex: 1; }
 
 // ============================================================
@@ -904,18 +904,18 @@ aside.rail { position: sticky; top: 92px; padding: 38px 28px 48px; display: bloc
 .hmtc-conn-link { font-size: 13.5px; color: #1c43ad; line-height: 1.45; text-decoration: none; background: none !important; }
 .hmtc-conn-link:hover { text-decoration: underline; }
 .hmtc-verify { border: 1px solid #f2dcda; background: #fbeceb; padding: 16px; }
-.hmtc-verify-title { font-family: Lora, serif; font-size: 17px; color: #9f2727; margin-bottom: 8px; }
+.hmtc-verify-title { font-family: Lora, serif; font-size: 17px; color: #480C24; margin-bottom: 8px; }
 .hmtc-verify-body { margin: 0 0 13px; font-size: 12.5px; line-height: 1.65; color: #5a4141; }
-.hmtc-verify-cta { display: inline-block; background: #9f2727; color: #fff !important; font-size: 12px; padding: 8px 13px; border-radius: 3px; text-decoration: none; }
-.hmtc-verify-cta:hover { background: #7f1f1f; }
+.hmtc-verify-cta { display: inline-block; background: #480C24; color: #fff !important; font-size: 12px; padding: 8px 13px; border-radius: 3px; text-decoration: none; }
+.hmtc-verify-cta:hover { background: #480C24; }
 // PDF-edition card (Rail.tsx PdfCard) — the single home for the download
 // affordance, driven by the page's `pdf` frontmatter; no inline body copy.
 // Discreet on purpose: a mono label + a red download link, not a second solid
-// CTA competing with Verify. Canon-clean (no bold, #9f2727 accent).
+// CTA competing with Verify. Canon-clean (no bold, #480C24 accent).
 .hmtc-pdf { border: 1px solid #e8e1db; background: #fffdfb; padding: 14px 16px; margin-bottom: 30px; }
 .hmtc-pdf-label { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #a9a1a1; margin-bottom: 10px; }
-.hmtc-pdf-link { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #9f2727; text-decoration: none; background: none !important; }
-.hmtc-pdf-link:hover { color: #7f1f1f; text-decoration: underline; }
+.hmtc-pdf-link { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: #480C24; text-decoration: none; background: none !important; }
+.hmtc-pdf-link:hover { color: #480C24; text-decoration: underline; }
 .hmtc-pdf-link svg { width: 14px; height: 14px; display: block; flex: 0 0 auto; }
 // Muted dotted advisory box (rail_box variant: note) — e.g. "Needs confirmation".
 .hmtc-railnote { border: 1px dotted #e8e1db; background: #faf7f4; padding: 15px 18px; }
@@ -937,9 +937,9 @@ aside.rail { position: sticky; top: 92px; padding: 38px 28px 48px; display: bloc
 }
 .hmtc-share-link {
   display: inline-flex; align-items: center; line-height: 0;
-  color: #9f2727; background: none !important;
+  color: #480C24; background: none !important;
 }
-.hmtc-share-link:hover { color: #7f1f1f; text-decoration: none; }
+.hmtc-share-link:hover { color: #480C24; text-decoration: none; }
 .hmtc-share-link svg { width: 16px; height: 16px; display: block; }
 
 // ============================================================
@@ -975,7 +975,7 @@ strong, b, .wiki-content strong, .wiki-content b { font-weight: 400; }
   border-collapse: collapse;
   margin: var(--table-margin-y) 0;
 }
-.wiki-content thead tr { background: #9f2727; }
+.wiki-content thead tr { background: #480C24; }
 .wiki-content thead th {
   color: #fff !important;
   text-align: left;
@@ -1010,7 +1010,7 @@ strong, b, .wiki-content strong, .wiki-content b { font-weight: 400; }
 article tbody tr:hover { background: none; }
 
 // Lead-in / caption copy (mono-adjacent) stays muted.
-.wiki-content blockquote { border-left: 3px solid #9f2727; background: #fbf5f7; padding: 18px 22px; margin: 0 0 28px; color: #5a4148; }
+.wiki-content blockquote { border-left: 3px solid #480C24; background: #fbf5f7; padding: 18px 22px; margin: 0 0 28px; color: #5a4148; }
 
 // ============================================================
 //  v3 REFERENCES — style the flat "[N] citation" paragraphs as a
@@ -1075,7 +1075,7 @@ sup.hmtc-cite {
   font-size: 0.66em;
   font-weight: 400;
   line-height: 0;
-  color: #9f2727;
+  color: #480C24;
   white-space: nowrap;
   margin-left: 0.5px;
 }
@@ -1102,7 +1102,7 @@ sup.hmtc-cite {
 }
 .hmtc-mhard-sum::-webkit-details-marker { display: none; }
 .hmtc-mhard-sign,
-.hmtc-mhard-name { font-family: Lora, serif; font-size: 22px; color: #9f2727; }
+.hmtc-mhard-name { font-family: Lora, serif; font-size: 22px; color: #480C24; }
 .hmtc-mhard-sign { line-height: 1.3; }
 .hmtc-mhard-name { line-height: 1.34; }
 .hmtc-mhard-sign::before { content: "+"; }
@@ -1117,7 +1117,7 @@ sup.hmtc-cite {
 
 
 // Minimal HMI reference: open homepage, one ledger, compact interior attribution.
-.hmtc-home-hero { position: relative; isolation: isolate; background: radial-gradient(ellipse at 72% 28%, rgba(255,253,251,.16), transparent 64%), #9f2727; color: #fff; }
+.hmtc-home-hero { position: relative; isolation: isolate; background: radial-gradient(ellipse at 72% 28%, rgba(255,253,251,.16), transparent 64%), #480C24; color: #fff; }
 .hmtc-home-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: repeating-radial-gradient(circle at 83% 42%, transparent 0 91px, rgba(255,253,251,.065) 92px 93px, transparent 94px 148px); mask-image: linear-gradient(90deg, transparent 24%, #000 78%); }
 .hmtc-home-hero-grid { max-width: 1760px; box-sizing: border-box; margin: auto; padding: 80px 48px 84px; display: grid; grid-template-columns: minmax(0,1.35fr) 400px; gap: 80px; align-items: center; }
 .hmtc-home-copy { min-width: 0; }
@@ -1126,27 +1126,27 @@ sup.hmtc-cite {
 .hmtc-home-dek { font: 18px/1.65 var(--bodyFont); color: #fff2ee; margin: 0 0 32px; max-width: 54ch; }
 .hmtc-hero-search { position: relative; max-width: 720px; margin: 0 0 24px; scroll-margin-top: 96px; }
 .hmtc-search-form { margin: 0; }
-.hmtc-search-field { display: flex; align-items: center; gap: 12px; padding: 6px 6px 6px 18px; min-height: 58px; box-sizing: border-box; background: #fffdfb; color: #7f1f1f; border: 1px solid #e8e1db; border-radius: 3px; }
+.hmtc-search-field { display: flex; align-items: center; gap: 12px; padding: 6px 6px 6px 18px; min-height: 58px; box-sizing: border-box; background: #fffdfb; color: #480C24; border: 1px solid #e8e1db; border-radius: 3px; }
 .hmtc-search-field:focus-within { outline: 2px solid #fffdfb; outline-offset: 4px; }
 .hmtc-search-field > svg { flex: 0 0 auto; }
 .hmtc-search-field input { min-width: 0; width: 100%; flex: 1; border: 0; outline: 0; padding: 6px 0; background: transparent; color: #2b1f1f; font: 400 16px/1.5 var(--bodyFont); }
 .hmtc-search-field input::placeholder { color: #736b6b; opacity: 1; }
-.hmtc-search-field button { flex: 0 0 auto; min-height: 44px; border: 0; border-radius: 2px; padding: 10px 18px; background: #7f1f1f; color: #fff; font: 400 14px/1.5 var(--bodyFont); cursor: pointer; }
-.hmtc-search-field button:hover { background: #651919; }
-.hmtc-search-field button:focus-visible { outline: 2px solid #7f1f1f; outline-offset: 2px; }
+.hmtc-search-field button { flex: 0 0 auto; min-height: 44px; border: 0; border-radius: 2px; padding: 10px 18px; background: #480C24; color: #fff; font: 400 14px/1.5 var(--bodyFont); cursor: pointer; }
+.hmtc-search-field button:hover { background: #340819; }
+.hmtc-search-field button:focus-visible { outline: 2px solid #480C24; outline-offset: 2px; }
 .hmtc-search-response { position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 40; border: 1px solid #e8e1db; border-radius: 3px; background: #fffdfb; color: #2b1f1f; box-shadow: 0 16px 32px #3c101026; }
 .hmtc-search-response[hidden], .hmtc-search-results[hidden] { display: none; }
 .hmtc-search-status { padding: 12px 18px; font: 400 13px/1.5 var(--bodyFont); color: #736b6b; }
 ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: min(26rem, 60vh); overflow-y: auto; overscroll-behavior: contain; }
 .hmtc-search-results > li { list-style: none; padding: 0; margin: 0; border-top: 1px solid #e8e1db; }
 .hmtc-search-results a { display: block; padding: 14px 18px; color: #2b1f1f; text-decoration: none; }
-.hmtc-search-results a:hover, .hmtc-search-results a:focus-visible { background: #f8efec; outline: 2px solid #9f2727; outline-offset: -2px; }
+.hmtc-search-results a:hover, .hmtc-search-results a:focus-visible { background: #f8efec; outline: 2px solid #480C24; outline-offset: -2px; }
 .hmtc-search-result-section { display: block; margin-bottom: 4px; font: 400 10px/1.5 "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: #736b6b; }
-.hmtc-search-result-title { display: block; font: 400 18px/1.35 Lora, serif; color: #9f2727; }
+.hmtc-search-result-title { display: block; font: 400 18px/1.35 Lora, serif; color: #480C24; }
 .hmtc-search-result-description { display: block; margin-top: 5px; font: 400 13px/1.55 var(--bodyFont); color: #5f5555; overflow-wrap: anywhere; }
 .hmtc-search-link { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; min-width: 44px; color: #736b6b; font: 400 13px/1.5 var(--bodyFont); text-decoration: none; }
-.hmtc-search-link:hover { color: #9f2727; }
-.hmtc-search-link:focus-visible { outline: 2px solid #9f2727; outline-offset: 2px; }
+.hmtc-search-link:hover { color: #480C24; }
+.hmtc-search-link:focus-visible { outline: 2px solid #480C24; outline-offset: 2px; }
 @media (max-width: 520px) {
   .hmtc-search-link > span { display: none; }
   .hmtc-search-field { gap: 8px; padding-left: 12px; }
@@ -1155,8 +1155,8 @@ ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: mi
 }
 .hmtc-home-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .wiki-content a.hmtc-home-action { display: inline-flex; align-items: center; gap: 18px; padding: 13px 18px; border: 1px solid rgba(255,255,255,.5); border-radius: 3px; color: #fff; font-size: 14px; font-weight: 400; text-decoration: none; }
-.wiki-content a.hmtc-home-action--primary { background: #fffdfb; color: #7f1f1f; border-color: #fffdfb; }
-.wiki-content a.hmtc-home-action:hover { background: #7f1f1f; color: #fff; }
+.wiki-content a.hmtc-home-action--primary { background: #fffdfb; color: #480C24; border-color: #fffdfb; }
+.wiki-content a.hmtc-home-action:hover { background: #480C24; color: #fff; }
 .hmtc-home-sidebar { min-width: 0; }
 .hmtc-home-snapshot { position: relative; isolation: isolate; padding: 0; background: #fffdfb; border: 1px solid #e8e1db; border-top: 3px solid #d7bbb5; box-shadow: 0 24px 56px rgba(87,26,26,.2), 0 3px 10px rgba(87,26,26,.12); }
 .hmtc-home-snapshot::before, .hmtc-home-snapshot::after { content: ""; position: absolute; z-index: -1; pointer-events: none; border: 1px solid rgba(255,253,251,.35); background: #d7bbb5; }
@@ -1168,8 +1168,8 @@ ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: mi
 .hmtc-home-snapshot dl { margin: 0 0 22px; }
 .hmtc-home-snapshot dl > div { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 16px; padding: 12px 0; border-bottom: 1px dotted #e8e1db; }
 .hmtc-home-snapshot dt { font-size: 13px; line-height: 1.5; color: #3f3a3f; }
-.hmtc-home-snapshot dd { margin: 0; font: 15px/1.5 "IBM Plex Mono",monospace; color: #9f2727; }
-.wiki-content .hmtc-home-snapshot-inner > a { color: #9f2727; font-size: 13px; text-decoration: none; }
+.hmtc-home-snapshot dd { margin: 0; font: 15px/1.5 "IBM Plex Mono",monospace; color: #480C24; }
+.wiki-content .hmtc-home-snapshot-inner > a { color: #480C24; font-size: 13px; text-decoration: none; }
 .wiki-content .hmtc-home-snapshot-inner > a:hover { text-decoration: underline; }
 .hmtc-hb-sidebar { display: flex; flex-direction: column; gap: 32px; min-width: 0; padding: 48px 28px 32px; }
 .hmtc-author-card { color: #fff; }
@@ -1187,8 +1187,8 @@ ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: mi
  .hmtc-author-popover { position: absolute; top: 100%; right: 0; z-index: 70; width: min(340px,calc(100vw - 48px)); box-sizing: border-box; padding: 22px; background: #fffdfb; color: #392b2b; border: 1px solid #e7ceca; border-top: 5px solid #f2dcda; border-radius: 14px 14px 32px 14px; box-shadow: 0 16px 40px #3c101033; visibility: hidden; opacity: 0; transition: opacity 120ms ease; font: 14px/1.55 var(--bodyFont); }
 .hmtc-author-hover:focus-within:not([data-dismissed]) .hmtc-author-popover { visibility: visible; opacity: 1; }
 @media (hover: hover) { .hmtc-author-hover:hover:not([data-dismissed]) .hmtc-author-popover { visibility: visible; opacity: 1; } }
-.hmtc-author-popover a { color: #9f2727; text-decoration: none; }
-.hmtc-author-popover a:hover { color: #7f1f1f; text-decoration: underline; }
+.hmtc-author-popover a { color: #480C24; text-decoration: none; }
+.hmtc-author-popover a:hover { color: #480C24; text-decoration: underline; }
 .hmtc-author-popover-heading { display: flex; gap: 12px; align-items: center; }
 .hmtc-author-popover-heading img { width: 56px; height: 56px; border-radius: 12px; margin: 0; }
 .hmtc-author-popover-heading > div { display: flex; flex-direction: column; gap: 3px; }
@@ -1231,7 +1231,7 @@ ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: mi
 .hmtc-element-symbol { font: 400 88px/1 Lora,serif; letter-spacing: -.06em; }
 .hmtc-element-number { font: 12px/1.6 "IBM Plex Mono",monospace; color: #ffffffaa; }
 .hmtc-document-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 42px; }
-.hmtc-document-actions > a, .hmtc-follow > summary { box-sizing: border-box; display: inline-flex; align-items: center; gap: 16px; border: 0; border-radius: 3px; padding: 13px 15px; background: #7f1f1f; color: #fff; font: 400 13px/1.45 var(--bodyFont); text-decoration: none; cursor: pointer; }
+.hmtc-document-actions > a, .hmtc-follow > summary { box-sizing: border-box; display: inline-flex; align-items: center; gap: 16px; border: 0; border-radius: 3px; padding: 13px 15px; background: #480C24; color: #fff; font: 400 13px/1.45 var(--bodyFont); text-decoration: none; cursor: pointer; }
 .hmtc-document-actions > a:hover, .hmtc-follow > summary:hover { box-shadow: inset 0 0 0 1px #ffffff66; }
 .hmtc-document-actions a:focus-visible, .hmtc-follow summary:focus-visible, .hmtc-follow button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .hmtc-follow { position: relative; }
@@ -1239,7 +1239,13 @@ ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: mi
 .hmtc-follow > summary::-webkit-details-marker { display: none; }
 .hmtc-follow-panel { position: absolute; left: 0; top: calc(100% + 8px); z-index: 80; padding: 20px; width: min(290px,calc(100vw - 48px)); box-sizing: border-box; border: 1px solid #e8e1db; border-radius: 3px; background: #fffdfb; color: #3f3a3a; box-shadow: 0 16px 40px #3c101033; }
 .hmtc-follow-panel p { margin: 0 0 16px; font: 14px/1.55 var(--bodyFont); }
-.hmtc-follow-panel a, .hmtc-follow-panel button { color: #9f2727; background: none; font: 14px/1.6 var(--bodyFont); padding: 0; border: 0; display: block; margin-top: 12px; text-decoration: underline; cursor: pointer; }
+.hmtc-follow-panel a, .hmtc-follow-panel button { color: #480C24; background: none; font: 14px/1.6 var(--bodyFont); padding: 0; border: 0; display: block; margin-top: 12px; text-decoration: underline; cursor: pointer; }
 .hmtc-follow-panel [role="status"] { display: block; font-size: 12px; margin-top: 10px; }
 @media (max-width: 1149px) { .hmtc-document-actions { position: relative; } .hmtc-follow { position: static; } .hmtc-follow-panel { left: 0; right: auto; } }
 @media (prefers-reduced-motion: reduce) { .hmtc-author-popover { transition: none; } }
+
+/* Mobile hero headline: three balanced lines at 375px and 390px (Karen, 25 Dec 2026). */
+@media (max-width: 520px) {
+  .wiki-content .hmtc-home-title { font-size: clamp(1.875rem, 1.2rem + 3.2vw, 2.25rem); line-height: 1.14; letter-spacing: -0.02em; text-wrap: balance; }
+  .wiki-content .hmtc-home-title br.hmtc-home-title-break { display: none; }
+}

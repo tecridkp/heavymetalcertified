@@ -55,7 +55,7 @@ const PANEL = ["Pb", "iAs", "tAs", "tHg", "Cd", "Cr", "Ni", "Sn", "Al"]
 // firm_analytes, and the /standards index "N firm" badge. Kept byte-identical to isFirm() in
 // build-category-standard-pages.mjs so both renderers agree.
 const isFirm = (cell) => !!(cell && cell.value != null && (cell.type === "gov" || cell.type === "read_across" || cell.type === "special" || cell.type === "form_split"))
-const ACCENT = "#9f2727", LINK = "#1c43ad"
+const ACCENT = "#480C24", LINK = "#1c43ad"
 
 const reg = (j) => JUR2REG[j] ? `/regulations/${JUR2REG[j]}` : null
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")

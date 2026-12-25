@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // build-cat17-manual-pdf.mjs — render the Pet Foods (Category 17) HMTc PROGRAM
 // MANUAL to a paginated PDF at content/static/manuals/HMTc-Pet-Foods-Program-Manual-2026.pdf,
-// in the approved HMTc scholarly design (Lora headings, IBM Plex Mono values, burgundy #9f2727).
+// in the approved HMTc scholarly design (Lora headings, IBM Plex Mono values, burgundy #480C24).
 //
 // PROVISIONAL EDITION. Unlike the Cat-1 manual this carries NO DOI — the values are
 // current and identical to the live web edition (heavymetalcertified.com/manuals/pet-foods),
@@ -58,7 +58,7 @@ const PAGES = CFG.pages.map((p) => ({ slug: p.slug, name: p.name, rec: recFor(p.
 
 // ── palette (approved scholarly, HMTc red) ───────────────────────────────────
 const INK_TITLE = "#1e1418", INK_BODY = "#241c20", INK_SUB = "#2b1f24"
-const BURGUNDY = "#9f2727", MUTE = "#4a4246", FAINT = "#8a8288"
+const BURGUNDY = "#480C24", MUTE = "#4a4246", FAINT = "#8a8288"
 const ABSTRACT_BG = "#fdf4f3", ZEBRA = "#fbf7f5"
 
 const s = StyleSheet.create({

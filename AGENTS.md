@@ -53,7 +53,7 @@ cascade, and the browser disagrees. So:
 The canon was authored against the Index (`#8b2a4a` accent). **This site substitutes the
 HMTc palette** — do not copy the Index hex values:
 
-- Accent / burgundy: **`#9f2727`** (`--secondary`; dark-mode `#e08a8a`)
+- Accent / burgundy: **`#480C24`** (`--secondary`; dark-mode `#e08a8a`)
 - Paper: `#fffdfb` · Footer ground: `#4a1526` · Line: `#e8e1db`
 - Type: **Lora** (headings/titles), **IBM Plex Mono** (labels, stamps, measured values),
   system sans (body). Measured values are mono; a number inside a prose sentence is a

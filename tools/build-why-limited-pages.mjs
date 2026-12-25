@@ -22,7 +22,7 @@
 // them. No `type: source`, no re-hosted corpus tables.
 //
 // DESIGN CANON (docs/design-canon/, AGENTS.md §3): NO BOLD on the reading surface —
-// this file emits font-weight 400 only (500 for a mono label). Accent #9f2727,
+// this file emits font-weight 400 only (500 for a mono label). Accent #480C24,
 // link #1c43ad, Lora headings, IBM Plex Mono labels/measured values. If you add
 // markup here, keep it bold-free or design-lint (--all) flags it.
 //
@@ -41,7 +41,7 @@ const SPEC_DIR = path.join(repoRoot, "data/why-limited")
 const OUT = path.join(repoRoot, "content/why-we-limit")
 const BASE = "https://heavymetalcertified.com"
 const LINK = "#1c43ad"
-const ACCENT = "#9f2727"
+const ACCENT = "#480C24"
 
 if (!fs.existsSync(SPEC_DIR)) {
   console.log("build-why-limited-pages: no data/why-limited dir; nothing to build.")
@@ -240,7 +240,7 @@ function card(a) {
         <span style="display:block;font-family:Lora,serif;font-size:20px;line-height:1.3;color:${ACCENT}">Why we limit ${a.name.toLowerCase()}</span>
         <span style="display:block;font-size:14px;line-height:1.6;color:#3f3a3a;max-width:66ch;margin-top:7px">${a.dek}</span>
       </span>
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#9f2727;text-align:right">${a.species}</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;text-align:right">${a.species}</span>
     </a>`
 }
 

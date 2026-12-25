@@ -10,14 +10,14 @@
 
 // Heavy Metal Certified red family (v3 design artifact — theme-stable brand
 // grounds). --burg drives the hero band, active nav, table heads and snav
-// actives; --burg-dark (#7f1f1f) is the footer ground and button-hover; the two
+// actives; --burg-dark (#480C24) is the footer ground and button-hover; the two
 // tints are the verify/reuse-card surfaces. Recolored from the index burgundy
 // (#8b2a4a) per the "cert must read distinct from the index" decision.
 :root {
-  --burg: #9f2727; --burg-dark: #7f1f1f; --burg-tint: #fbeceb; --burg-tint2: #fdf4f3;
+  --burg: #480C24; --burg-dark: #480C24; --burg-tint: #fbeceb; --burg-tint2: #fdf4f3;
   --ink: #2b1f1f; --body: #3f3a3a; --muted: #736b6b; --faint: #a9a1a1;
   --line: #e8e1db; --line2: #f2ece7; --shade: #faf7f4;
-  --a: #9f2727; --b: #7f1f1f; --c: #a9a1a1; --d: #9f2727;
+  --a: #480C24; --b: #480C24; --c: #a9a1a1; --d: #480C24;
   --radius: 3px; --radius-lg: 3px; --maxw: 1760px;
 }
 
@@ -165,7 +165,7 @@ a.internal.tag-link:not(.hmi-chip):not(.hmi-hero-btn):not(.hmtc-hero-btn):hover 
 .wiki-content code { font-family: "IBM Plex Mono", monospace; font-size: 0.88em; background: var(--shade); padding: 1px 5px; border-radius: 4px; }
 .wiki-content hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
 // Table styling is CANONICAL in cert-chrome.scss (.wiki-content table — burgundy
-// #9f2727 head, IBM Plex Mono 10px/500 uppercase, per-row rule, no zebra/hover).
+// #480C24 head, IBM Plex Mono 10px/500 uppercase, per-row rule, no zebra/hover).
 // This block was a duplicate that lost the cascade (its thead th at weight 600 was
 // overridden). Removed per AGENTS.md §2 — delete the losing rule, do not out-specify.
 // Do not re-add table rules here; edit the canonical block in cert-chrome.scss.
@@ -210,7 +210,7 @@ section.hmi-evidence-header .hmi-evidence-row { display: flex; gap: 10px; margin
 section.hmi-evidence-header .hmi-evidence-key { color: var(--muted); min-width: 90px; font-weight: 600; font-size: 12px; }
 
 /* accordion overview (Q&A) — the v3 FAQ accordion, recoloured to the cert
-   palette (#9f2727 = var(--burg); the index ships the same rules at #8b2a4a).
+   palette (#480C24 = var(--burg); the index ships the same rules at #8b2a4a).
    Emitted by CollapsibleQuestions: a Lora question at weight 400 (NO bold —
    design canon) baseline-aligned against a mono "+" marker that flips to "−"
    when open, and a left-ruled answer. Replaces the pre-v3 bold-600 summary +

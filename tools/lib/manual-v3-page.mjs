@@ -22,7 +22,7 @@ import {
 } from "./cat1-manual-v3.mjs"
 import { METHOD_PAGE_HREF } from "./method-change.mjs"
 
-const ACCENT = "#9f2727"
+const ACCENT = "#480C24"
 const LINK = "#1c43ad"
 const INK = "#2b1f1f"
 const BODY = "#3f3a3a"
