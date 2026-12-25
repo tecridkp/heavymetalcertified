@@ -180,7 +180,7 @@ const idxFront = [
   sharedEdition
     ? `  - { k: "Current edition", v: "${sharedEdition}" }`
     : `  - { k: "Editions", v: "named on each row" }`,
-  `  - { k: "Method", v: "v2.0 gov_floor | read_across" }`,
+  `  - { k: "Method", v: "v2.0 government floor or disclosed read-across" }`,
   "connections:",
   '  - { label: "The subcategory standards register", href: "/standards" }',
   '  - { label: "Method v1 to Method v2", href: "/program/method" }',

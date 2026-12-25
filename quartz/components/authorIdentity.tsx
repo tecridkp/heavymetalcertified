@@ -49,7 +49,7 @@ export function AuthorCard({ updated }: { updated?: string }) {
             <div><span class="hmtc-author-eyebrow">About the author</span><span><a class="hmtc-author-popover-name" href={KAREN.profile}>{KAREN.name}</a><sup class="hmtc-author-popover-orcid-sup"><a class="hmtc-author-popover-orcid" href={`https://orcid.org/${KAREN.orcid}`} target="_blank" rel="noopener noreferrer" aria-label={`${KAREN.name} ORCID profile`} title="View ORCID profile"><OrcidIcon /></a></sup></span></div>
           </div>
           <p id="hmtc-author-summary">{KAREN.bio}</p>
-          <p class="hmtc-author-affiliations">Institute of Contaminant Standards · Paleo Foundation · Microbiome Medicine · WikiBiome</p>
+          <p class="hmtc-author-affiliations">Microbial Metallomics · Institute of Contaminant Standards · Paleo Foundation · Microbiome Medicine · WikiBiome</p>
           <a class="hmtc-author-more" href={KAREN.profile}>View biography &amp; public works</a>
         </section>
       </div>

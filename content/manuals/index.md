@@ -2,12 +2,12 @@
 title: "Program Manuals"
 type: manuals-index
 audience: [regulator, brand-legal, retailer-compliance, certifier]
-description: "The bound, citable edition of a category's standards. Each manual carries a DOI, a named author, a revision date, and the full derivation of every limit it publishes, so a limit can be cited in a filing years after the web page has moved on."
+description: "The bound, citable edition of a category's standards. Each manual carries a named author, a revision date, and the full derivation of every limit it publishes, so a limit can be cited in a filing years after the web page has moved on."
 snapshot:
   - { k: "Published manuals", v: "17" }
   - { k: "Subcategory standards", v: "190" }
   - { k: "Editions", v: "named on each row" }
-  - { k: "Method", v: "v2.0 gov_floor | read_across" }
+  - { k: "Method", v: "v2.0 government floor or disclosed read-across" }
 connections:
   - { label: "The subcategory standards register", href: "/standards" }
   - { label: "Method v1 to Method v2", href: "/program/method" }

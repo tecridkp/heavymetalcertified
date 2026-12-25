@@ -61,7 +61,7 @@ export function HomeHero({ fm }: { fm: Record<string, any> }) {
           <section class="hmtc-home-snapshot" aria-label="Program snapshot">
             <div class="hmtc-home-snapshot-inner"><h2>Program at a glance</h2>
             <dl>{rows.map(([label,value]) => <div key={label} data-glance-row={glanceKey(label)}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
-            <a href="/standards">Explore the standards register <span aria-hidden="true">-&gt;</span></a></div>
+            <a href="/standards">Explore the standards register</a></div>
           </section>
         </aside>
       </div>

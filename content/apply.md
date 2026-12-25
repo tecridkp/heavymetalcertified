@@ -22,12 +22,12 @@ connections:
     <div style="background:#fffdfb;padding:19px">
       <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px"><span style="font-family:Lora,serif;font-size:20px;line-height:1.3;color:#2b1f1f">Route A: Readiness Review</span><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#1c6b4a;background:#eef5f1;border:1px solid #cfe4d9;border-radius:2px;padding:3px 8px;white-space:nowrap">no mark yet</span></div>
       <p style="font-size:14px;line-height:1.7;color:#3f3a3a;margin:0 0 12px">For a brand that does not yet know whether the product is certification-ready. Nonpublic. Read the applicable limit, learn where the product stands on exact quantitative results, and correct the cause before any official evaluation. No mark is awarded during readiness.</p>
-      <a href="/program/readiness" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;text-decoration:none">How readiness works &rarr;</a>
+      <a href="/program/readiness" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;text-decoration:none">How readiness works</a>
     </div>
     <div style="background:#fffdfb;padding:19px">
       <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px"><span style="font-family:Lora,serif;font-size:20px;line-height:1.3;color:#2b1f1f">Route B: Direct Certification</span><span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#480C24;background:#fdf4f3;border:1px solid #f2dcda;border-radius:2px;padding:3px 8px;white-space:nowrap">official evaluation</span></div>
       <p style="font-size:14px;line-height:1.7;color:#3f3a3a;margin:0 0 12px">For a brand with suitable recent evidence, stable controls, and confidence that the product is ready for official evaluation. The mark issues only after the certification evidence demonstrates conformance.</p>
-      <a href="#process" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;text-decoration:none">The certification process &rarr;</a>
+      <a href="#process" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#480C24;text-decoration:none">The certification process</a>
     </div>
   </div>
 </section>
