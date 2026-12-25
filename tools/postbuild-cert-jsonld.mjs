@@ -22,6 +22,12 @@ import {
   HMI_BASE,
   HMI_WEBSITE_ID,
   ICS_ORGANIZATION_ID,
+  ICS_BASE,
+  ICS_TEXTBOOKS_SERIES_ID,
+  TECRID_BASE,
+  TECRID_WEBSITE_ID,
+  MM_BASE,
+  MM_WEBSITE_ID,
 } from "./lib/entity-graph.mjs"
 
 const PUBLIC = path.join(process.cwd(), "public")
@@ -43,6 +49,31 @@ const orgGraph = {
       description: "A public evidence system for heavy metal occurrence, exposure pathways, and regulatory sources.",
       creator: { "@id": KAREN_PERSON_ID },
       publisher: { "@id": ICS_ORGANIZATION_ID },
+    },
+    {
+      "@type": "WebSite",
+      "@id": TECRID_WEBSITE_ID,
+      name: "TECRID",
+      url: TECRID_BASE,
+      description: "Verifiable laboratory evidence and COA integrity infrastructure for lot-level contaminant testing.",
+      publisher: { "@id": ICS_ORGANIZATION_ID },
+    },
+    {
+      "@type": "WebSite",
+      "@id": MM_WEBSITE_ID,
+      name: "Microbial Metallomics",
+      url: MM_BASE,
+      description: "Peer-reviewed clinical and analytical textbook series published by the Institute of Contaminant Standards (ISBN prefix 979-8-94583).",
+      publisher: { "@id": ICS_ORGANIZATION_ID },
+    },
+    {
+      "@type": "BookSeries",
+      "@id": ICS_TEXTBOOKS_SERIES_ID,
+      name: "ICS Supplier Ingredient Remediation Handbooks",
+      url: `${ICS_BASE}/textbooks`,
+      description: "25 live 2027 Edition supplier remediation handbooks with DataCite DOIs and Bowker ISBN-13s under ICS publisher prefix 979-8-94583.",
+      publisher: { "@id": ICS_ORGANIZATION_ID },
+      editor: { "@id": KAREN_PERSON_ID },
     },
     {
       "@type": "WebSite",

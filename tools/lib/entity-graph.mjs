@@ -18,6 +18,9 @@ export const HMI_WEBSITE_ID = `${HMI_BASE}/#website`
 export const TECRID_BASE = "https://tecrid.com"
 export const TECRID_WEBSITE_ID = `${TECRID_BASE}/#website`
 export const TECRID_SERVICE_ID = `${TECRID_BASE}/#service`
+export const MM_BASE = "https://microbialmetallomics.com"
+export const MM_WEBSITE_ID = `${MM_BASE}/#website`
+export const ICS_TEXTBOOKS_SERIES_ID = `${ICS_BASE}/textbooks#series`
 export const ICS_LINKEDIN_URL = "https://www.linkedin.com/company/institute-of-contaminant-standards"
 export const HMTC_LINKEDIN_URL = "https://www.linkedin.com/company/heavy-metal-tested-certified"
 export const HMTC_FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61593815109297"
@@ -29,13 +32,20 @@ export const ICS_ORGANIZATION = {
   alternateName: "ICS",
   legalName: "Paleo Certified, Inc.",
   url: ICS_BASE,
-  sameAs: [ICS_LINKEDIN_URL],
+  identifier: {
+    "@type": "PropertyValue",
+    propertyID: "ISBN Publisher Prefix",
+    value: "979-8-94583",
+  },
+  sameAs: [ICS_LINKEDIN_URL, ICS_BASE, HMI_BASE, TECRID_BASE, MM_BASE],
   founder: { "@id": KAREN_PERSON_ID },
   employee: { "@id": KAREN_PERSON_ID },
   subOrganization: { "@id": CERT_ORGANIZATION_ID },
   hasPart: [
     { "@type": "WebSite", "@id": HMI_WEBSITE_ID, name: "Heavy Metal Index", url: HMI_BASE },
     { "@type": "WebSite", "@id": TECRID_WEBSITE_ID, name: "TECRID", url: TECRID_BASE },
+    { "@type": "WebSite", "@id": MM_WEBSITE_ID, name: "Microbial Metallomics", url: MM_BASE },
+    { "@type": "BookSeries", "@id": ICS_TEXTBOOKS_SERIES_ID, name: "ICS Supplier Ingredient Remediation Handbooks", url: `${ICS_BASE}/textbooks` },
   ],
 }
 
@@ -52,5 +62,12 @@ export const CERT_ORGANIZATION = {
   founder: { "@id": KAREN_PERSON_ID },
   employee: { "@id": KAREN_PERSON_ID },
   subjectOf: { "@id": CERT_WEBSITE_ID },
+  knowsAbout: [
+    "Heavy metal testing and certification",
+    "ISO/IEC 17025 ICP-MS laboratory verification",
+    "ICS Supplier Ingredient Remediation Handbooks (ISBN prefix 979-8-94583)",
+    "Heavy Metal Index contaminant occurrence data",
+    "TECRID verifiable laboratory evidence",
+  ],
   makesOffer: { "@type": "Offer", itemOffered: { "@id": CERT_SERVICE_ID } },
 }

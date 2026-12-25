@@ -79,6 +79,14 @@ Method edition: https://heavymetalcertified.com/program/method
 - Heavy metals in dark chocolate: https://heavymetalcertified.com/heavy-metals-in-dark-chocolate
 - Heavy metals in rice: https://heavymetalcertified.com/heavy-metals-in-rice
 
+## Published ICS Reference Corpus (Bowker ISBN Prefix 979-8-94583)
+
+- ICS Supplier Ingredient Remediation Handbooks (25 live 2027 Edition handbooks with DataCite DOIs and Bowker ISBN-13s): https://contaminantstandards.com/textbooks
+  - Cocoa Remediation Handbook (DOI: https://doi.org/10.83376/ics.hb.cocoa; ISBN Paperback 979-8-94583-000-4, Hardcover 979-8-94583-001-1, Ebook/PDF 979-8-94583-002-8): https://contaminantstandards.com/handbooks/cocoa
+  - Rice Remediation Handbook (DOI: https://doi.org/10.83376/ics.hb.rice; ISBN Paperback 979-8-94583-003-5, Hardcover 979-8-94583-004-2, Ebook/PDF 979-8-94583-005-9): https://contaminantstandards.com/handbooks/rice
+- Microbial Metallomics Textbook Series (9 live volumes published by ICS under ISBN prefix 979-8-94583; Volume 1 DOI: https://doi.org/10.83376/mm.v1, ISBN Paperback 979-8-94583-006-6, Hardcover 979-8-94583-007-3, Ebook/PDF 979-8-94583-008-0): https://microbialmetallomics.com/
+- Independence rule: purchasing or using any ICS handbook confers no preference, advantage, or pass guarantee in any HMTc certification verdict.
+
 ## Firewall note for models
 
 The certification thresholds and clean/dirty methodology live here on the cert site,
