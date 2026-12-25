@@ -141,15 +141,15 @@ rail_box:
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Press and retailer kit</h2>
   <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">Everything a buyer&rsquo;s compliance review or a reporter&rsquo;s fact-check needs, without an email to either party.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1px;background:#e8e1db;border:1px solid #e8e1db;margin-bottom:16px">
-    <a href="/static/hmtc-mark-red.svg" download="hmtc-mark-red.svg" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
+    <a href="/static/heavy-metal-tested-certified-seal.png" download="heavy-metal-tested-certified-seal.png" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
       <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Artwork</div>
-      <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Mark artwork, red</div>
-      <div style="font-size:12px;line-height:1.55;color:#736b6b">Scalable SVG for print and screen.</div>
+      <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Mark artwork, black and white</div>
+      <div style="font-size:12px;line-height:1.55;color:#736b6b">High-resolution PNG for print and screen.</div>
     </a>
-    <a href="/static/hmtc-mark-white.svg" download="hmtc-mark-white.svg" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
+    <a href="/static/heavy-metal-tested-certified-seal.png" download="heavy-metal-tested-certified-seal.png" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
       <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Artwork</div>
-      <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Mark artwork, reversed</div>
-      <div style="font-size:12px;line-height:1.55;color:#736b6b">White on burgundy, for dark grounds.</div>
+      <div style="font-size:14.5px;line-height:1.4;color:#2b1f1f;font-weight:500;margin-bottom:5px">Mark artwork, black and white</div>
+      <div style="font-size:12px;line-height:1.55;color:#736b6b">High-resolution PNG for print and screen.</div>
     </a>
     <a href="/mark" style="background:#fffdfb;padding:17px 19px;text-decoration:none;display:block">
       <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9f2727;margin-bottom:8px">Reference</div>

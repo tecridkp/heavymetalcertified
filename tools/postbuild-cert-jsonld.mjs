@@ -73,7 +73,7 @@ const orgGraph = {
       name: "Heavy Metal Tested & Certified (HMTc)",
       alternateName: "HMTc",
       url: `${CERT_BASE}/mark`,
-      logo: `${CERT_BASE}/static/hmtc-mark-red.svg`,
+      logo: `${CERT_BASE}/static/heavy-metal-tested-certified-seal.png`,
       description:
         "Third-party heavy metal certification mark backed by publicly published subcategory limits for eight priority metals (ten analytes), ISO/IEC 17025 laboratory testing billed at cost, and verifiable lot-level registry records.",
       issuedBy: { "@id": ICS_ORGANIZATION_ID },

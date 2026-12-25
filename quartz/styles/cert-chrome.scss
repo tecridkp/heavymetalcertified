@@ -320,7 +320,7 @@ header.hmi-topnav-shell::after {
   padding-right: 8px;
   background: none !important;
 }
-.hmtc-mark { display: block; width: 36px; height: 42px; flex: 0 0 auto; }
+.hmtc-mark { display: block; width: 36px; height: auto; aspect-ratio: 1286 / 1285; flex: 0 0 auto; }
 .hmtc-wordmark {
   font-family: Lora, serif;
   font-size: 22px;
@@ -1197,6 +1197,7 @@ ul.hmtc-search-results { list-style: none; padding: 0; margin: 0; max-height: mi
 .hmtc-author-popover p { font: 14px/1.55 var(--bodyFont); margin: 14px 0; }
 .hmtc-author-popover .hmtc-author-affiliations { font-size: 12px; color: #705b59; }
 .hmtc-author-popover-orcid { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; }
+.hmtc-author-popover-orcid-sup { margin-left: 3px; line-height: 0; }
 .hmtc-author-more { display: flex; justify-content: space-between; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px solid #eedfdd; font-size: 14px; }
 .hmtc-document-doi { padding: 0; }
 .hmtc-hb-snap + .hmtc-document-doi { padding: 18px 0 0; border-top: 1px solid rgba(255,255,255,.25); }

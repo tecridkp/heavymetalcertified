@@ -294,7 +294,6 @@ for (const file of fs.readdirSync(SRC).filter((f) => f.endsWith(".md"))) {
     recordRow("Title", title),
     subtitle ? recordRow("Subtitle", subtitleHtml) : null,
     recordRow("Author", (fm.author || "Karen Pendergrass").split(" ").reverse().join(", ").replace(/^, /, "")),
-    recordRow("ORCID", "0000-0002-2348-7259"),
     recordRow("Author institution", "Heavy Metal Tested &amp; Certified, Institute of Contaminant Standards (ICS)"),
     recordRow("Publisher", "Institute of Contaminant Standards (ICS)"),
     recordRow("Series", seriesName),

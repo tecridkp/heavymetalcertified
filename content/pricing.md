@@ -22,7 +22,7 @@ connections:
 
 <section style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
   <div style="display:grid;grid-template-columns:80px minmax(0,1fr);gap:24px;align-items:center">
-    <img src="/static/hmtc-mark-white.svg" alt="Heavy Metal Tested & Certified unmodified trademark seal" width="72" height="84" style="display:block;width:72px;height:84px" />
+    <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:72px;height:auto" />
     <div>
       <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#EAA221;margin:0 0 8px">Published Fee Schedule (PRICING_VERSION 2026-10-21)</p>
       <p style="font-family:Lora,serif;font-size:26px;line-height:1.25;color:#F1EBDF;margin:0 0 10px">Published license bands. Zero markup on laboratory testing.</p>
