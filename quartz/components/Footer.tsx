@@ -47,6 +47,7 @@ const footerSections = [
       ["Certified brands", "/brands"],
       ["Using the mark", "/mark"],
       ["Apply for certification", "/apply"],
+      ["Licensing and refund terms", "/terms"],
     ],
   },
 ]
@@ -93,7 +94,7 @@ export default (() => {
         </div>
         <div class="site-footer-bottom">
           <p>© {year} Paleo Certified, Inc.</p>
-          <p>Operated by the Institute of Contaminant Standards (ICS).</p>
+          <p>Institute of Contaminant Standards is a trade name of Paleo Certified, Inc.</p>
         </div>
       </footer>
     )

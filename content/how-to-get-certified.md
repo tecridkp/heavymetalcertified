@@ -21,7 +21,7 @@ connections:
   - { label: "Readiness review", href: "/program/readiness" }
 ---
 
-<section style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
+<section class="hmtc-dark-callout" style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
   <div style="display:grid;grid-template-columns:80px minmax(0,1fr);gap:24px;align-items:center">
     <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:72px;height:auto" />
     <div>

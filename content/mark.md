@@ -6,7 +6,7 @@ description: "A certification mark is not a logo. It is a legal instrument that 
 snapshot:
   - { k: "USPTO serial", v: "99307306" }
   - { k: "Licensed per", v: "product" }
-  - { k: "Analyte panel", v: "10" }
+  - { k: "Analyte panel", v: "8 metals (10 analytes)" }
   - { k: "Scope line", v: "required" }
 connections:
   - { label: "The standards a mark refers to", href: "/standards" }
@@ -22,12 +22,12 @@ rail_box:
 
 <section id="asserts" style="margin-bottom:52px">
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">What the mark asserts</h2>
-  <p style="font-size:16.5px;line-height:1.78;color:#3f3a3a;margin:0 0 18px;max-width:72ch">Most food marks are claims about a quality nobody can measure at the shelf. This one is a claim about a measurement, and the measurement is published. That makes it checkable, and it also makes its limits precise.</p>
+  <p style="font-size:16.5px;line-height:1.78;color:#3f3a3a;margin:0 0 18px;max-width:72ch">Most food marks are claims about a quality nobody can measure at the shelf. This one is a claim about a measurement, and the measurement is published. That makes it checkable, and it also makes its limits precise. The published panel is eight priority metals, counted as ten analytes once inorganic arsenic and methylmercury speciation are included.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1px;background:#e8e1db;border:1px solid #e8e1db;margin-bottom:20px">
     <div style="background:#fffdfb;padding:19px">
       <div style="font-family:Lora,serif;font-size:19px;line-height:1.3;color:#2b1f1f;margin-bottom:10px">It does assert</div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">This product was tested at or below every published value for its subcategory</span></div>
-      <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">On the ten-analyte panel, in the product&rsquo;s native basis</span></div>
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">On the 8-metal core panel plus arsenic and mercury speciation (10 analytes), in the product&rsquo;s native basis</span></div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">By a laboratory accredited to ISO/IEC 17025</span></div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #f2ece7"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Across a minimum three-lot baseline, with continuing surveillance</span></div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0"><span style="font-size:13px;line-height:1.5;color:#3f3a3a">Against a named, dated, versioned standard anyone can read</span></div>
@@ -42,7 +42,7 @@ rail_box:
     </div>
   </div>
   <div style="border-left:3px solid #480C24;background:#fdf4f3;padding:18px 22px">
-    <p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">The mark does not say a product is safe. No test can say that, and a certifier who implies it has told a customer something it cannot support. It says the product was tested at or below every published value for its subcategory, in that product&rsquo;s native basis, on the ten-analyte panel, by an accredited laboratory, within a stated period.</p>
+    <p style="font-size:15.5px;line-height:1.75;color:#5a4141;margin:0">The mark does not say a product is safe. No test can say that, and a certifier who implies it has told a customer something it cannot support. It says the product was tested at or below every published value for its subcategory, in that product&rsquo;s native basis, on the 8-metal core panel plus arsenic and mercury speciation (10 analytes), by an accredited laboratory, within a stated period.</p>
   </div>
 </section>
 

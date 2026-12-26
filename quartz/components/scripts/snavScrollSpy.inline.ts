@@ -57,19 +57,23 @@ function buildAutoRail() {
   const nav = box.querySelector<HTMLElement>(".hmtc-onpage-nav")
   const count = box.querySelector<HTMLElement>(".hmtc-onpage-count")
   if (!nav) return
+  const hideRailNumbers = box.getAttribute("data-unnumbered") === "1"
   nav.replaceChildren()
   items.forEach((it, i) => {
     const a = document.createElement("a")
     a.className = "hmtc-rail" + (i === 0 ? " active" : "")
     a.href = "#" + it.id
     a.setAttribute("data-for", it.id)
-    const num = document.createElement("span")
-    num.className = "hmtc-rail-num"
-    num.textContent = String(i + 1).padStart(2, "0")
+    if (!hideRailNumbers) {
+      const num = document.createElement("span")
+      num.className = "hmtc-rail-num"
+      num.textContent = String(i + 1).padStart(2, "0")
+      a.append(num)
+    }
     const lab = document.createElement("span")
     lab.className = "hmtc-rail-label"
     lab.textContent = it.text
-    a.append(num, lab)
+    a.append(lab)
     nav.appendChild(a)
   })
   if (count) count.textContent = `${items.length} rail${items.length === 1 ? "" : "s"}`

@@ -16,10 +16,12 @@ import scrollSpy from "./scripts/snavScrollSpy.inline"
 // entirely if the page turns out to have no sections.
 
 const two = (n: number) => String(n).padStart(2, "0")
+const UNNUMBERED_RAIL_SLUGS = new Set(["pricing", "mark", "apply"])
 
 export default (() => {
   const Snav: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
     const toc = fileData.toc ?? []
+    const hideRailNumbers = UNNUMBERED_RAIL_SLUGS.has(String(fileData.slug ?? ""))
 
     // Server-side sections from the markdown TOC: the shallowest heading level,
     // skipping a lone leading title (the generated <h1>, already in the hero).
@@ -41,7 +43,7 @@ export default (() => {
     const auto = sections.length === 0
 
     return (
-      <div class="hmtc-onpage" data-auto={auto ? "1" : "0"}>
+      <div class="hmtc-onpage" data-auto={auto ? "1" : "0"} data-unnumbered={hideRailNumbers ? "1" : "0"}>
         <div class="hmtc-onpage-head">
           <span class="hmtc-onpage-label">On this page</span>
           <span class="hmtc-onpage-count">
@@ -55,7 +57,7 @@ export default (() => {
               href={`#${s.slug}`}
               data-for={s.slug}
             >
-              <span class="hmtc-rail-num">{two(i + 1)}</span>
+              {!hideRailNumbers && <span class="hmtc-rail-num">{two(i + 1)}</span>}
               <span class="hmtc-rail-label">{s.text}</span>
             </a>
           ))}

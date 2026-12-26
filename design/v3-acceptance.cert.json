@@ -607,9 +607,24 @@
       {"sel":".wiki-content strong, .wiki-content b","prop":"absent","want":true},
       {"sel":"#hmi-navlabel-ecosystem.active","prop":"count","want":1}
     ],
+    "/pricing": [
+      { "sel": ".hmtc-dark-callout", "prop": "background-color", "want": "#480c24" },
+      { "sel": ".hmtc-dark-callout p:nth-of-type(1)", "prop": "color", "want": "#eaa221" },
+      { "sel": ".hmtc-dark-callout p:nth-of-type(2)", "prop": "color", "want": "#f1ebdf" },
+      { "sel": ".hmtc-dark-callout p:nth-of-type(3)", "prop": "color", "want": "#f1ebdf" },
+      { "sel": "body[data-slug='pricing'] .hmtc-rail-num", "prop": "absent", "want": true }
+    ],
+    "/terms": [
+      { "sel": ".hmtc-dark-callout", "prop": "background-color", "want": "#480c24" },
+      { "sel": ".hmtc-dark-callout p:nth-of-type(2)", "prop": "color", "want": "#f1ebdf" },
+      { "sel": "a[href='/terms']", "prop": "count", "want": 1, "note": "Footer links to the licensing terms page." }
+    ],
+    "/mark": [
+      { "sel": "body[data-slug='mark'] .hmtc-rail-num", "prop": "absent", "want": true }
+    ],
     "/challenge": [
       { "sel": ".hmtc-heroband", "prop": "background-color", "want": "#9f2727" },
-      { "sel": ".hmtc-challenge .challenge-draft", "prop": "count", "want": 1 },
+      { "sel": ".hmtc-challenge .challenge-draft", "prop": "absent", "want": true, "note": "Public Challenge page must not show the internal draft banner." },
       { "sel": "#challenge-brand:checked", "prop": "count", "want": 1 },
       { "sel": ".hmtc-challenge input[type=radio][name=challenge-track]", "prop": "count", "want": 2 },
       { "sel": ".hmtc-challenge input[type=radio]:not([name=challenge-track])", "prop": "absent", "want": true, "note": "Reward choice belongs after completion; this public preview has only a track choice." },
@@ -623,7 +638,7 @@
       { "sel": ".challenge-action-number", "prop": "font-family", "want": "IBM Plex Mono", "match": "contains" },
       { "sel": ".challenge-promise p", "prop": "font-size", "want": "24px" },
       { "sel": ".challenge-evidence p", "prop": "font-size", "want": "12.5px" },
-      { "sel": ".challenge-draft p", "prop": "font-size", "want": "15.5px" },
+      { "sel": ".hmtc-hb-title", "prop": "count", "want": 1 },
       { "sel": ".hmtc-onpage-nav a[href=\"#required-actions\"]", "prop": "count", "want": 1 },
       { "sel": ".hmtc-onpage-nav a[href=\"#challenge-supplier-path\"]", "prop": "absent", "want": true },
       { "sel": ".challenge-counsel", "prop": "border-left-width", "want": "3px" },
@@ -1721,7 +1736,7 @@
           { "sel": ".hmtc-hb-context", "prop": "display", "want": "none" }
         ],
         "/challenge": [
-          { "sel": ".hmtc-challenge .challenge-draft", "prop": "count", "want": 1 },
+          { "sel": ".hmtc-challenge .challenge-draft", "prop": "absent", "want": true, "note": "Public Challenge page must not show the internal draft banner." },
           { "sel": "#challenge-brand:checked", "prop": "count", "want": 1 },
           { "sel": "#challenge-brand-path .challenge-actions > li", "prop": "count", "want": 10 },
           { "sel": ".challenge-actions > li h3", "prop": "font-family", "want": "Lora", "match": "contains" },
