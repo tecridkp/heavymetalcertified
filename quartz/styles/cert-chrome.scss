@@ -948,15 +948,21 @@ aside.rail { position: sticky; top: 92px; padding: 38px 28px 48px; display: bloc
 //  font; the comp uses 16.5px/#3f3a3a body and IBM Plex Mono table heads.
 // ============================================================
 .proof:not(.proof-home) .wiki-content { color: #3f3a3a; }
-.proof:not(.proof-home) .wiki-content p:not(.author-profile p, .hmtc-challenge p),
-.proof:not(.proof-home) .wiki-content li:not(.author-profile li, .hmtc-challenge li) {
+.proof:not(.proof-home) .wiki-content p:not(.author-profile p, .hmtc-challenge p, .hmtc-dark-callout p),
+.proof:not(.proof-home) .wiki-content li:not(.author-profile li, .hmtc-challenge li, .hmtc-dark-callout li) {
   font-size: 16.5px !important;
   line-height: 1.78 !important;
   color: #3f3a3a !important;
 }
-.proof:not(.proof-home) .wiki-content p:not(.author-profile p, .hmtc-challenge p, .hmtc-cap) {
+.proof:not(.proof-home) .wiki-content p:not(.author-profile p, .hmtc-challenge p, .hmtc-cap, .hmtc-dark-callout p) {
   max-width: var(--prose-max);
 }
+// Dark burgundy callouts keep their own gold/cream type. The sitewide p/li
+// color + size rules above are excluded here so inline cream (#F1EBDF) and
+// gold (#EAA221) stay legible on #480C24.
+.hmtc-dark-callout { color: #F1EBDF; }
+.hmtc-dark-callout p { max-width: none; }
+.hmtc-dark-callout a { color: #EAA221; }
 .proof:not(.proof-home) .wiki-content { color: #3f3a3a !important; }
 .wiki-content ul, .wiki-content ol { color: #3f3a3a; }
 // SITEWIDE no-bold rule (design canon: CONTENT-RULES.md §"No bold"). The reading

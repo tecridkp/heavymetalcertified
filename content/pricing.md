@@ -1,7 +1,7 @@
 ---
 title: "Heavy Metal Certification Pricing"
 seoTitle: "Heavy Metal Certification Cost & Pricing | HMTc"
-description: "Transparent annual license bands (PRICING_VERSION 2026-10-21), flat 10% 2-year and 20% 3-year discounts, at-cost ISO/IEC 17025 lab testing ($275 8-metal panel / $495 inorganic arsenic), and Founding 50 Challenge terms."
+description: "Transparent annual license bands, effective October 21, 2026, with flat 10% 2-year and 20% 3-year discounts, at-cost ISO/IEC 17025 lab testing ($275 8-metal panel / $495 inorganic arsenic), and Founding 50 Fee-Back Challenge terms."
 socialDescription: "Published revenue-based license fees, zero-markup ISO/IEC 17025 laboratory billing, and Founding 50 Fee-Back Challenge terms for Heavy Metal Tested & Certified."
 type: guide
 audience: [brand-founder, brand-finance, brand-qa, retailer-compliance]
@@ -15,16 +15,17 @@ snapshot:
 connections:
   - { label: "Estimate fees & apply", href: "/apply" }
   - { label: "5-step certification process", href: "/how-to-get-certified" }
-  - { label: "Founding 50 Challenge details", href: "/challenge" }
+  - { label: "Founding 50 Fee-Back Challenge details", href: "/challenge" }
   - { label: "Active Remediation program", href: "/program/remediation" }
   - { label: "Frequently asked questions", href: "/faq" }
+  - { label: "Licensing and refund terms", href: "/terms" }
 ---
 
-<section style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
+<section class="hmtc-dark-callout" style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
   <div style="display:grid;grid-template-columns:80px minmax(0,1fr);gap:24px;align-items:center">
     <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:72px;height:auto" />
     <div>
-      <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#EAA221;margin:0 0 8px">Published Fee Schedule (PRICING_VERSION 2026-10-21)</p>
+      <p style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#EAA221;margin:0 0 8px">Published fee schedule, effective October 21, 2026</p>
       <p style="font-family:Lora,serif;font-size:26px;line-height:1.25;color:#F1EBDF;margin:0 0 10px">Published license bands. Zero markup on laboratory testing.</p>
       <p style="font-size:14.5px;line-height:1.65;color:#F1EBDF;margin:0">Every dollar is published before you apply. The annual license fee is the only profit center; ISO/IEC 17025 lab panels and shipping are billed strictly at cost.</p>
     </div>
@@ -37,7 +38,7 @@ Heavy Metal Tested & Certified pricing has two transparent parts: an annual reve
 
 ## What are the annual license bands and multi-year discounts?
 
-Annual license fees are tiered across fourteen gross-annual-revenue bands from under $250,000 ($6,000 per year) to $1B and above ($325,000 per year), matching PRICING_VERSION 2026-10-21. The annual license is the only profit center for the program. Two-year licenses take a flat 10% discount and three-year licenses take a flat 20% discount across every band.
+Annual license fees are tiered across fourteen gross-annual-revenue bands from under $250,000 ($6,000 per year) to $1B and above ($325,000 per year), effective October 21, 2026. The annual license is the only profit center for the program. Two-year licenses take a flat 10% discount and three-year licenses take a flat 20% discount across every band.
 
 | Band | Gross Annual Revenue | 1-Year License | 2-Year Total (10% Off) | 3-Year Total (20% Off) |
 | --- | --- | ---: | ---: | ---: |

@@ -11,7 +11,7 @@ snapshot:
   - { k: "Questions covered", v: "12 canonical Q&As" }
   - { k: "Certifying body", v: "Institute of Contaminant Standards" }
   - { k: "Analyte panel", v: "8 metals (10 analytes)" }
-  - { k: "Pricing version", v: "2026-10-21" }
+  - { k: "Fee schedule", v: "Effective October 21, 2026" }
 connections:
   - { label: "How to get certified", href: "/how-to-get-certified" }
   - { label: "Transparent pricing & fee bands", href: "/pricing" }
@@ -21,7 +21,7 @@ connections:
   - { label: "For legal & QA teams", href: "/for-legal-qa" }
 ---
 
-<section style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
+<section class="hmtc-dark-callout" style="background:#480C24;color:#F1EBDF;padding:36px 32px;border-radius:4px;margin-bottom:40px" data-no-cite>
   <div style="display:grid;grid-template-columns:80px minmax(0,1fr);gap:24px;align-items:center">
     <img src="/static/heavy-metal-tested-certified-seal.png" alt="Heavy Metal Tested &amp; Certified official certification seal by the Institute of Contaminant Standards" title="Heavy Metal Tested &amp; Certified Official Seal" width="1286" height="1285" style="display:block;width:72px;height:auto" />
     <div>
@@ -62,7 +62,7 @@ HMTc charges an annual revenue-based license fee starting at $6,000 for brands u
 | Cost Component | Published Rate | Notes |
 | --- | --- | --- |
 | Annual license fee (14 bands) | $6,000 to $325,000 / year | Only profit center; full table on [/pricing](/pricing) |
-| Multi-year term discounts | 10% off 2-year / 20% off 3-year | Flat across all 14 bands (PRICING_VERSION 2026-10-21) |
+| Multi-year term discounts | 10% off 2-year / 20% off 3-year | Flat across all 14 bands, effective October 21, 2026 |
 | 8-metal ICP-MS lab panel | $275 per lot | Billed at cost, zero markup |
 | Inorganic arsenic (iAs) speciation | $495 per lot | Billed at cost, zero markup when required |
 | Founding 50 Fee-Back Challenge | 100% license fee rebate on verified Challenge actions (independent of lab result) | Capped at 50 brands through June 2027 ([/challenge](/challenge)) |

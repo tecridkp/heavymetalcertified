@@ -85,7 +85,7 @@ connections:
 
 <section id="calculator" style="margin-bottom:52px">
   <h2 style="font-family:Lora,serif;font-weight:400;font-size:30px;line-height:1.2;color:#2b1f1f;border-bottom:1px solid #e8e1db;padding-bottom:10px;margin:0 0 20px">Estimate your certification fee</h2>
-  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">This calculator prices Heavy Metal Tested &amp; Certified on its own. Fees are annual, quoted in USD, and scale with the applicant&rsquo;s gross annual revenue so that certification stays reachable for a small brand. Choose a revenue band and a term to read the published license fee for that combination (PRICING_VERSION 2026-10-21; full table on <a href="/pricing" style="color:#480C24">/pricing</a>).</p>
+  <p style="font-size:13.5px;line-height:1.7;color:#736b6b;margin:0 0 20px;max-width:84ch">This calculator prices Heavy Metal Tested &amp; Certified on its own. Fees are annual, quoted in USD, and scale with the applicant&rsquo;s gross annual revenue so that certification stays reachable for a small brand. Choose a revenue band and a term to read the published license fee for that combination (effective October 21, 2026; full table on <a href="/pricing" style="color:#480C24">/pricing</a>).</p>
   <div data-fee-calculator style="border:1px solid #e8e1db;background:#fffdfb;margin-bottom:16px">
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1px;background:#e8e1db;border-bottom:1px solid #e8e1db">
       <label style="display:block;background:#fffdfb;padding:16px 18px">

@@ -1,12 +1,11 @@
 ---
-title: Win-Your-Money-Back Challenge
+title: Fee-Back Challenge
+seoTitle: "Fee-Back Challenge | Heavy Metal Tested & Certified"
 type: program
-description: Heavy metals in food aren’t a content problem. They’re a proof problem.
-updated: 2026-09-15
+description: Heavy metals in food aren't a content problem. They're a proof problem.
+updated: 2026-12-26
 noindex: true
-hero_meta:
-  - Draft for internal legal review
-breadcrumb_leaf: 10-Step Challenge
+breadcrumb_leaf: Fee-Back Challenge
 snapshot:
   - { k: Enrollment, v: First 50 new enrollees }
   - { k: Required actions, v: "10" }
@@ -19,11 +18,6 @@ connections:
 ---
 
 <div class="hmtc-challenge">
-  <aside class="challenge-draft" aria-label="Draft status">
-    <span class="challenge-label">Draft · internal legal review</span>
-    <p>This is an informational preview of the proposed Challenge. Enrollment is not open on this page. Final terms are pending internal legal review, and unresolved requirements are flagged below.</p>
-  </aside>
-
   <section id="how-it-works">
   <h2>Earn your licensing fee back</h2>
   <div class="challenge-promise">
@@ -148,7 +142,7 @@ connections:
   <div class="hmtc-faq-list">
     <details class="hmtc-faq" id="faq-first-50">
       <summary><span class="hmtc-faq-sign" aria-hidden="true"></span><span class="hmtc-faq-q">What does “first 50” mean, and who is excluded?</span></summary>
-      <div class="hmtc-faq-a"><p>The proposed offer is limited to the first 50 eligible new Challenge enrollees. Grandfathered Paleo licensees are excluded. Viewing this draft, choosing a track or creating an account does not by itself confirm a Challenge place. Final enrollment terms must define when enrollment counts, how a place is confirmed and when the twelve-month clock starts. This draft does not show a live count of remaining places.</p></div>
+      <div class="hmtc-faq-a"><p>The Fee-Back Challenge is limited to the first 50 eligible new Challenge enrollees. Grandfathered Paleo licensees are excluded. Viewing this page, choosing a track or creating an account does not by itself confirm a Challenge place. This page does not show a live count of remaining places.</p></div>
     </details>
     <details class="hmtc-faq" id="faq-step-evidence">
       <summary><span class="hmtc-faq-sign" aria-hidden="true"></span><span class="hmtc-faq-q">What happens if I fail or cannot complete a step?</span></summary>
@@ -190,10 +184,10 @@ connections:
   </section>
 
   <section id="counsel-review">
-  <h2>Before enrollment opens</h2>
-  <aside class="challenge-counsel" aria-label="Unresolved counsel review">
-    <span class="challenge-label">Counsel review remains open</span>
-    <p>Draft for internal legal review. This page explains the proposed Challenge; it does not open enrollment or establish final terms. Treatment of actions 6 and 7 for nonqualifying participants, and action 10’s partial gate, remains unresolved.</p>
+  <h2>Mark use and certification</h2>
+  <aside class="challenge-counsel" aria-label="Mark use and certification">
+    <span class="challenge-label">Separate from the rebate</span>
+    <p>This page explains the Fee-Back Challenge. Completing the Challenge and earning the licensing-fee rebate is separate from product certification and from permission to use the HMTc mark. See <a href="/terms">licensing and refund terms</a> for the license-fee refund that applies when a product does not meet a published HMTc limit.</p>
   </aside>
   </section>
 </div>
