@@ -56,6 +56,7 @@ th,td { padding:5pt 4pt !important; white-space:normal !important; overflow-wrap
 .pdf-wide-table th:last-child,.pdf-wide-table td:last-child { width:14%; }
 th { background:#480C24 !important; color:#fff !important; font-weight:400; }
 img,svg { max-width:100%; height:auto; } pre { white-space:pre-wrap; overflow-wrap:anywhere; } button,nav { display:none; }
+.pdf-orcid { display:inline-block; line-height:0; vertical-align:super; margin-left:1pt; } .pdf-orcid a { display:inline-block; line-height:0; text-decoration:none; } .pdf-orcid svg { display:block; width:8pt; height:8pt; }
 .pdf-body details > summary { display:list-item; } .pdf-body details > * { content-visibility:visible; }
 .pdf-body [style*="grid-template-columns"] { gap:10pt !important; }
 .pdf-body [style*="position:sticky"] { position:static !important; }
@@ -123,7 +124,9 @@ try {
         return {html:article.innerHTML, citation, maxColumns, tableRows:original.querySelectorAll("tr").length}
       }, {base:BASE,slug})
       const author = fm.author ?? "Karen Pendergrass"
-      const orcid = author === "Karen Pendergrass" ? " · ORCID 0000-0002-2348-7259" : ""
+      const orcid = author === "Karen Pendergrass"
+        ? '<sup class="pdf-orcid"><a href="https://orcid.org/0000-0002-2348-7259" aria-label="Karen Pendergrass ORCID profile" title="View ORCID profile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1zm22.6-107.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z"/><circle cx="78.6" cy="56.8" r="10.1" fill="#fff"/></svg></a></sup>'
+        : ""
       const edition = fm.standard_version ?? fm.updated ?? fm.briefing_date ?? fm.effective_date ?? ""
       const url = `${BASE}/${slug}`
       await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><title>${esc(fm.title)}</title><style>${printCss}${content.maxColumns > 9 ? "@page { size: A4 landscape; }" : ""}</style></head><body><header class="pdf-header"><div class="label">Heavy Metal Certified · Current web edition</div><h1>${esc(fm.title)}</h1><p class="pdf-byline">${esc(author)}${orcid}${edition ? " · "+esc(edition instanceof Date ? edition.toISOString().slice(0,10) : edition) : ""}</p><p class="pdf-canonical">${esc(content.citation || url)}</p></header><main class="pdf-body">${content.html}</main></body></html>`,{waitUntil:"load"})

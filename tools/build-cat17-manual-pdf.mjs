@@ -25,6 +25,7 @@ import path from "node:path"
 import React from "react"
 import { Document, Page, View, Text, StyleSheet, renderToFile } from "@react-pdf/renderer"
 import { registerFonts } from "./pdf/fonts.mjs"
+import { manualAuthorCover } from "./pdf/manual-orcid.mjs"
 import matter from "gray-matter"
 import { houseApaCite, houseFooterCite, HOUSE_COPYRIGHT, normalizeHouseDoi } from "./lib/house-cite.mjs"
 
@@ -153,7 +154,7 @@ const Cover = () => [
   ])]),
   h(View, { key: "auth", style: s.coverBlock }, [
     h(Text, { key: "l", style: s.label }, "Author & publisher"),
-    h(Text, { key: "t", style: s.coverText }, "Karen Pendergrass · ORCID 0000-0002-2348-7259\nInstitute of Contaminant Standards (ICS) · Heavy Metal Tested & Certified"),
+    manualAuthorCover(s.coverText, "\nInstitute of Contaminant Standards (ICS) · Heavy Metal Tested & Certified"),
   ]),
   h(View, { key: "ed", style: s.coverBlock }, [
     h(Text, { key: "l", style: s.label }, "Edition"),

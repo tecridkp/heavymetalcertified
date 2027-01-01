@@ -32,6 +32,7 @@ import path from "node:path"
 import React from "react"
 import { Document, Page, View, Text, StyleSheet, renderToFile } from "@react-pdf/renderer"
 import { registerFonts } from "./pdf/fonts.mjs"
+import { manualAuthorCover } from "./pdf/manual-orcid.mjs"
 import { buildRegister, snapshotFromRegister, apaCite, COPYRIGHT, ZENODO_VERSION_DOI, readExistingHouseDoi } from "./lib/cat1-manual-v3.mjs"
 import { houseFooterCite } from "./lib/house-cite.mjs"
 
@@ -291,7 +292,7 @@ function Cover() {
     h(Text, { key: "meth", style: s.coverMethod }, "Method v2.0 — government-limit default (gov_floor | disclosed read_across)"),
     h(View, { key: "auth", style: s.coverBlock }, [
       h(Text, { key: "l", style: s.label }, "Author & publisher"),
-      h(Text, { key: "t", style: s.coverText }, "Karen Pendergrass · ORCID 0000-0002-2348-7259\nInstitute of Contaminant Standards (ICS) · Heavy Metal Tested & Certified"),
+      manualAuthorCover(s.coverText, "\nInstitute of Contaminant Standards (ICS) · Heavy Metal Tested & Certified"),
     ]),
     h(View, { key: "ed", style: s.coverBlock }, [
       h(Text, { key: "l", style: s.label }, "Edition"),

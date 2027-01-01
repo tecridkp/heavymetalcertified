@@ -4,7 +4,6 @@ seoTitle: "Founding 50 Fee-Back Challenge | Heavy Metal Tested & Certified"
 type: program
 description: Pay your annual license fee up front, publish your test results, and earn the full license fee back.
 updated: 2027-01-01
-noindex: true
 hero_meta:
   - 2 of 50 slots filled
 breadcrumb_leaf: Founding 50 Challenge
