@@ -411,3 +411,24 @@ details[open] summary::after{content:"Close";font:700 12px/1 var(--sans)}
  .verify-record .kv dd{padding-top:2px}
  .text-link{white-space:normal}
 }
+
+/* Kasandrinos product photographs with the HMTc seal on the label */
+.stage.sealed-stage{display:flex;align-items:center;justify-content:center;background:var(--white);min-height:0}
+.stage.sealed-stage>.sealed-picture{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-width:0}
+.stage.sealed-stage>.sealed-held>img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
+.stage.sealed-stage.sealed-card{min-height:480px;padding:28px;background:var(--burgundy-tint-light)}
+.stage.sealed-stage.sealed-card>.sealed-picture{position:absolute;inset:28px;width:auto;height:auto}
+.stage.sealed-stage.sealed-card img{width:100%;height:100%;object-fit:contain}
+.gallery-main>.sealed-picture{position:absolute;inset:28px;display:flex;align-items:center;justify-content:center}
+.gallery-main>.sealed-picture>img{position:static;width:100%;height:100%;object-fit:contain;mix-blend-mode:normal}
+.thumb.sealed-thumb>picture{display:block;flex:none}
+.thumb.sealed-thumb img{display:block;object-fit:contain}
+@media(min-width:851px){
+ .brand-hero:has(.sealed-stage){grid-template-columns:1fr 1fr}
+ .brand-hero>.stage.sealed-stage{min-height:0}
+}
+@media(max-width:850px){
+ .stage.sealed-stage.sealed-card{min-height:460px;padding:24px}
+ .stage.sealed-stage.sealed-card>.sealed-picture{inset:24px}
+ .gallery-main>.sealed-picture{inset:18px}
+}
