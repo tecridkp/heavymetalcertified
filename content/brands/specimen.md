@@ -23,7 +23,7 @@ rail_box:
 
 <div style="border:1px dotted #e8e1db;background:#faf7f4;padding:15px 18px;margin-bottom:32px">
   <div style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#a9a1a1;margin-bottom:7px">Specimen brand page &middot; noindex</div>
-  <p style="font-size:13px;line-height:1.65;color:#a9a1a1;margin:0">No brands are certified yet. This shows the shape of the public page a brand receives on issue: what the program controls and what the brand controls. Every value below is illustrative.</p>
+  <p style="font-size:13px;line-height:1.65;color:#a9a1a1;margin:0">This shows the shape of the public page a brand receives on issue: what the program controls and what the brand controls. Every value below is illustrative.</p>
 </div>
 
 <div style="margin-bottom:40px">

@@ -1001,19 +1001,29 @@
       { "sel": ".author-works > li", "prop": "count", "want": 7 }
     ],
     "/brands": [
-      {"sel": "header .search-button", "prop": "absent", "want": true},
-      {"sel": ".hmtc-search-link", "prop": "display", "want": "flex"},
-      {"sel": ".hmtc-search-link[href$=\"/#site-search\"]", "prop": "count", "want": 1},
-      {"sel": ".hmtc-hb-snap-head", "prop": "font-size", "want": "14px"},
-      {"sel": ".hmtc-hb-snap-head", "prop": "padding-top", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-head", "prop": "padding-bottom", "want": "6px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "padding-top", "want": "8px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "padding-bottom", "want": "8px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "column-gap", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-k", "prop": "font-size", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-v", "prop": "font-size", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-v", "prop": "text-align", "want": "right"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "count", "want": 4}
+      {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+      {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+      {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+      {"sel": "#view-brands .card a[href='/brands/kasandrinos']", "prop": "count", "want": 2}
+    ],
+    "/brands/kasandrinos": [
+      {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+      {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+      {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+      {"sel": "#verification a[href='/verify?id=ICS-HMTC-2027-0001']", "prop": "count", "want": 1}
+    ],
+    "/brands/kasandrinos/products/organic-extra-virgin-olive-oil": [
+      {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+      {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+      {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+      {"sel": "#verification a[href='/verify?id=ICS-HMTC-2027-0001']", "prop": "count", "want": 1}
+    ],
+    "/verify": [
+      {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+      {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+      {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+      {"sel": "#lookup-form", "prop": "count", "want": 1},
+      {"sel": "#certificate-lookup", "prop": "count", "want": 1}
     ],
     "/analytes/lead": [
       { "sel": ".hmtc-element-mark", "prop": "count", "want": 1 },
@@ -1062,20 +1072,30 @@
       "viewport": {"width": 1440, "height": 1000},
       "pages": {
         "/brands": [
-          {"sel": "header .search-button", "prop": "absent", "want": true},
-          {"sel": ".hmtc-search-link", "prop": "display", "want": "flex"},
-          {"sel": ".hmtc-search-link[href$=\"/#site-search\"]", "prop": "count", "want": 1},
-      {"sel": ".hmtc-hb-snap-head", "prop": "font-size", "want": "14px"},
-      {"sel": ".hmtc-hb-snap-head", "prop": "padding-top", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-head", "prop": "padding-bottom", "want": "6px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "padding-top", "want": "8px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "padding-bottom", "want": "8px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "column-gap", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-k", "prop": "font-size", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-v", "prop": "font-size", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-v", "prop": "text-align", "want": "right"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "count", "want": 4}
-    ],
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#view-brands .card a[href='/brands/kasandrinos']", "prop": "count", "want": 2}
+        ],
+        "/brands/kasandrinos": [
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#verification a[href='/verify?id=ICS-HMTC-2027-0001']", "prop": "count", "want": 1}
+        ],
+        "/brands/kasandrinos/products/organic-extra-virgin-olive-oil": [
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#verification a[href='/verify?id=ICS-HMTC-2027-0001']", "prop": "count", "want": 1}
+        ],
+        "/verify": [
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#lookup-form", "prop": "count", "want": 1},
+          {"sel": "#certificate-lookup", "prop": "count", "want": 1}
+        ],
     "/analytes/lead": [
           {"sel": "#why-limited table", "prop": "display", "want": "table"},
           {"sel": "#why-limited table", "prop": "padding", "want": "0px"},
@@ -1758,20 +1778,30 @@
           { "sel": "#challenge-supplier-path", "prop": "display", "want": "none" }
         ],
         "/brands": [
-          {"sel": "header .search-button", "prop": "absent", "want": true},
-          {"sel": ".hmtc-search-link", "prop": "display", "want": "flex"},
-          {"sel": ".hmtc-search-link[href$=\"/#site-search\"]", "prop": "count", "want": 1},
-      {"sel": ".hmtc-hb-snap-head", "prop": "font-size", "want": "14px"},
-      {"sel": ".hmtc-hb-snap-head", "prop": "padding-top", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-head", "prop": "padding-bottom", "want": "6px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "padding-top", "want": "8px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "padding-bottom", "want": "8px"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "column-gap", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-k", "prop": "font-size", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-v", "prop": "font-size", "want": "12px"},
-      {"sel": ".hmtc-hb-snap-v", "prop": "text-align", "want": "right"},
-      {"sel": ".hmtc-hb-snap-row", "prop": "count", "want": 4}
-    ],
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#view-brands .card a[href='/brands/kasandrinos']", "prop": "count", "want": 2}
+        ],
+        "/brands/kasandrinos": [
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#verification a[href='/verify?id=ICS-HMTC-2027-0001']", "prop": "count", "want": 1}
+        ],
+        "/brands/kasandrinos/products/organic-extra-virgin-olive-oil": [
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#verification a[href='/verify?id=ICS-HMTC-2027-0001']", "prop": "count", "want": 1}
+        ],
+        "/verify": [
+          {"sel": "header .identity img[src='/static/hmtc-directory/hmtc-logo-final-2026-12-31.png']", "prop": "count", "want": 1},
+          {"sel": "footer", "prop": "background-color", "want": "rgb(72, 12, 36)"},
+          {"sel": ".hmtc-hb-snap-head", "prop": "absent", "want": true},
+          {"sel": "#lookup-form", "prop": "count", "want": 1},
+          {"sel": "#certificate-lookup", "prop": "count", "want": 1}
+        ],
     "/analytes/lead": [
           {"sel": "#why-limited table", "prop": "display", "want": "table"},
           {"sel": "#why-limited table", "prop": "padding", "want": "0px"},
