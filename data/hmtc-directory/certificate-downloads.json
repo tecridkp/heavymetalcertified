@@ -1,0 +1,10 @@
+{
+  "certificates": [
+    {
+      "certificate_number": "ICS-HMTC-2027-0001",
+      "file": "certificates/ICS-HMTC-2027-0001-Certificate-of-Acceptance.pdf",
+      "filename": "ICS-HMTC-2027-0001-Certificate-of-Acceptance.pdf",
+      "sha256": "2a77aa6c0c19cb7bb3eacdd9cefb8a302efc1e8f6cfe5d4ba81594b0a094b3e0"
+    }
+  ]
+}
