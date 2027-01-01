@@ -67,8 +67,7 @@ function renderOne(file, job) {
   const url = `${BASE}/${job.path}/${slug}`
   const doi = fm.doi && fm.doi.toLowerCase() !== "null" ? fm.doi : null
   // Briefings and standards are All-rights-reserved (LICENCE-LOCK-HMTC-1).
-  // Research analyses keep CC BY 4.0. The ORCID is printed as text so the
-  // byline never has an empty token between two separators.
+  // Research analyses keep CC BY 4.0.
   const rights = job.path === "briefings" ? "© All rights reserved" : "CC BY 4.0"
 
   return new Promise((resolve, reject) => {
@@ -99,13 +98,32 @@ function renderOne(file, job) {
 
     doc.font("Helvetica-Bold").fontSize(17).fillColor(RED).text(title, { lineGap: 2 })
     doc.moveDown(0.4)
-    // Byline: name · [ORCID iD icon, linked] · entity · date. The icon replaces
-    // the spelled-out identifier; it is drawn inline and given a link annotation.
+    // Byline with a superscripted ORCID iD icon linked to the author profile.
+    // The icon replaces the spelled-out identifier.
     doc.font("Helvetica").fontSize(9).fillColor(MUTE)
     const bylineY = doc.y
     const bylineX = doc.page.margins.left
-    const byline = `${author}  ·  ${orcid}  ·  ${ENTITY}${date ? "  ·  " + date : ""}`
-    doc.text(byline, bylineX, bylineY)
+    if (author === "Karen Pendergrass") {
+      const id = orcid.replace(/^https?:\/\/orcid\.org\//, "")
+      const nameWidth = doc.widthOfString(author)
+      const size = 7.5
+      const iconX = bylineX + nameWidth + 1.5
+      const iconY = bylineY - 1
+      const endX = iconX + size + 1.5
+      doc.text(author, bylineX, bylineY, { lineBreak: false })
+      doc.save()
+      doc.translate(iconX, iconY).scale(size / 256)
+      doc.circle(128, 128, 128).fill("#A6CE39")
+      doc.path("M86.3 186.2H70.9V79.1h15.4v107.1zm22.6-107.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z").fill("#FFFFFF")
+      doc.circle(78.6, 56.8, 10.1).fill("#FFFFFF")
+      doc.restore()
+      doc.link(iconX, iconY, size, size, "https://orcid.org/" + id)
+      doc.font("Helvetica").fontSize(9).fillColor(MUTE)
+      doc.text("  ·  " + ENTITY + (date ? "  ·  " + date : ""), endX, bylineY, { width: right - endX })
+      doc.x = bylineX
+    } else {
+      doc.text(author + "  ·  " + ENTITY + (date ? "  ·  " + date : ""), bylineX, bylineY)
+    }
     doc.moveDown(0.3)
     doc
       .font("Helvetica-Oblique")

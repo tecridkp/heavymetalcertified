@@ -15,6 +15,7 @@ import path from "node:path"
 import React from "react"
 import { Document, Page, View, Text, StyleSheet, renderToFile } from "@react-pdf/renderer"
 import { registerFonts } from "./pdf/fonts.mjs"
+import { manualAuthorCover } from "./pdf/manual-orcid.mjs"
 import { houseFooterCite, houseApaCite, HOUSE_COPYRIGHT } from "./lib/house-cite.mjs"
 import {
   loadCategory,
@@ -233,7 +234,7 @@ function Cover() {
     h(Text, { key: "meth", style: s.coverMethod }, "Method v2.0. Metal safety only."),
     h(View, { key: "auth", style: s.coverBlock }, [
       h(Text, { key: "l", style: s.label }, "Author and publisher"),
-      h(Text, { key: "t", style: s.coverText }, "Karen Pendergrass, ORCID 0000-0002-2348-7259. Institute of Contaminant Standards. Heavy Metal Tested & Certified."),
+      manualAuthorCover(s.coverText, ". Institute of Contaminant Standards. Heavy Metal Tested & Certified."),
     ]),
     h(View, { key: "ed", style: s.coverBlock }, [
       h(Text, { key: "l", style: s.label }, "Edition"),
