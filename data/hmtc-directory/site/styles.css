@@ -418,7 +418,7 @@ details[open] summary::after{content:"Close";font:700 12px/1 var(--sans)}
 .stage.sealed-stage>.sealed-held>img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
 .stage.sealed-stage.sealed-card{min-height:480px;padding:28px;background:var(--burgundy-tint-light)}
 .stage.sealed-stage.sealed-card>.sealed-picture{position:absolute;inset:28px;width:auto;height:auto}
-.stage.sealed-stage.sealed-card img{width:100%;height:100%;object-fit:contain}
+.stage.sealed-stage.sealed-card>.sealed-picture img{width:100%;height:100%;object-fit:contain}
 .gallery-main>.sealed-picture{position:absolute;inset:28px;display:flex;align-items:center;justify-content:center}
 .gallery-main>.sealed-picture>img{position:static;width:100%;height:100%;object-fit:contain;mix-blend-mode:normal}
 .thumb.sealed-thumb>picture{display:block;flex:none}
@@ -431,4 +431,10 @@ details[open] summary::after{content:"Close";font:700 12px/1 var(--sans)}
  .stage.sealed-stage.sealed-card{min-height:460px;padding:24px}
  .stage.sealed-stage.sealed-card>.sealed-picture{inset:24px}
  .gallery-main>.sealed-picture{inset:18px}
+}
+
+/* Directory logo chip sits beside the sealed bottle without covering it */
+@media(max-width:600px){
+ .stage.sealed-stage>.logo-chip{padding:8px}
+ .stage.sealed-stage>.logo-chip img{width:42px}
 }
