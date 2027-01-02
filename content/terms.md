@@ -47,7 +47,7 @@ HMTc charges an annual revenue-based license fee, tiered across fourteen gross a
 
 ## Laboratory testing and shipping
 
-All ISO/IEC 17025 laboratory analysis, sample acquisition, and shipping are passed through at cost with zero markup. Standard reference rates are $275 per lot for the eight-metal ICP-MS panel and $495 per lot for inorganic arsenic speciation when required by the product category. Your itemized quote and License Agreement set out the testing and shipping for your products.
+All ISO/IEC 17025 laboratory analysis, sample acquisition, and shipping are passed through at cost with zero markup. Standard reference rates are $270 per lot for the 15-analyte ICP-MS baseline panel and $495 per lot for inorganic arsenic speciation when required by the product category. Your itemized quote and License Agreement set out the testing and shipping for your products.
 
 All certification testing must be performed by an ISO/IEC 17025 accredited laboratory operating under independent sampling and chain-of-custody controls. A supplier's one-off certificate of analysis is not sufficient on its own.
 

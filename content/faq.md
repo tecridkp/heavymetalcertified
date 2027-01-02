@@ -57,13 +57,13 @@ Governance policies, independence rules, and conflict-of-interest disclosures ar
 
 ## How much does heavy metal testing and certification cost?
 
-HMTc charges an annual revenue-based license fee starting at $6,000 for brands under $250,000 in revenue, with flat 10% discounts on two-year terms and 20% off three-year terms across all fourteen bands. ISO/IEC 17025 lab tests and shipping are billed strictly at cost ($275 for the 8-metal panel; $495 for inorganic arsenic speciation).
+HMTc charges an annual revenue-based license fee starting at $6,000 for brands under $250,000 in revenue, with flat 10% discounts on two-year terms and 20% off three-year terms across all fourteen bands. ISO/IEC 17025 lab tests and shipping are billed strictly at cost ($270 for the 15-analyte baseline panel; $495 for inorganic arsenic speciation).
 
 | Cost Component | Published Rate | Notes |
 | --- | --- | --- |
 | Annual license fee (14 bands) | $6,000 to $325,000 / year | Only profit center; full table on [/pricing](/pricing) |
 | Multi-year term discounts | 10% off 2-year / 20% off 3-year | Flat across all 14 bands (PRICING_VERSION 2026-10-21) |
-| 8-metal ICP-MS lab panel | $275 per lot | Billed at cost, zero markup |
+| 15-analyte ICP-MS baseline lab panel | $270 per lot | Billed at cost, zero markup |
 | Inorganic arsenic (iAs) speciation | $495 per lot | Billed at cost, zero markup when required |
 | Founding 50 Fee-Back Challenge | 100% license fee rebate on verified Challenge actions (independent of lab result) | Capped at 50 brands through June 2027 ([/challenge](/challenge)) |
 

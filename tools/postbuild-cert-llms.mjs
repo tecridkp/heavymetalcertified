@@ -36,7 +36,7 @@ heavymetalcertified.com directly.
 ## Commercial buyer routes (how to get certified, pricing, verification, and legal/QA)
 
 - How to get certified (5-step process from application to seal on pack): https://heavymetalcertified.com/how-to-get-certified
-- Pricing (14 revenue-based license bands, flat 10% 2-year / 20% 3-year discounts, at-cost ISO/IEC 17025 lab testing at $275 8-metal panel / $495 iAs speciation, Founding 50 Challenge): https://heavymetalcertified.com/pricing
+- Pricing (14 revenue-based license bands, flat 10% 2-year / 20% 3-year discounts, at-cost ISO/IEC 17025 lab testing at $270 15-analyte baseline panel / $495 iAs speciation, Founding 50 Challenge): https://heavymetalcertified.com/pricing
 - FAQ (12 core buyer, QA, retailer, and compliance questions): https://heavymetalcertified.com/faq
 - Apply for certification (single canonical intake funnel and fee estimator): https://heavymetalcertified.com/apply
 - For brands (brand overview and shelf-clarity value proposition): https://heavymetalcertified.com/for-brands

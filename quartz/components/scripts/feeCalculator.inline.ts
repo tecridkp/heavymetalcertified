@@ -129,7 +129,7 @@ function render(root: HTMLElement) {
         </div>
       </div>
       ${perYearNote}
-      <p style="font-size:11.5px;line-height:1.55;color:#736b6b;margin:10px 0 0">ISO/IEC 17025 lab tests ($275 8-metal panel / $495 inorganic arsenic speciation) and shipping are billed separately at cost with zero markup. See <a href="/pricing" style="color:#480C24">/pricing</a> for the full 14-band table.</p>
+      <p style="font-size:11.5px;line-height:1.55;color:#736b6b;margin:10px 0 0">ISO/IEC 17025 lab tests ($270 15-analyte baseline panel / $495 inorganic arsenic speciation) and shipping are billed separately at cost with zero markup. See <a href="/pricing" style="color:#480C24">/pricing</a> for the full 14-band table.</p>
       <p style="margin:18px 0 0"><a href="#start" style="display:inline-block;background:#480C24;color:#F1EBDF;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:9px 15px;border-radius:3px;text-decoration:none">Start an application</a></p>
     </div>`
 }

@@ -1,7 +1,7 @@
 ---
 title: "Heavy Metal Certification Pricing"
 seoTitle: "Heavy Metal Certification Cost & Pricing | HMTc"
-description: "Transparent annual license bands (PRICING_VERSION 2026-10-21), flat 10% 2-year and 20% 3-year discounts, at-cost ISO/IEC 17025 lab testing ($275 8-metal panel / $495 inorganic arsenic), and Founding 50 Challenge terms."
+description: "Transparent annual license bands (PRICING_VERSION 2026-10-21), flat 10% 2-year and 20% 3-year discounts, at-cost ISO/IEC 17025 lab testing ($270 15-analyte baseline panel / $495 inorganic arsenic), and Founding 50 Challenge terms."
 socialDescription: "Published revenue-based license fees, zero-markup ISO/IEC 17025 laboratory billing, and Founding 50 Fee-Back Challenge terms for Heavy Metal Tested & Certified."
 type: guide
 audience: [brand-founder, brand-finance, brand-qa, retailer-compliance]
@@ -10,7 +10,7 @@ snapshot_title: "Pricing at a glance"
 snapshot:
   - { k: "Starting license", v: "$6,000 / year" }
   - { k: "Multi-year discounts", v: "10% (2-yr) / 20% (3-yr)" }
-  - { k: "8-metal ICP-MS panel", v: "$275 at cost" }
+  - { k: "15-analyte ICP-MS baseline panel", v: "$270 at cost" }
   - { k: "iAs speciation", v: "$495 at cost" }
 connections:
   - { label: "Estimate fees & apply", href: "/apply" }
@@ -60,11 +60,11 @@ Use the interactive estimator on [/apply](/apply) to calculate your exact licens
 
 ## How are ISO/IEC 17025 laboratory tests and shipping billed?
 
-All ISO/IEC 17025 laboratory analysis, sample acquisition, and shipping are passed through at cost with zero markup. Standard reference rates are $275 for the eight-metal ICP-MS panel and $495 for inorganic arsenic speciation when required by the product category. Scheduled annual surveillance lot tests are prepaid at cost on your itemized quote.
+All ISO/IEC 17025 laboratory analysis, sample acquisition, and shipping are passed through at cost with zero markup. Standard reference rates are $270 for the 15-analyte ICP-MS baseline panel and $495 for inorganic arsenic speciation when required by the product category. Scheduled annual surveillance lot tests are prepaid at cost on your itemized quote.
 
 | Testing & Logistics Component | Reference Cost | Billing Policy | Notes |
 | --- | --- | --- | --- |
-| 8-metal ICP-MS panel (Pb, Cd, As, Hg, Ni, Sn, Al, Cr) | $275 per lot | At cost, zero markup | Performed by ISO/IEC 17025 accredited laboratory |
+| 15-analyte ICP-MS baseline panel (As, Cd, Pb, Hg, Cr, Co, Cu, Mg, Mn, Mo, Ni, P, Se, Zn, Al) | $270 per lot | At cost, zero markup | Performed by ISO/IEC 17025 accredited laboratory |
 | Inorganic arsenic (iAs) speciation | $495 per lot | At cost, zero markup | Applied where subcategory standard requires iAs speciation |
 | Sample acquisition & cold-chain shipping | Actual carrier/retail receipt | At cost, zero markup | Itemized separately on quote |
 | Scheduled annual surveillance lots | Prepaid at cost | Zero markup | Lot count follows the ongoing schedule on [/program/testing-rules](/program/testing-rules) |
