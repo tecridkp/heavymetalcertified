@@ -53,7 +53,7 @@
 <dt>Packaging</dt><dd>60 mL, 250 mL, 500 mL, and 1 L dark glass bottles<small>Not covered: 3 L metal tin or can, and 3 L bag in a box</small></dd>
 <dt>Standard</dt><dd><a href="https://doi.org/10.83138/hmtc.std.30.olive-oil">Heavy Metal Tested and Certified Olive Oil Standard 2027</a><small><a href="https://doi.org/10.83138/hmtc.std.30.olive-oil">10.83138/hmtc.std.30.olive-oil</a></small></dd>
 <dt>Laboratory</dt><dd>Light Labs Technologies, Inc. (ISO/IEC 17025:2017)</dd>
-<dt>TECRID</dt><dd><a href="https://tecrid.com/records/TECRID%C2%B7LLTIE5A-26-X2WX3UHC">TECRID·LLTIE5A-26-X2WX3UHC</a></dd>
+<dt>TECRID</dt><dd data-certificate-number="ICS-HMTC-2027-0001"><div class="verify-certificate-links"><a href="https://tecrid.com/records/TECRID%C2%B7LLTIE5A-26-X2WX3UHC">TECRID·LLTIE5A-26-X2WX3UHC</a><a class="btn ghost certificate-download" id="certificate-download" hidden>Download certificate (PDF)</a></div></dd>
 <dt>Issued</dt><dd>January 1, 2027</dd>
 <dt>Valid through</dt><dd>December 31, 2027</dd>
 </dl>
@@ -77,15 +77,32 @@
 </nav></div>
 <div class="footer-bottom">Certification applies only to the products and packaging listed in each certification record.</div>
 </div></footer>
+<!-- certificate-downloads -->
 <script>
 (function(){
  var certificate="ICS-HMTC-2027-0001";
+ var downloadData=document.getElementById('certificate-downloads');
+ var downloads=downloadData?JSON.parse(downloadData.textContent):{};
+ var download=document.getElementById('certificate-download');
+ function showDownload(visible){
+  var item=visible&&Object.prototype.hasOwnProperty.call(downloads,certificate)?downloads[certificate]:null;
+  download.hidden=true;
+  download.removeAttribute('href');
+  download.removeAttribute('download');
+  if(item){
+   download.setAttribute('href',item.href);
+   download.setAttribute('download',item.filename);
+   download.hidden=false;
+  }
+ }
+ showDownload(false);
  var keys=["ICS-HMTC-2027-0001","TECRID·LLTIE5A-26-X2WX3UHC","LLTIE5A-26-X2WX3UHC","KAS 118 K/B"];
  var form=document.getElementById('lookup-form'),input=document.getElementById('certificate-lookup'),status=document.getElementById('certificate-lookup-status'),record=document.getElementById('record');
  function norm(v){return String(v||'').normalize('NFKC').trim().replace(/\s+/g,' ').toUpperCase();}
  function lookup(value,push){
   var q=norm(value);
   record.hidden=true;
+  showDownload(false);
   if(!q){status.textContent='Enter a certificate number, TECRID identifier or lot number.';}
   else if(keys.some(function(k){return norm(k)===q;})){
    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -96,6 +113,7 @@
    if(today<'2027-01-01'){pill.className='pill';pill.textContent='Not yet valid';status.textContent='Record found. This certificate is not yet valid.';}
    else if(today>'2027-12-31'){pill.className='pill';pill.textContent='Expired';status.textContent='Record found. This certificate has expired.';}
    else status.textContent='Certificate found. Certificate '+certificate+' is in force.';
+   showDownload(true);
    record.hidden=false;
   } else status.textContent='No matching certificate was found. Check the identifier and enter the complete certificate number, TECRID identifier or lot number.';
   if(push){
@@ -105,7 +123,7 @@
   }
  }
  form.addEventListener('submit',function(e){e.preventDefault();lookup(input.value,true);});
- input.addEventListener('input',function(){record.hidden=true;status.textContent='Select Verify to check this identifier.';});
+ input.addEventListener('input',function(){showDownload(false);record.hidden=true;status.textContent='Select Verify to check this identifier.';});
  function initial(){
   var p=new URLSearchParams(window.location.search);
   var names=['id','certificate','tecrid','lot','q'];

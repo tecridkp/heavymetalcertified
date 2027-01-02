@@ -432,3 +432,11 @@ details[open] summary::after{content:"Close";font:700 12px/1 var(--sans)}
  .stage.sealed-stage.sealed-card>.sealed-picture{inset:24px}
  .gallery-main>.sealed-picture{inset:18px}
 }
+
+.verify-certificate-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
+.verify-certificate-links .certificate-download{min-height:40px;padding:8px 16px;flex:0 0 auto}
+.verify-certificate-links [hidden]{display:none}
+@media(max-width:600px){
+ .verify-certificate-links{align-items:flex-start;flex-direction:column}
+ .verify-certificate-links .certificate-download{width:100%}
+}
