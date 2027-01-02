@@ -70,7 +70,7 @@ Certification follows five sequential stages: application intake, baseline or bl
 
 ## What if my product does not pass the baseline test?
 
-If a baseline lot exceeds a published HMTc limit, your brand can enter Active Remediation with guidance grounded in Heavy Metal Index literature, qualify replacement lots through verified sourcing, and keep a documented due-diligence record. License fee refund: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable. Full terms: [/terms](/terms).
+If a baseline lot exceeds a published HMTc limit, your brand can enter Active Remediation with guidance grounded in Heavy Metal Index literature, qualify replacement lots through verified sourcing, and keep a documented due-diligence record. License fee refund for Challenge entrants only: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable. Full terms: [/terms](/terms).
 
 Full details on lot substitution, supplier remediation handbooks, and confidence recalculation under Rule C are published on the [Active Remediation](/program/remediation) and [Testing Rules](/program/testing-rules) pages.
 

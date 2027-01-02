@@ -87,8 +87,8 @@ connections:
   <h2>If a lot does not meet the limits</h2>
   <p>A product that does not meet its HMTc limits does not carry the seal. The brand enters documented Active Remediation, which records the independent testing, the corrective action plan and the retesting.</p>
   <aside class="challenge-counsel" aria-label="License fee refund">
-    <span class="challenge-label">License fee refund</span>
-    <p>License fee refund: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable.</p>
+    <span class="challenge-label">License fee refund for Challenge entrants only</span>
+    <p>License fee refund for Challenge entrants only: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable.</p>
   </aside>
   <p>A brand in Active Remediation may take its license fee back, or apply it toward a documented good-faith due-diligence record of its testing, corrective action and retesting.</p>
   </section>
@@ -114,7 +114,7 @@ connections:
     </details>
     <details class="hmtc-faq" id="faq-refund-window">
       <summary><span class="hmtc-faq-sign" aria-hidden="true"></span><span class="hmtc-faq-q">How is the 30-day license fee refund different from the fee back?</span></summary>
-      <div class="hmtc-faq-a"><p>The 30-day license fee refund is open to every entrant on written request within 30 calendar days of the final test report, whatever the result. The fee back is earned later by completing the three actions within twelve months. Each license fee is settled once.</p></div>
+      <div class="hmtc-faq-a"><p>The 30-day license fee refund is for Challenge entrants only, on written request within 30 calendar days of the final test report, whatever the result. The fee back is earned later by completing the three actions within twelve months. Each license fee is settled once.</p></div>
     </details>
     <details class="hmtc-faq" id="faq-launch-kit">
       <summary><span class="hmtc-faq-sign" aria-hidden="true"></span><span class="hmtc-faq-q">What help do certified brands get with these actions?</span></summary>

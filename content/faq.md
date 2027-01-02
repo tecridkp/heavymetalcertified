@@ -75,7 +75,7 @@ Review the stage-by-stage workflow and preparation checklist on [How to Get Cert
 
 ## What if I do not pass heavy metal testing?
 
-If a baseline lot exceeds a published HMTc limit, your brand can enter Active Remediation with practical guidance grounded in Heavy Metal Index literature, qualify replacement lots via verified sourcing, and keep a documented due-diligence record. License fee refund: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable. Full terms: [/terms](/terms).
+If a baseline lot exceeds a published HMTc limit, your brand can enter Active Remediation with practical guidance grounded in Heavy Metal Index literature, qualify replacement lots via verified sourcing, and keep a documented due-diligence record. License fee refund for Challenge entrants only: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable. Full terms: [/terms](/terms).
 
 Read the complete Active Remediation framework on [/program/remediation](/program/remediation) and Rule C confidence recalculation on [/program/testing-rules](/program/testing-rules).
 
