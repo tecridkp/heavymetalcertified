@@ -88,7 +88,7 @@ connections:
   <p>A product that does not meet its HMTc limits does not carry the seal. The brand enters documented Active Remediation, which records the independent testing, the corrective action plan and the retesting.</p>
   <aside class="challenge-counsel" aria-label="License fee refund">
     <span class="challenge-label">License fee refund for Challenge entrants only</span>
-    <p>License fee refund for Challenge entrants only: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable.</p>
+    <p>License fee refund for Challenge entrants only: on written request within 30 calendar days of your final test report, we refund 100% of the HMTc license fee you paid, or, if you prefer, apply it as a credit toward Active Remediation. This refund does not depend on whether your product meets the HMTc limits. At-cost ISO/IEC 17025 lab testing and sample shipping are not refundable. Full terms: <a href="/terms">/terms</a>.</p>
   </aside>
   <p>A brand in Active Remediation may take its license fee back, or apply it toward a documented good-faith due-diligence record of its testing, corrective action and retesting.</p>
   </section>
